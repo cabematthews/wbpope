@@ -1,0 +1,34 @@
+# Editorial conventions
+
+## Markup
+| Feature | Markup |
+| --- | --- |
+| Pope's headings | `#` part, `##` chapter or main section, `###` sub-section, `####` minor head |
+| Large-type summary statement | `::: thesis` ... `:::` |
+| Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
+| Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
+| Small capitals | `[God is Spirit]{.sc}` |
+| Italic (scripture quotations, emphasis) | `*...*` as printed |
+| Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
+| Original page break | `[]{.pb n="288"}` at the first word of the page |
+| Paragraph label (for 1875 comparison) | `{#label}` at the end of the paragraph's first line, added when the 1875 text is done |
+| Editorial note | footnote beginning `Ed.:` |
+| Translation | footnote beginning `Tr.:` |
+| New York 1881 difference | footnote beginning `NY:` |
+
+## Rules (decided with Rev. Matthews, Dec. 2026)
+1. Keep Pope's spelling, capitals, punctuation and his form of scripture references ("2 Chron. vi. 18.").
+2. Rejoin words broken at line ends; keep Pope's own hyphens.
+3. Fix OCR misreadings silently. Every change to what the printer set is footnoted.
+4. Every editorial judgment call is footnoted where it is made, with the evidence.
+5. Every difference between London and New York is footnoted. Where New York corrects a slip, its reading goes in the text and the London reading in the note.
+6. Greek, Hebrew and Latin are translated in `Tr.` footnotes.
+7. Keep all margin notes and the original page numbers.
+8. Sharpest scan is the final check; doubts are footnoted.
+9. Running heads, printer's signatures and the volume contents pages are not reproduced (contents are regenerated).
+
+## How New York is collated
+Every page of New York is compared word for word with London by machine (OCR text of both scans), and every word that differs is checked against the page images. Differences in punctuation alone, or a stop missing through worn type, are hard to catch this way: where one is noticed on the images it is footnoted, but the collation does not claim to be complete for punctuation.
+
+## Work in progress
+While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

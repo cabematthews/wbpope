@@ -28,6 +28,7 @@
 8. Sharpest scan is the final check; doubts are footnoted.
 9. A full stop missing at the end of a side-note (where the printer dropped it) is supplied without a note.
 10. Running heads, printer's signatures and the volume contents pages are not reproduced (contents are regenerated).
+11. Where the editor is sure the text is wrong (for example a scripture reference that does not match the verse quoted), it is corrected in the text even if both printings agree, and the original reading is given in the note. Where there is doubt, the text is left as printed and the doubt noted.
 
 ## How New York is collated
 Every page of New York is compared word for word with London by machine (OCR text of both scans), and every word that differs is checked against the page images. Differences in punctuation alone, or a stop missing through worn type, are hard to catch this way: where one is noticed on the images it is footnoted, but the collation does not claim to be complete for punctuation. The OCR reads the margins poorly, so margin references are compared by machine only roughly; any margin reference that looks wrong in London is checked on the New York page image.

@@ -5,6 +5,7 @@
 | --- | --- |
 | Pope's headings | `#` part, `##` chapter or main section, `###` sub-section, `####` minor head |
 | Large-type summary statement | `::: thesis` ... `:::` |
+| Pope's smallest run-in heads (when a fifth heading level is already in use) | `[Wonderful Works of God]{.minor-head}` |
 | Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
 | Small capitals | `[God is Spirit]{.sc}` |
@@ -25,10 +26,11 @@
 6. Greek, Hebrew and Latin are translated in `Tr.` footnotes.
 7. Keep all margin notes and the original page numbers.
 8. Sharpest scan is the final check; doubts are footnoted.
-9. Running heads, printer's signatures and the volume contents pages are not reproduced (contents are regenerated).
+9. A full stop missing at the end of a side-note (where the printer dropped it) is supplied without a note.
+10. Running heads, printer's signatures and the volume contents pages are not reproduced (contents are regenerated).
 
 ## How New York is collated
-Every page of New York is compared word for word with London by machine (OCR text of both scans), and every word that differs is checked against the page images. Differences in punctuation alone, or a stop missing through worn type, are hard to catch this way: where one is noticed on the images it is footnoted, but the collation does not claim to be complete for punctuation.
+Every page of New York is compared word for word with London by machine (OCR text of both scans), and every word that differs is checked against the page images. Differences in punctuation alone, or a stop missing through worn type, are hard to catch this way: where one is noticed on the images it is footnoted, but the collation does not claim to be complete for punctuation. The OCR reads the margins poorly, so margin references are compared by machine only roughly; any margin reference that looks wrong in London is checked on the New York page image.
 
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

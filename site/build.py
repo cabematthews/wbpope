@@ -92,8 +92,24 @@ def build_editions():
             pages = re.findall(r'data-n="(\w+)"|id="' + ed["id"] + r'-p(\w+)"', frag)
             pages = [a or b for a, b in pages]
             soup = BeautifulSoup(frag, "html.parser")
-            secs = [{"id": h.get("id"), "t": h.get_text(), "l": int(h.name[1])}
-                    for h in soup.find_all(["h2", "h3", "h4"]) if h.get("id")]
+            heads = [h for h in soup.find_all(["h2", "h3", "h4"]) if h.get("id")]
+            secs = [{"id": h.get("id"), "t": h.get_text(), "l": int(h.name[1])} for h in heads]
+            # Where Pope's half-title lists the chapter's sections, the contents
+            # links use his wording, and the half-title itself is not repeated.
+            ht = soup.find("div", class_="half-title")
+            if ht:
+                names = [t.strip() for t in ht.get_text("\n").split("\n") if t.strip()]
+                top = min((x["l"] for x in secs), default=0)
+                main = [x for x in secs if x["l"] == top + 1]
+                if len(names) > 1 and len(names) == len(main):
+                    for x, n in zip(main, names):
+                        x["full"], x["t"] = x["t"], n.rstrip(".")
+                    nxt, head = ht.find_next_sibling(), ht.find_previous_sibling(["h1", "h2"])
+                    if nxt and nxt.name == "p" and nxt.get_text(strip=True).isdigit() and head:
+                        head.append(nxt.find("a"))   # keep the editor's note mark
+                        nxt.decompose()
+                    ht.decompose()
+                    frag = str(soup)
             title = meta.get("title", slug(f))
             (OUT / "content" / f"{cid}.html").write_text(frag)
             chapters.append({"id": cid, "title": title, "pages": [pages[0], pages[-1]] if pages else [],

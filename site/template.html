@@ -139,7 +139,7 @@ function contents(e){
 function wrapChapter(c,html){
   const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
   const same=x=>x&&x.ed===c.ed;
-  const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}">${esc(s.t)}</a></div>`).join('');
+  const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}"${s.full?` title="${esc(s.full)}"`:''}>${esc(s.t)}</a></div>`).join('');
   return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · pp. ${c.pages.join('–')}</p>
   ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}${html}
   <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;

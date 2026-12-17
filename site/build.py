@@ -19,16 +19,16 @@ ROMAN = {1: "I", 2: "II", 3: "III"}
 EDITIONS = [
     {"id": "v1", "work": "Compendium, 2nd ed.", "label": "Vol. I", "cite": "Vol. I",
      "title": "Second edition, Volume I (London, 1879)", "glob": "vol1/*.md",
-     "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 1:"},
+     "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 1:", "scan": "compendiumofchri01pope"},
     {"id": "v2", "work": "Compendium, 2nd ed.", "label": "Vol. II", "cite": "Vol. II",
      "title": "Second edition, Volume II (London, 1877)", "glob": "vol2/*.md",
-     "ref": "2nd ed. (London: Wesleyan Conference Office, 1877), 2:"},
+     "ref": "2nd ed. (London: Wesleyan Conference Office, 1877), 2:", "scan": "compendiumofchri02pope"},
     {"id": "v3", "work": "Compendium, 2nd ed.", "label": "Vol. III", "cite": "Vol. III",
      "title": "Second edition, Volume III (London, 1879)", "glob": "vol3/*.md",
-     "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 3:"},
+     "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 3:", "scan": "compendiumofchri03pope"},
     {"id": "e75", "work": "Compendium, 1st ed.", "label": "1875", "cite": "1875",
      "title": "First edition (London, 1875, one volume)", "glob": "ed1875/*.md",
-     "ref": "1st ed. (London: Wesleyan Conference Office, 1875), "},
+     "ref": "1st ed. (London: Wesleyan Conference Office, 1875), ", "scan": "compendiumofchri0000wbpo"},
 ]
 
 # Side-by-side comparisons: (1875 file, 2nd-ed file, where the 2nd-ed passage stops).
@@ -93,6 +93,9 @@ def compare_links():
     return links
 
 
+SCRIPTURE = []
+
+
 def index_chapter(soup, cid, ed, records):
     """Give every paragraph an id and add its text to the search index, split
     at Pope's page breaks so that each hit carries the page it is on."""
@@ -123,6 +126,9 @@ def index_chapter(soup, cid, ed, records):
                 state["page"] = page
             elif name == "a" and "footnote-ref" in cls:
                 fnpage[el["href"][1:]] = page
+            elif name == "span" and "ref" in cls and page:
+                for r in parse_refs(el.get_text()):
+                    SCRIPTURE.append((*r, ed["cite"], page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
                 margin = el.find_parent(class_=["side", "ref"])
                 seg.append(f" {el} " if margin else str(el))
@@ -181,8 +187,97 @@ def build_editions(records):
             (OUT / "content" / f"{cid}.html").write_text(frag)
             chapters.append({"id": cid, "title": title, "pages": [pages[0], pages[-1]] if pages else [],
                              "allpages": pages, "secs": secs})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref")} | {"chapters": chapters})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan")} | {"chapters": chapters})
     return manifest
+
+
+# ---- Scripture index -----------------------------------------------------------
+
+BOOKS = [  # (name, abbreviations Pope uses)
+    ("Genesis", "Gen"), ("Exodus", "Ex Exod"), ("Leviticus", "Lev"), ("Numbers", "Numb Num"),
+    ("Deuteronomy", "Deut"), ("Joshua", "Josh"), ("Judges", "Judg Judges"), ("Ruth", "Ruth"),
+    ("1 Samuel", "1 Sam"), ("2 Samuel", "2 Sam"), ("1 Kings", "1 Kings 1 Kgs"), ("2 Kings", "2 Kings 2 Kgs"),
+    ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
+    ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
+    ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
+    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Ezekiel"), ("Daniel", "Dan"),
+    ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
+    ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
+    ("Zechariah", "Zech"), ("Malachi", "Mal"),
+    ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
+    ("Romans", "Rom"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
+    ("Ephesians", "Eph Ephes"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
+    ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
+    ("Philemon", "Philem"), ("Hebrews", "Heb"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
+    ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
+    ("Jude", "Jude"), ("Revelation", "Rev"),
+    ("Tobit", "Tob"), ("Wisdom of Solomon", "Wisd Wis"), ("Ecclesiasticus (Sirach)", "Ecclus"),
+    ("Baruch", "Baruch Bar"), ("1 Maccabees", "1 Macc"), ("2 Maccabees", "2 Macc"),
+]
+ABBR = {}
+for i, (name, ab) in enumerate(BOOKS):
+    toks = ab.split()
+    j = 0
+    while j < len(toks):
+        if toks[j] in "123" and j + 1 < len(toks):
+            ABBR[toks[j] + " " + toks[j + 1]] = i; j += 2
+        else:
+            ABBR[toks[j]] = i; j += 1
+ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
+CITE = re.compile(r"(?:(?P<book>(?:[1-3] )?[A-Z][a-z]+)\.?\s+)?(?P<ch>[ivxlc]+)\b\.?(?:\s*(?P<vs>\d+(?:\s*(?:--|–|-|,)\s*\d+)*))?")
+
+
+def roman(r):
+    n = 0
+    for a, b in zip(r, r[1:] + " "):
+        v = ROMAN[a]
+        n += -v if b != " " and ROMAN.get(b, 0) > v else v
+    return n
+
+
+def parse_refs(text):
+    """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
+    out, book = [], None
+    text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
+    for m in CITE.finditer(text):
+        if m.group("book"):
+            book = ABBR.get(m.group("book"))
+        if book is None:
+            continue
+        vs = m.group("vs")
+        first = int(re.match(r"\d+", vs).group()) if vs else 0
+        ch = roman(m.group("ch"))
+        printed = f'{ch}:{re.sub(r"\s*(--|-)\s*", "–", re.sub(r"\s*,\s*", ", ", vs))}' if vs else str(ch)
+        out.append((book, ch, first, printed))
+    return out
+
+
+def build_scripture(refs, manifest):
+    """refs: (book, chapter, verse, printed, edition label, page, anchor)."""
+    from collections import defaultdict
+    by = defaultdict(lambda: defaultdict(list))
+    for b, ch, v, printed, cite, page, anchor in refs:
+        by[b][(ch, v, printed)].append((cite, page, anchor))
+    books = sorted(by)
+    out = ['<div class="text sidx"><h1>Index of Scripture references</h1>'
+           f'<p class="lede">Every Scripture reference in Pope\'s margins, in the order of the books of the Bible, '
+           f'with the pages where he cites it. Chapters and verses are given here in Arabic numerals; the text keeps Pope\'s own form. {len(refs)} references so far; the index grows as each volume is added.</p>',
+           '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
+    for i in books:
+        out.append(f'<h3 id="scripture-{i}">{html.escape(BOOKS[i][0])}</h3><ul>')
+        for (ch, v, printed), places in sorted(by[i].items()):
+            groups = {}
+            for cite, page, anchor in places:
+                g = groups.setdefault(cite, {})
+                g.setdefault(page, anchor)
+            parts = []
+            for cite, pages in groups.items():
+                ps = ", ".join(f'<a href="#{a}">{html.escape(pg)}</a>' for pg, a in pages.items())
+                parts.append(f'{html.escape(cite)}, {"pp." if len(pages) > 1 else "p."}&#160;{ps}')
+            out.append(f'<li><span class="sref">{html.escape(printed)}</span> {"; ".join(parts)}</li>')
+        out.append("</ul>")
+    out.append("</div>")
+    (OUT / "content" / "scripture.html").write_text("\n".join(out))
 
 
 # ---- comparison -------------------------------------------------------------
@@ -191,13 +286,15 @@ LABEL = re.compile(r"\[\]\{#([\w-]+)\}")
 BLOCKISH = re.compile(r"^(#+ .*|\[\]\{\.pb n=\"\w+\"\}\s*|\s*)$")
 
 
-def chunks(md, stop=None):
-    """Split a chapter into passages, one per paragraph label, in Markdown."""
+def chunks(md, stop=None, marks=False):
+    """Split a chapter into passages, one per paragraph label, in Markdown.
+    With marks=True, each passage also lists the footnote ids it cites."""
     md = re.sub(r"^---\n.*?\n---\n", "", md, flags=re.S)
     if stop:
         md = md.split(stop)[0]
     md = re.sub(r"^\[\^[\w-]+\]:.*$", "", md, flags=re.M)      # footnote texts
-    md = re.sub(r"\[\^[\w-]+\]", "", md)                         # footnote marks
+    if not marks:
+        md = re.sub(r"\[\^[\w-]+\]", "", md)                     # footnote marks
     md = re.sub(r"^:::.*$", "", md, flags=re.M)                  # thesis fences
     parts = LABEL.split(md)
     out, carry = [], parts[0]
@@ -209,7 +306,11 @@ def chunks(md, stop=None):
         while lines and BLOCKISH.match(lines[-1]):
             tail.insert(0, lines.pop())
         text = carry + "\n".join(lines)
-        out.append([parts[i], re.sub(r"^(\d+|[IVX]+)\. ", r"\1\\. ", text, flags=re.M)])
+        text = re.sub(r"^(\d+|[IVX]+)\. ", r"\1\\. ", text, flags=re.M)
+        if marks:
+            out.append([parts[i], re.findall(r"\[\^([\w-]+)\]", text)])
+        else:
+            out.append([parts[i], text])
         carry = "\n".join(tail) + "\n"
     return out
 
@@ -302,6 +403,18 @@ def build_compare(c):
     new = chunks((ROOT / c["new"]).read_text(), c.get("stop"))
     cid = lambda path, ed: f"{ed}-{slug(Path(path))}"
     oc, nc = cid(c["old"], "e75"), cid(c["new"], "v1")
+    src = (ROOT / c["new"]).read_text()
+    defs = dict(re.findall(r"^\[\^([\w-]+)\]:\s*(.*)$", src, flags=re.M))
+    notes_of = dict(chunks(src, c.get("stop"), marks=True))
+    def ny(label):
+        out = []
+        for m in notes_of.get(label, []):
+            t = defs.get(m, "")
+            if "New York" in t and not re.search(r"both London and New York|in both", t):
+                body = re.sub(r"^<p>|</p>\s*$", "", pandoc(re.sub(r"^(Ed\.:?|NY:)\s*", "", t)).strip())
+                pg = re.match(r"p(\w+)-", m)
+                out.append(f'<li><b>p. {pg.group(1) if pg else "?"}</b> {body}</li>')
+        return out
     rows = []
     for label, nmd in new:
         omd = old.get(label, "")
@@ -313,10 +426,11 @@ def build_compare(c):
         dl, dr, same = diff_html(ot, nt)
         rows.append({"label": label, "note": c["notes"].get(label, ""),
                      "old": ofrag, "new": nfrag, "dold": dl, "dnew": dr,
-                     "ow": len(ow), "nw": len(nw), "same": same})
+                     "ow": len(ow), "nw": len(nw), "same": same, "ny": ny(label)})
     out = [f'<h1>Compare the editions</h1><p class="lede">{html.escape(c["title"])}: first edition (1875, {c["old_pages"]}) '
            f'beside the second edition ({c["new_pages"]}). Each row pairs passages that carry the same paragraph label.</p>',
            '<div class="cmpbar"><label><input type="checkbox" id="showdiff" checked> Highlight changed wording</label>'
+           '<label><input type="checkbox" id="showny" checked> New York 1881 readings</label>'
            '<span class="key"><del>only in 1875</del> <ins>new in the second edition</ins></span></div>',
            '<div class="cmp"><div class="cmphead"><span>1875</span><span>Second edition</span></div>']
     for r in rows:
@@ -332,7 +446,9 @@ def build_compare(c):
             f'<span class="note">{html.escape(r["note"])}</span></div>'
             f'<div class="pair"><div class="col old"><div class="printed">{r["old"] or "<p class=none>No matching passage in 1875.</p>"}</div>'
             f'<div class="diff">{r["dold"] or "<p class=none>No matching passage in 1875.</p>"}</div></div>'
-            f'<div class="col new"><div class="printed">{r["new"]}</div><div class="diff">{r["dnew"]}</div></div></div></section>')
+            f'<div class="col new"><div class="printed">{r["new"]}</div><div class="diff">{r["dnew"]}</div>'
+            + (f'<div class="ny"><div class="nyh">New York printing, 1881</div><ul>{"".join(r["ny"])}</ul></div>' if r["ny"] else '')
+            + '</div></div></section>')
     out.append("</div>")
     (OUT / "content" / f'{c["id"]}.html').write_text("\n".join(out))
     return {"id": c["id"], "title": c["title"]}
@@ -353,6 +469,7 @@ def main():
     manifest = build_editions(records)
     (OUT / "content" / "search.json").write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")))
     comps = [build_compare(c) for c in COMPARE]
+    build_scripture(SCRIPTURE, manifest)
     build_about()
     data = json.dumps({"editions": manifest, "compare": comps}, ensure_ascii=False)
     tpl = (ROOT / "site" / "template.html").read_text()

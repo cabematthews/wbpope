@@ -20,6 +20,7 @@ header a{color:var(--ink);text-decoration:none;font:400 16px var(--ui)}
 header a:hover,header a[aria-current]{color:var(--acc)}
 header .brand{margin-right:auto;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 header a.home{font:300 21px var(--ui)}header a.home b{font-weight:700}
+header .beta{font:500 11px/1 var(--ui);letter-spacing:.03em;color:#fff;background:#cc5500;border-radius:4px;padding:4px 6px;align-self:center;cursor:help}
 header a.me{font-size:14px;color:var(--soft)}
 header form{display:flex;gap:6px;align-items:center}
 header select,header input,header button{font:15px var(--ui);height:36px;border-radius:4px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:0 8px}
@@ -110,7 +111,7 @@ footer a{color:var(--acc);text-decoration:none}
 </head>
 <body>
 <header><nav>
- <span class="brand"><a class="home" href="#home">William Burt Pope</a><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <span class="brand"><a class="home" href="#home">William Burt Pope</a><span class="beta" title="This edition is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
  <a class="nav" href="#v1">compendium</a>
  <a class="nav" href="#e75">1875 edition</a>
  <a class="nav" href="#compare-attributes">compare</a>

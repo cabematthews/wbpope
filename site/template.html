@@ -88,6 +88,9 @@ del{background:var(--del);text-decoration:line-through;text-decoration-color:var
 .none{color:var(--soft);font-style:italic}
 @media(max-width:700px){html{scroll-padding-top:120px}.pair{grid-template-columns:1fr;gap:6px}.col.old{border-left:3px solid var(--del);padding-left:10px}.col.new{border-left:3px solid var(--ins);padding-left:10px}.cmphead{display:none}.cmpbar{top:96px}}
 footer{font:14px system-ui,sans-serif;color:var(--soft);text-align:center;padding:24px 16px;border-top:1px solid var(--rule)}
+#fnpop{position:absolute;z-index:9;max-width:min(26rem,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--acc);border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px;font-size:16px;line-height:1.45}
+#fnpop p{text-align:left;margin:0 0 .4em}#fnpop p:last-child{margin:0}
+#fnpop[hidden]{display:none}
 .loading{text-align:center;color:var(--soft)}
 </style>
 </head>
@@ -100,6 +103,7 @@ footer{font:14px system-ui,sans-serif;color:var(--soft);text-align:center;paddin
  <a href="#about">About</a>
  <form id="go" aria-label="Go to a cited page"><select id="goed" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
 </nav></header>
+<div id="fnpop" role="tooltip" hidden></div>
 <main id="main"><p class="loading">Loading the edition…</p></main>
 <footer>A digital edition of the writings of William Burt Pope (1822–1903). Page numbers in boxes are those of the printed volumes, for citation.</footer>
 <script>
@@ -156,6 +160,25 @@ async function route(){
     show('nf','<p class="lede">Not found. <a href="#home">Return to the start.</a></p>');
   }catch(err){main.innerHTML='<p class="lede">This part of the edition could not be loaded.</p>';cur=null}
 }
+const pop=$('fnpop');let hideT;
+function showNote(a){
+  const li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+  clearTimeout(hideT);const c=li.cloneNode(true);c.querySelectorAll('.footnote-back').forEach(x=>x.remove());
+  pop.innerHTML='';pop.append(...c.childNodes);pop.hidden=false;
+  const r=a.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  let x=Math.min(Math.max(12,r.left+scrollX-w/2),scrollX+innerWidth-w-12);
+  let y=r.bottom+scrollY+8;if(r.bottom+h+16>innerHeight&&r.top>h+80)y=r.top+scrollY-h-8;
+  pop.style.left=x+'px';pop.style.top=y+'px';
+}
+const hideSoon=()=>{hideT=setTimeout(()=>pop.hidden=true,250)};
+main.addEventListener('mouseover',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
+main.addEventListener('mouseout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
+main.addEventListener('focusin',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
+main.addEventListener('focusout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
+pop.addEventListener('mouseenter',()=>clearTimeout(hideT));pop.addEventListener('mouseleave',hideSoon);
+main.addEventListener('click',ev=>{const a=ev.target.closest('a.footnote-ref');if(a&&matchMedia('(hover:none)').matches){ev.preventDefault();showNote(a)}});
+document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#fnpop,a.footnote-ref'))pop.hidden=true});
+addEventListener('hashchange',()=>pop.hidden=true);
 addEventListener('hashchange',route);
 $('go').addEventListener('submit',ev=>{ev.preventDefault();const n=$('gopg').value.trim().replace(/\D/g,'');if(n)location.hash=$('goed').value+'-p'+n});
 main.addEventListener('change',ev=>{if(ev.target.id=='showdiff')ev.target.closest('main').querySelector('.cmp').classList.toggle('on',ev.target.checked)});

@@ -7,3 +7,7 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Comparison text:** first edition (London, 1875, one volume), in `ed1875/`, with paragraph labels shared with the second edition.
 
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
+
+## Website
+
+`python3 site/build.py` builds the reading website into `site/_site/` (needs pandoc and Python's beautifulsoup4). It has one page per chapter with Pope's page numbers, margin notes and footnotes, a go-to-page box for citations (links like `#v1-p306`), and a side-by-side comparison of the editions for passages that carry paragraph labels (`COMPARE` in `site/build.py`). The output is a plain static folder that any web host can serve.

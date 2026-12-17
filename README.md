@@ -11,3 +11,9 @@ Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and
 ## Website
 
 `python3 site/build.py` builds the reading website into `site/_site/` (needs pandoc and Python's beautifulsoup4). It has one page per chapter with Pope's page numbers, margin notes and footnotes, a go-to-page box for citations (links like `#v1-p306`), and a side-by-side comparison of the editions for passages that carry paragraph labels (`COMPARE` in `site/build.py`). The output is a plain static folder that any web host can serve.
+
+The public site is at <https://cabematthews.com/wbpope/>. `.github/workflows/pages.yml` rebuilds and publishes it with GitHub Pages each time a change is merged into `main`.
+
+## License
+
+Pope's text is public domain. The editorial work and the website are © 2026 Cabe Matthews, licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See `LICENSE`.

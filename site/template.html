@@ -183,6 +183,17 @@ main.addEventListener('focusin',ev=>{const a=ev.target.closest('a.footnote-ref')
 main.addEventListener('focusout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
 pop.addEventListener('mouseenter',()=>clearTimeout(hideT));pop.addEventListener('mouseleave',hideSoon);
 main.addEventListener('click',ev=>{const a=ev.target.closest('a.footnote-ref');if(a&&matchMedia('(hover:none)').matches){ev.preventDefault();showNote(a)}});
+main.addEventListener('click',ev=>{
+  if(ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;
+  const a=ev.target.closest('a[href^="#"]');if(!a)return;
+  const id=decodeURIComponent(a.getAttribute('href').slice(1)),t=id&&document.getElementById(id);
+  if(!t||t.closest('#fnpop'))return;
+  ev.preventDefault();
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  if(t.matches('a.pb'))t.classList.add('hit');
+  t.scrollIntoView({block:'start'});
+  try{history.replaceState(null,'','#'+id)}catch(e){}
+});
 document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#fnpop,a.footnote-ref'))pop.hidden=true});
 addEventListener('hashchange',()=>pop.hidden=true);
 addEventListener('hashchange',route);

@@ -47,6 +47,7 @@ a.pb:target,a.pb.hit{background:var(--acc);color:var(--bg)}
  .thesis .side,.thesis .ref{margin-left:-11rem}
 }
 @media(min-width:1100px){
+ .text .cmp-link{float:right;margin:.35em -7rem 0 0}
  .text{max-width:38rem}
  .side,.ref{float:left;clear:left;width:11rem;margin:.25em 0 .4em -12.5rem;text-align:right;line-height:1.3}
  .ref{margin-top:0}
@@ -106,6 +107,26 @@ footer a{color:var(--acc);text-decoration:none}
 #fnpop{position:absolute;z-index:9;max-width:min(26rem,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-top:3px solid var(--acc);border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px;font-size:16px;line-height:1.45}
 #fnpop p{text-align:left;margin:0 0 .4em}#fnpop p:last-child{margin:0}
 #fnpop[hidden]{display:none}
+.cmp-link{font:500 11px/1 var(--ui);color:var(--acc);border:1px solid var(--acc);border-radius:10px;padding:2px 7px;margin-right:6px;vertical-align:2px;text-decoration:none!important;white-space:nowrap}
+.rowhead .ctx{color:var(--soft)}
+.text p.hit,.text li.hit,.text h2.hit,.text h3.hit,.text h4.hit,.text h5.hit{background:light-dark(#fdf1e8,#26323a);border-radius:4px;box-shadow:0 0 0 6px light-dark(#fdf1e8,#26323a)}
+.search{max-width:46rem;margin:auto;font-family:var(--ui)}
+.search h1{font:300 36px/1.1 var(--ui);text-align:left}
+.search form{display:flex;gap:8px;margin:12px 0}
+.search input{flex:1;font:16px var(--ui);height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+.search button{font:500 16px var(--ui);height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--acc);color:#fff;cursor:pointer}
+.search .hint{font:300 14px/1.5 var(--ui);color:var(--soft)}
+.res{list-style:none;padding:0;margin:0}
+.res li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.res .where{font:400 14px var(--ui);color:var(--soft)}
+.res .where a{font-weight:500}
+.res .snip{font:17px/1.5 "EB Garamond",Georgia,serif;margin-top:2px}
+mark{background:light-dark(#fde3cf,#24505d);color:inherit;padding:0 1px;border-radius:2px}
+.cite p{font-size:16px;margin:0 0 .5em;text-align:left}
+.cite .btns{display:flex;gap:8px;flex-wrap:wrap}
+.cite button{font:500 14px var(--ui);min-height:36px;padding:0 12px;border-radius:4px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}
+.cite button.done{background:var(--acc);color:#fff}
+.cite .lab{font:500 12px var(--ui);color:var(--soft);margin-bottom:4px}
 .loading{text-align:center;color:var(--soft)}
 </style>
 </head>
@@ -116,6 +137,7 @@ footer a{color:var(--acc);text-decoration:none}
  <a class="nav" href="#e75">1875 edition</a>
  <a class="nav" href="#compare-attributes">compare</a>
  <a class="nav" href="#about">about</a>
+ <a class="nav" href="#search">search</a>
  <form id="go" aria-label="Go to a cited page"><select id="goed" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
 </nav></header>
 <div id="fnpop" role="tooltip" hidden></div>
@@ -164,6 +186,7 @@ async function route(){
   document.querySelectorAll('header a.nav').forEach(a=>{const k=a.getAttribute('href').slice(1);const on=h==k||h.startsWith(k+'-')||(k=='v1'&&/^v\d/.test(h));on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   try{
     if(h=='home')return show(h,home());
+    if(h=='search'){await show(h,searchView);if(lastQ)runSearch(lastQ);$('sq')?.focus();return}
     if(h=='about')return show(h,async()=>`<div class="text"><h1>About this edition</h1>${await get('about')}</div>`);
     const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
     if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
@@ -191,7 +214,7 @@ main.addEventListener('mouseover',ev=>{const a=ev.target.closest('a.footnote-ref
 main.addEventListener('mouseout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
 main.addEventListener('focusin',ev=>{const a=ev.target.closest('a.footnote-ref');if(a)showNote(a)});
 main.addEventListener('focusout',ev=>{if(ev.target.closest('a.footnote-ref'))hideSoon()});
-pop.addEventListener('mouseenter',()=>clearTimeout(hideT));pop.addEventListener('mouseleave',hideSoon);
+pop.addEventListener('mouseenter',()=>clearTimeout(hideT));pop.addEventListener('mouseleave',()=>{if(!pop.querySelector('.cite'))hideSoon()});
 main.addEventListener('click',ev=>{const a=ev.target.closest('a.footnote-ref');if(a&&matchMedia('(hover:none)').matches){ev.preventDefault();showNote(a)}});
 main.addEventListener('click',ev=>{
   if(ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;
@@ -204,8 +227,49 @@ main.addEventListener('click',ev=>{
   t.scrollIntoView({block:'start'});
   try{history.replaceState(null,'','#'+id)}catch(e){}
 });
-document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#fnpop,a.footnote-ref'))pop.hidden=true});
+document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#fnpop,a.footnote-ref,a.pb'))pop.hidden=true});
 addEventListener('hashchange',()=>pop.hidden=true);
+
+const ART='https://claude.ai/artifact/BJTA7TpDzK2zy8nqZyUfWT';
+const BASE=/cabematthews\.com$|github\.io$/.test(location.hostname)?location.origin+location.pathname:ART;
+const edOf=id=>M.editions.find(e=>id.startsWith(e.id+'-'));
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/æ/g,'ae').replace(/œ/g,'oe');
+let IDX=null,lastQ='';
+async function searchView(){
+  return `<div class="search"><h1>Search</h1><form id="sf"><input id="sq" type="search" placeholder="A word or phrase" aria-label="Search the edition" value="${esc(lastQ)}"><button>Search</button></form>
+  <p class="hint">Finds every passage that contains all the words. Put a phrase in "quotation marks" to find it exactly. Accents and capitals are ignored. Margin notes and footnotes are searched too.</p><div id="sr"></div></div>`;
+}
+async function runSearch(q){
+  lastQ=q;const out=$('sr');if(!out)return;
+  q=q.trim();if(!q){out.innerHTML='';return}
+  if(!IDX){out.innerHTML='<p class="hint">Loading the search index…</p>';IDX=(await fetch('content/search.json').then(r=>r.json())).map(r=>[...r,fold(r[3])])}
+  const phrases=[...q.matchAll(/"([^"]+)"|(\S+)/g)].map(m=>fold(m[1]||m[2]).replace(/^[^\w\u0370-\u03ff\u0590-\u05ff]+|[^\w\u0370-\u03ff\u0590-\u05ff]+$/g,'')).filter(Boolean);
+  if(!phrases.length){out.innerHTML='';return}
+  const hits=IDX.filter(r=>phrases.every(p=>r[5].includes(p)));
+  const rx=new RegExp('('+phrases.map(p=>p.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+  const snip=r=>{const f=r[5],i=Math.max(0,f.indexOf(phrases[0])),a=Math.max(0,i-90),b=Math.min(r[3].length,i+phrases[0].length+150);
+    const t=(a?'… ':'')+r[3].slice(a,b)+(b<r[3].length?' …':'');
+    return esc(t).replace(new RegExp('('+phrases.map(p=>esc(p).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),'<mark>$1</mark>')};
+  out.innerHTML=`<p class="hint">${hits.length?hits.length+' passage'+(hits.length>1?'s':''):'No passages'} found${hits.length>200?'; showing the first 200':''}.</p><ul class="res">`+
+    hits.slice(0,200).map(r=>{const c=chap[r[0]],e=c.ed;return `<li><div class="where"><a href="#${r[2]}">${esc(e.cite)}, p. ${esc(r[1]||'?')}</a> · ${esc(c.title)}${r[4]=='n'?' · footnote':r[4]=='h'?' · heading':''}</div><div class="snip">${snip(r)}</div></li>`}).join('')+'</ul>';
+}
+main.addEventListener('submit',ev=>{if(ev.target.id=='sf'){ev.preventDefault();runSearch($('sq').value)}});
+function citeFor(pbId){
+  const e=edOf(pbId),n=pbId.slice(e.id.length+2);
+  const txt=`William Burt Pope, A Compendium of Christian Theology, ${e.ref}${n}.`;
+  return {html:`William Burt Pope, <i>A Compendium of Christian Theology</i>, ${esc(e.ref)}${esc(n)}.`,txt,link:BASE+'#'+pbId,label:`${e.cite}, p. ${n}`};
+}
+async function copy(text,btn){try{await navigator.clipboard.writeText(text);btn.classList.add('done');btn.textContent='Copied'}catch(e){btn.textContent='Select and copy the text above'}}
+function showCite(a){
+  const c=citeFor(a.id);clearTimeout(hideT);
+  pop.innerHTML=`<div class="cite"><div class="lab">Cite ${esc(c.label)}</div><p>${c.html}</p><p style="font-size:13px;word-break:break-all;color:var(--soft)">${esc(c.link)}</p><div class="btns"><button data-copy="t">Copy citation</button><button data-copy="l">Copy link</button></div></div>`;
+  pop.hidden=false;pop.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy=='t'?c.txt:c.link,b)));
+  const r=a.getBoundingClientRect(),w=pop.offsetWidth;
+  pop.style.left=Math.min(Math.max(12,r.left+scrollX-w/2),scrollX+innerWidth-w-12)+'px';pop.style.top=(r.bottom+scrollY+8)+'px';
+}
+main.addEventListener('click',ev=>{const a=ev.target.closest('a.pb');if(!a)return;ev.preventDefault();
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));a.classList.add('hit');
+  try{history.replaceState(null,'','#'+a.id)}catch(e){}showCite(a)},true);
 addEventListener('hashchange',route);
 $('go').addEventListener('submit',ev=>{ev.preventDefault();const n=$('gopg').value.trim().replace(/\D/g,'');if(n)location.hash=$('goed').value+'-p'+n});
 main.addEventListener('change',ev=>{if(ev.target.id=='showdiff')ev.target.closest('main').querySelector('.cmp').classList.toggle('on',ev.target.checked)});

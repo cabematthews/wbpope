@@ -18,13 +18,17 @@ ROMAN = {1: "I", 2: "II", 3: "III"}
 # Editions shown on the site. Each chapter file becomes one page.
 EDITIONS = [
     {"id": "v1", "work": "Compendium, 2nd ed.", "label": "Vol. I", "cite": "Vol. I",
-     "title": "Second edition, Volume I (London, 1879)", "glob": "vol1/*.md"},
+     "title": "Second edition, Volume I (London, 1879)", "glob": "vol1/*.md",
+     "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 1:"},
     {"id": "v2", "work": "Compendium, 2nd ed.", "label": "Vol. II", "cite": "Vol. II",
-     "title": "Second edition, Volume II (London, 1877)", "glob": "vol2/*.md"},
+     "title": "Second edition, Volume II (London, 1877)", "glob": "vol2/*.md",
+     "ref": "2nd ed. (London: Wesleyan Conference Office, 1877), 2:"},
     {"id": "v3", "work": "Compendium, 2nd ed.", "label": "Vol. III", "cite": "Vol. III",
-     "title": "Second edition, Volume III (London, 1879)", "glob": "vol3/*.md"},
+     "title": "Second edition, Volume III (London, 1879)", "glob": "vol3/*.md",
+     "ref": "2nd ed. (London: Wesleyan Conference Office, 1879), 3:"},
     {"id": "e75", "work": "Compendium, 1st ed.", "label": "1875", "cite": "1875",
-     "title": "First edition (London, 1875, one volume)", "glob": "ed1875/*.md"},
+     "title": "First edition (London, 1875, one volume)", "glob": "ed1875/*.md",
+     "ref": "1st ed. (London: Wesleyan Conference Office, 1875), "},
 ]
 
 # Side-by-side comparisons: (1875 file, 2nd-ed file, where the 2nd-ed passage stops).
@@ -79,7 +83,59 @@ def page_markers(frag, ed):
     return re.sub(r'<span class="pb" data-n="(\w+)"></span>', rep, frag)
 
 
-def build_editions():
+def compare_links():
+    """For each source file in a comparison, the labels that have a comparison row."""
+    links = {}
+    for c in COMPARE:
+        labels = [l for l, _ in chunks((ROOT / c["new"]).read_text(), c.get("stop"))]
+        for f in (c["old"], c["new"]):
+            links[f] = (c["id"], set(labels))
+    return links
+
+
+def index_chapter(soup, cid, ed, records):
+    """Give every paragraph an id and add its text to the search index, split
+    at Pope's page breaks so that each hit carries the page it is on."""
+    page, fnpage, n = None, {}, 0
+    skip = ["footnote-ref", "footnote-back", "cmp-link", "pb"]
+    blocks = [b for b in soup.find_all(["p", "h1", "h2", "h3", "h4", "h5", "h6"])
+              if not b.find_parent(["p", "aside", "section", "li"])]
+    for b in blocks:
+        if not b.get("id"):
+            n += 1
+            b["id"] = f"{cid}-s{n}"
+        kind = "h" if b.name[0] == "h" else ""
+        seg = []
+        state = {"page": page, "anchor": b["id"]}
+        def flush():
+            t = re.sub(r"\s+", " ", "".join(seg)).strip()
+            if t and state["page"]:
+                records.append([cid, state["page"], state["anchor"], t, kind])
+            seg.clear()
+        for el in b.descendants:
+            name = getattr(el, "name", None)
+            cls = (el.get("class") or []) if name else []
+            if name == "a" and "pb" in cls:
+                page = el.get_text()
+                if re.search(r"\w", "".join(seg)):
+                    flush()
+                    state["anchor"] = el["id"]
+                state["page"] = page
+            elif name == "a" and "footnote-ref" in cls:
+                fnpage[el["href"][1:]] = page
+            elif name is None and not el.find_parent(class_=skip):
+                margin = el.find_parent(class_=["side", "ref"])
+                seg.append(f" {el} " if margin else str(el))
+        flush()
+    for li in soup.select(".footnotes li"):
+        t = re.sub(r"\s+", " ", "".join(x for x in li.find_all(string=True)
+                                          if not x.find_parent(class_=skip))).strip()
+        if t and li.get("id"):
+            records.append([cid, fnpage.get(li["id"], ""), li["id"], t, "n"])
+
+
+def build_editions(records):
+    links = compare_links()
     manifest = []
     for ed in EDITIONS:
         files = sorted(ROOT.glob(ed["glob"]))
@@ -109,12 +165,23 @@ def build_editions():
                         head.append(nxt.find("a"))   # keep the editor's note mark
                         nxt.decompose()
                     ht.decompose()
-                    frag = str(soup)
+            rel = str(f.relative_to(ROOT))
+            if rel in links:
+                comp, labels = links[rel]
+                for lab in labels:
+                    sp = soup.find(id=f"{cid}-{lab}")
+                    if sp:
+                        a = soup.new_tag("a", href=f"#{comp}-{lab}", attrs={"class": "cmp-link",
+                              "title": "Compare this passage with the other edition"})
+                        a.string = "compare"
+                        sp.insert_after(a)
+            index_chapter(soup, cid, ed, records)
+            frag = str(soup)
             title = meta.get("title", slug(f))
             (OUT / "content" / f"{cid}.html").write_text(frag)
             chapters.append({"id": cid, "title": title, "pages": [pages[0], pages[-1]] if pages else [],
                              "allpages": pages, "secs": secs})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite")} | {"chapters": chapters})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref")} | {"chapters": chapters})
     return manifest
 
 
@@ -233,6 +300,8 @@ def diff_html(a, b):
 def build_compare(c):
     old = dict(chunks((ROOT / c["old"]).read_text()))
     new = chunks((ROOT / c["new"]).read_text(), c.get("stop"))
+    cid = lambda path, ed: f"{ed}-{slug(Path(path))}"
+    oc, nc = cid(c["old"], "e75"), cid(c["new"], "v1")
     rows = []
     for label, nmd in new:
         omd = old.get(label, "")
@@ -258,6 +327,8 @@ def build_compare(c):
             f'<div class="rowhead"><a href="#{c["id"]}-{r["label"]}" class="lab">{r["label"]}</a>'
             f'<span class="grow">{grow}</span>'
             f'<span class="bar" title="{kept}% of the second-edition wording is carried over from 1875"><i style="width:{kept}%"></i></span>'
+            f'<span class="ctx">read in context: <a href="#{nc}-{r["label"]}">second edition</a>'
+            + (f' · <a href="#{oc}-{r["label"]}">1875</a>' if r["ow"] else '') + '</span>'
             f'<span class="note">{html.escape(r["note"])}</span></div>'
             f'<div class="pair"><div class="col old"><div class="printed">{r["old"] or "<p class=none>No matching passage in 1875.</p>"}</div>'
             f'<div class="diff">{r["dold"] or "<p class=none>No matching passage in 1875.</p>"}</div></div>'
@@ -278,7 +349,9 @@ def build_about():
 
 def main():
     (OUT / "content").mkdir(parents=True, exist_ok=True)
-    manifest = build_editions()
+    records = []
+    manifest = build_editions(records)
+    (OUT / "content" / "search.json").write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")))
     comps = [build_compare(c) for c in COMPARE]
     build_about()
     data = json.dumps({"editions": manifest, "compare": comps}, ensure_ascii=False)

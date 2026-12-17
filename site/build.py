@@ -236,7 +236,7 @@ def roman(r):
 
 
 def parse_refs(text):
-    """Scripture references in a margin note, as (book index, chapter, first verse, as printed)."""
+    """Scripture references in a margin note, as (book index, chapter, first verse, label 1:1)."""
     out, book = [], None
     text = re.sub(r"^(Compare|Comp\.|See|Cf\.)\s+", "", text.strip())
     for m in CITE.finditer(text):
@@ -246,8 +246,9 @@ def parse_refs(text):
             continue
         vs = m.group("vs")
         first = int(re.match(r"\d+", vs).group()) if vs else 0
-        printed = (m.group("ch") + "." + (" " + re.sub(r"\s*(--|-)\s*", "–", vs) if vs else "")).strip()
-        out.append((book, roman(m.group("ch")), first, printed))
+        ch = roman(m.group("ch"))
+        printed = f'{ch}:{re.sub(r"\s*(--|-)\s*", "–", re.sub(r"\s*,\s*", ", ", vs))}' if vs else str(ch)
+        out.append((book, ch, first, printed))
     return out
 
 
@@ -260,7 +261,7 @@ def build_scripture(refs, manifest):
     books = sorted(by)
     out = ['<div class="text sidx"><h1>Index of Scripture references</h1>'
            f'<p class="lede">Every Scripture reference in Pope\'s margins, in the order of the books of the Bible, '
-           f'with the pages where he cites it. {len(refs)} references so far; the index grows as each volume is added.</p>',
+           f'with the pages where he cites it. Chapters and verses are given here in Arabic numerals; the text keeps Pope\'s own form. {len(refs)} references so far; the index grows as each volume is added.</p>',
            '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
     for i in books:
         out.append(f'<h3 id="scripture-{i}">{html.escape(BOOKS[i][0])}</h3><ul>')

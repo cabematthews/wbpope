@@ -111,7 +111,7 @@ footer a{color:var(--acc);text-decoration:none}
 </head>
 <body>
 <header><nav>
- <span class="brand"><a class="home" href="#home">William Burt Pope</a><span class="beta" title="This edition is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
+ <span class="brand"><a class="home" href="#home"><b>William Burt</b> Pope</a><span class="beta" title="This edition is a work in progress: texts and features are still being added and checked.">beta</span><a class="me" href="https://www.cabematthews.com/">edited by Cabe Matthews</a></span>
  <a class="nav" href="#v1">compendium</a>
  <a class="nav" href="#e75">1875 edition</a>
  <a class="nav" href="#compare-attributes">compare</a>
@@ -135,7 +135,7 @@ $('goed').innerHTML=M.editions.filter(live).map(e=>`<option value="${e.id}">${es
 
 function home(){
   const vols=M.editions.filter(e=>e.id[0]=='v');
-  return `<div class="title"><div class="small">A digital edition of the writings of</div><h1>William Burt Pope</h1><div class="by">Theologian of the Wesleyan Methodist Church, 1822–1903. Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
+  return `<div class="title"><div class="small">A digital edition of the writings of</div><h1><b>William Burt</b> Pope</h1><div class="by">Theologian of the Wesleyan Methodist Church, 1822–1903. Edited by <a href="https://www.cabematthews.com/">Cabe Matthews</a>.</div></div>
   <div class="works">
    <div class="work vol"><h2>A Compendium of Christian Theology</h2><p class="muted">Second edition, revised and enlarged, 1877–79. The main text of this edition.</p><ul>${vols.map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?e.chapters.length+' chapters, pp. '+e.chapters[0].pages[0]+'–'+e.chapters.at(-1).pages[1]:'In preparation'}</span></li>`).join('')}</ul></div>
    <div class="work"><h2>The First Edition, 1875</h2><p class="muted">One volume, kept to show how Pope's thought developed.</p><ul><li><a href="#e75">Sample: The Attributes of God</a><span>pp. 139–143. The full text is in preparation.</span></li><li><a href="#compare-attributes">Compare the editions side by side</a><span>1875 beside 1879, changed words highlighted</span></li></ul></div>

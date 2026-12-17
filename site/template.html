@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>William Burt Pope: a digital edition</title>
+<meta name="claude:search" content="A reading edition of William Burt Pope's Compendium of Christian Theology, set as a book page with the original page numbers, margin notes and footnotes. Readers open chapters, jump to a cited page, and compare the 1875 first edition with the second edition side by side with changed words highlighted. A scholarly digital text edition, like a critical edition reader.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16120f);--ink:light-dark(#1d1a17,#ece6dc);--soft:light-dark(#6b625a,#a99f94);--cloth:#5a1822;--cloth2:light-dark(#f6eeee,#2a1a1c);--acc:light-dark(#8e2232,#e39aa5);--rule:light-dark(#e3dcd4,#3a322c);--ins:light-dark(#d9efd9,#1f3b22);--del:light-dark(#f6d6d6,#4a1f24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+a{color:var(--acc)}
+header{background:var(--cloth);color:#fff;position:sticky;top:0;z-index:5}
+header nav{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:10px 16px}
+header a{color:#fff;text-decoration:none;font-size:17px}
+header a.home{font-weight:600;font-size:19px;margin-right:auto}
+header form{display:flex;gap:6px;align-items:center}
+header select,header input,header button{font:15px system-ui,sans-serif;height:36px;border-radius:4px;border:0;padding:0 8px}
+header input{width:5.5em}
+header button{background:#fff;color:var(--cloth);font-weight:600;cursor:pointer}
+main{max-width:1240px;margin:auto;padding:24px 16px 80px}
+.text{max-width:36rem;margin:auto}
+h1,h2,h3,h4,h5,h6{font-weight:600;line-height:1.15;text-align:center}
+h1{font-size:44px;margin:.4em 0}h2{font-size:34px}h3{font-size:26px}h4{font-size:22px;font-style:italic;font-weight:400}h5,h6{font-size:19px;font-style:italic;font-weight:400}
+p{margin:0 0 .9em;text-align:justify;hyphens:auto}
+.thesis{font-size:1.1em;line-height:1.55;margin:1.2em 0;padding:0 1em}
+.sc{font-variant:small-caps;letter-spacing:.02em}
+[lang=he]{font-family:"Noto Serif Hebrew",serif;unicode-bidi:isolate;direction:rtl}
+.side{display:block;font-size:15px;font-style:italic;color:var(--acc);line-height:1.3;margin:.2em 0}
+.ref{font-size:15px;color:var(--soft)}
+.ref::before{content:" ["}.ref::after{content:"] "}
+.minor-head{font-style:italic}
+a.pb{font:600 12px/1 system-ui,sans-serif;color:var(--acc);text-decoration:none;border:1px solid var(--acc);border-radius:3px;padding:1px 4px;margin:0 3px;vertical-align:2px}
+a.pb:target,a.pb.hit{background:var(--acc);color:var(--bg)}
+@media(min-width:1100px){
+ .text{max-width:38rem}
+ .side{float:left;clear:left;width:11rem;margin:.25em 0 .4em -12.5rem;text-align:right}
+ .ref{float:right;clear:right;width:9rem;margin:.25em -10.5rem .2em 0;text-align:left}
+ .ref::before,.ref::after{content:none}
+ .thesis .side{margin-left:-13.5rem}
+}
+.footnotes{font-size:16px;border-top:1px solid var(--rule);margin-top:3em}
+.footnotes hr{display:none}
+.footnotes p{text-align:left}
+.footnote-ref{font-size:12px;text-decoration:none}
+.lede{font-size:21px;text-align:center;max-width:40rem;margin:0 auto 1.5em;text-align:center}
+.muted{color:var(--soft)}
+.chapnav{display:flex;justify-content:space-between;gap:12px;font-size:17px;border-top:1px solid var(--rule);margin-top:2em;padding-top:1em}
+details.toc{font-size:17px;border:1px solid var(--rule);border-radius:6px;padding:8px 14px;margin:0 0 2em}
+details.toc summary{cursor:pointer;min-height:32px}
+details.toc a{text-decoration:none}
+.toc .l3{padding-left:1.2em}.toc .l4{padding-left:2.4em}
+/* home */
+.title{background:var(--cloth2);margin:-24px -16px 0;padding:56px 16px 48px;text-align:center}
+.title .small{font-size:18px;letter-spacing:.04em}
+.title h1{font-size:clamp(36px,6vw,58px);line-height:1.05;margin:.3em auto;max-width:14em}
+.title .by{font-size:24px;font-style:italic}
+.title .rule{width:120px;border-top:3px double var(--acc);margin:22px auto}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:40px}
+.work h2{text-align:left;font-size:26px;margin:0 0 .3em;border-bottom:2px solid var(--acc);padding-bottom:.2em}
+.work ul{list-style:none;padding:0;margin:0}
+.work li{padding:6px 0;border-bottom:1px solid var(--rule)}
+.work li span{color:var(--soft);font-size:16px;display:block}
+.vol li a{font-size:20px}
+/* compare */
+.cmpbar{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;align-items:center;font:16px system-ui,sans-serif;margin-bottom:1.5em;position:sticky;top:56px;background:var(--bg);padding:8px;z-index:2}
+.cmpbar input{width:20px;height:20px;vertical-align:-4px}
+ins{background:var(--ins);text-decoration:none}
+del{background:var(--del);text-decoration:line-through;text-decoration-color:var(--acc)}
+.cmphead{display:grid;grid-template-columns:1fr 1fr;gap:28px;font:600 15px system-ui,sans-serif;color:var(--soft)}
+.row{border-top:1px solid var(--rule);padding:14px 0 6px}
+.rowhead{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font:14px/1.4 system-ui,sans-serif;margin-bottom:10px}
+.rowhead .lab{font-weight:600;text-decoration:none}
+.rowhead .grow{color:var(--soft)}
+.bar{width:90px;height:8px;background:var(--ins);border-radius:4px;overflow:hidden;display:inline-block}
+.bar i{display:block;height:100%;background:var(--soft)}
+.rowhead .note{flex-basis:100%;color:var(--ink)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;font-size:17px}
+.pair p{text-align:left;hyphens:manual}
+.pair .side,.pair .ref{float:none;width:auto;margin:0;display:inline;text-align:left}
+.pair .side::before{content:"‹"}.pair .side::after{content:"› "}
+.pair h1,.pair h2,.pair h3,.pair h4{font-size:19px;text-align:left;margin:.4em 0}
+.cmp .diff{display:none}.cmp.on .diff{display:block}.cmp.on .printed{display:none}
+.none{color:var(--soft);font-style:italic}
+@media(max-width:700px){html{scroll-padding-top:120px}.pair{grid-template-columns:1fr;gap:6px}.col.old{border-left:3px solid var(--del);padding-left:10px}.col.new{border-left:3px solid var(--ins);padding-left:10px}.cmphead{display:none}.cmpbar{top:96px}}
+footer{font:14px system-ui,sans-serif;color:var(--soft);text-align:center;padding:24px 16px;border-top:1px solid var(--rule)}
+.loading{text-align:center;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><nav>
+ <a class="home" href="#home">W. B. Pope</a>
+ <a href="#v1">Compendium</a>
+ <a href="#e75">1875 edition</a>
+ <a href="#compare-attributes">Compare</a>
+ <a href="#about">About</a>
+ <form id="go" aria-label="Go to a cited page"><select id="goed" aria-label="Edition"></select><input id="gopg" inputmode="numeric" placeholder="page" aria-label="Page"><button>Go</button></form>
+</nav></header>
+<main id="main"><p class="loading">Loading the edition…</p></main>
+<footer>A digital edition of the writings of William Burt Pope (1822–1903). Page numbers in boxes are those of the printed volumes, for citation.</footer>
+<script>
+{
+const M=/*MANIFEST*/null;
+const $=i=>document.getElementById(i), main=$('main');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chap={}, pageOf={}, order=[];
+for(const e of M.editions){for(const c of e.chapters){c.ed=e;chap[c.id]=c;order.push(c);for(const p of c.allpages)pageOf[e.id+'-p'+p]=c.id}}
+const cache={};let cur=null;
+const get=async id=>cache[id]??=await fetch('content/'+id+'.html').then(r=>{if(!r.ok)throw r.status;return r.text()});
+const live=e=>e.chapters.length>0;
+$('goed').innerHTML=M.editions.filter(live).map(e=>`<option value="${e.id}">${esc(e.cite)}</option>`).join('');
+
+function home(){
+  const vols=M.editions.filter(e=>e.id[0]=='v');
+  return `<div class="title"><div class="small">A Digital Edition of the Writings of</div><h1>William Burt Pope</h1><div class="rule"></div><div class="by">Theologian of the Wesleyan Methodist Church, 1822–1903</div></div>
+  <div class="works">
+   <div class="work vol"><h2>A Compendium of Christian Theology</h2><p class="muted">Second edition, revised and enlarged, 1877–79. The main text of this edition.</p><ul>${vols.map(e=>`<li>${live(e)?`<a href="#${e.id}">${esc(e.label)}</a>`:esc(e.label)}<span>${live(e)?e.chapters.length+' chapters, pp. '+e.chapters[0].pages[0]+'–'+e.chapters.at(-1).pages[1]:'In preparation'}</span></li>`).join('')}</ul></div>
+   <div class="work"><h2>The First Edition, 1875</h2><p class="muted">One volume, kept to show how Pope's thought developed.</p><ul><li><a href="#e75">Sample: The Attributes of God</a><span>pp. 139–143. The full text is in preparation.</span></li><li><a href="#compare-attributes">Compare the editions side by side</a><span>1875 beside 1879, changed words highlighted</span></li></ul></div>
+   <div class="work"><h2>Other Works</h2><p class="muted">To follow, from library scans.</p><ul><li>The Person of Christ (1875)<span>In preparation</span></li><li>The Prayers of St. Paul (1876)<span>In preparation</span></li><li>A Higher Catechism of Theology (1883)<span>In preparation</span></li><li>Sermons and articles<span>Later</span></li></ul></div>
+  </div>`;
+}
+function contents(e){
+  return `<div class="text"><h1>${esc(e.work)}</h1><p class="lede">${esc(e.title)}</p><div class="work vol"><ul>${e.chapters.map(c=>`<li><a href="#${c.id}">${esc(c.title)}</a><span>pp. ${c.pages.join('–')}</span></li>`).join('')}</ul></div></div>`;
+}
+function wrapChapter(c,html){
+  const i=order.indexOf(c),pv=order[i-1],nx=order[i+1];
+  const same=x=>x&&x.ed===c.ed;
+  const toc=c.secs.filter(s=>s.l>2).map(s=>`<div class="l${s.l}"><a href="#${s.id}">${esc(s.t)}</a></div>`).join('');
+  return `<div class="text"><p class="muted" style="text-align:center;margin:0">${esc(c.ed.work)} · <a href="#${c.ed.id}">${esc(c.ed.label)}</a> · pp. ${c.pages.join('–')}</p>
+  ${toc?`<details class="toc"><summary>Sections of this chapter</summary>${toc}</details>`:''}${html}
+  <nav class="chapnav"><span>${same(pv)?`← <a href="#${pv.id}">${esc(pv.title)}</a>`:''}</span><span>${same(nx)?`<a href="#${nx.id}">${esc(nx.title)}</a> →`:''}</span></nav></div>`;
+}
+async function show(id,body,target){
+  if(cur!==id){main.innerHTML=typeof body=='function'?await body():body;cur=id}
+  document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+  const t=target&&document.getElementById(target);
+  if(t){t.classList.add('hit');t.scrollIntoView({block:'start'})}else if(!target)scrollTo(0,0);
+}
+async function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'home';
+  try{
+    if(h=='home')return show(h,home());
+    if(h=='about')return show(h,async()=>`<div class="text"><h1>About this edition</h1>${await get('about')}</div>`);
+    const ed=M.editions.find(e=>e.id==h);if(ed)return show(h,contents(ed));
+    if(pageOf[h]){const c=chap[pageOf[h]];return show(c.id,async()=>wrapChapter(c,await get(c.id)),h)}
+    if(/^(v\d|e75)-p\d+$/.test(h)){return show('nf','<p class="lede">That page is not in the edition yet.</p>')}
+    const cm=M.compare.find(x=>h==x.id||h.startsWith(x.id+'-'));
+    if(cm)return show(cm.id,async()=>`<div>${await get(cm.id)}</div>`,h==cm.id?null:h);
+    const c=order.find(x=>h==x.id||h.startsWith(x.id+'-'));
+    if(c)return show(c.id,async()=>wrapChapter(c,await get(c.id)),h==c.id?null:h);
+    const t=document.getElementById(h);if(t)return t.scrollIntoView();
+    show('nf','<p class="lede">Not found. <a href="#home">Return to the start.</a></p>');
+  }catch(err){main.innerHTML='<p class="lede">This part of the edition could not be loaded.</p>';cur=null}
+}
+addEventListener('hashchange',route);
+$('go').addEventListener('submit',ev=>{ev.preventDefault();const n=$('gopg').value.trim().replace(/\D/g,'');if(n)location.hash=$('goed').value+'-p'+n});
+main.addEventListener('change',ev=>{if(ev.target.id=='showdiff')ev.target.closest('main').querySelector('.cmp').classList.toggle('on',ev.target.checked)});
+const obs=new MutationObserver(()=>{const b=$('showdiff'),c=main.querySelector('.cmp');if(b&&c)c.classList.toggle('on',b.checked)});obs.observe(main,{childList:true});
+route();
+}
+</script>
+</body>
+</html>

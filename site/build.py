@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""Build the website from the edition's Markdown files.
+
+    python3 site/build.py            # writes site/_site/
+
+Needs pandoc and Python 3 with beautifulsoup4. The output is a static
+folder: index.html (the reader, with its contents built in) and content/*.html
+(one fragment per chapter). It works on any static host or as a private page.
+"""
+import difflib, html, json, re, subprocess, sys
+from pathlib import Path
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site" / "_site"
+ROMAN = {1: "I", 2: "II", 3: "III"}
+
+# Editions shown on the site. Each chapter file becomes one page.
+EDITIONS = [
+    {"id": "v1", "work": "Compendium, 2nd ed.", "label": "Vol. I", "cite": "Vol. I",
+     "title": "Second edition, Volume I (London, 1879)", "glob": "vol1/*.md"},
+    {"id": "v2", "work": "Compendium, 2nd ed.", "label": "Vol. II", "cite": "Vol. II",
+     "title": "Second edition, Volume II (London, 1877)", "glob": "vol2/*.md"},
+    {"id": "v3", "work": "Compendium, 2nd ed.", "label": "Vol. III", "cite": "Vol. III",
+     "title": "Second edition, Volume III (London, 1879)", "glob": "vol3/*.md"},
+    {"id": "e75", "work": "Compendium, 1st ed.", "label": "1875", "cite": "1875",
+     "title": "First edition (London, 1875, one volume)", "glob": "ed1875/*.md"},
+]
+
+# Side-by-side comparisons: (1875 file, 2nd-ed file, where the 2nd-ed passage stops).
+COMPARE = [
+    {"id": "compare-attributes", "title": "The Attributes of God, opening sections",
+     "old": "ed1875/06-attributes-sample.md", "old_pages": "pp. 139–143",
+     "new": "vol1/06-attributes.md", "new_pages": "Vol. I, pp. 287–300",
+     "stop": "#### The Selfsufficiency of God",
+     "notes": {
+        "attr-intro": "Rewritten: adds a definition from Scripture and the distinction from Properties and Acts.",
+        "attr-rel": "Lightly revised; adds “They are one in God, yet many to us.”",
+        "attr-rel-1": "Expanded: Pantheistic mysticism, Glory as effulgence, the Incarnate Son.",
+        "attr-rel-2": "Expanded: Schoolmen, Nominalists and Realists added before the “safeguard” passage.",
+        "attr-rel-3": "New in the second edition.",
+        "attr-class": "Adds “as difficult as it is important”.",
+        "attr-class-3": "Adds “Qualis homo, talis Deus” and grants “a ground of truth”.",
+        "abs-intro": "The list of absolute attributes grows from five to seven.",
+        "spirit-intro": "Split into three paragraphs; “Personal” is largely new.",
+        "spirit-1": "Expanded and divided.",
+        "spirit-2": "Nearly unchanged.",
+        "inf": "One paragraph becomes three sections (Infinity, Immensity, Eternity); the view of immensity changes.",
+     }},
+]
+
+
+def pandoc(md, prefix=""):
+    args = ["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"]
+    if prefix:
+        args += ["--id-prefix=" + prefix]
+    return subprocess.run(args, input=md, capture_output=True, text=True, check=True).stdout
+
+
+def front(md):
+    m = re.match(r"---\n(.*?)\n---\n", md, re.S)
+    meta = {}
+    if m:
+        for line in m.group(1).splitlines():
+            k, _, v = line.partition(":")
+            meta[k.strip()] = v.strip().strip('"')
+    return meta
+
+
+def slug(path):
+    return re.sub(r"^\d+-", "", path.stem)
+
+
+def page_markers(frag, ed):
+    def rep(m):
+        n = m.group(1)
+        return (f'<a class="pb" id="{ed["id"]}-p{n}" href="#{ed["id"]}-p{n}" '
+                f'title="{ed["cite"]}, p. {n}">{n}</a>')
+    return re.sub(r'<span class="pb" data-n="(\w+)"></span>', rep, frag)
+
+
+def build_editions():
+    manifest = []
+    for ed in EDITIONS:
+        files = sorted(ROOT.glob(ed["glob"]))
+        chapters = []
+        for f in files:
+            md = f.read_text()
+            meta = front(md)
+            cid = f'{ed["id"]}-{slug(f)}'
+            frag = page_markers(pandoc(md, cid + "-"), ed)
+            pages = re.findall(r'data-n="(\w+)"|id="' + ed["id"] + r'-p(\w+)"', frag)
+            pages = [a or b for a, b in pages]
+            soup = BeautifulSoup(frag, "html.parser")
+            secs = [{"id": h.get("id"), "t": h.get_text(), "l": int(h.name[1])}
+                    for h in soup.find_all(["h2", "h3", "h4"]) if h.get("id")]
+            title = meta.get("title", slug(f))
+            (OUT / "content" / f"{cid}.html").write_text(frag)
+            chapters.append({"id": cid, "title": title, "pages": [pages[0], pages[-1]] if pages else [],
+                             "allpages": pages, "secs": secs})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite")} | {"chapters": chapters})
+    return manifest
+
+
+# ---- comparison -------------------------------------------------------------
+
+LABEL = re.compile(r"\[\]\{#([\w-]+)\}")
+BLOCKISH = re.compile(r"^(#+ .*|\[\]\{\.pb n=\"\w+\"\}\s*|\s*)$")
+
+
+def chunks(md, stop=None):
+    """Split a chapter into passages, one per paragraph label, in Markdown."""
+    md = re.sub(r"^---\n.*?\n---\n", "", md, flags=re.S)
+    if stop:
+        md = md.split(stop)[0]
+    md = re.sub(r"^\[\^[\w-]+\]:.*$", "", md, flags=re.M)      # footnote texts
+    md = re.sub(r"\[\^[\w-]+\]", "", md)                         # footnote marks
+    md = re.sub(r"^:::.*$", "", md, flags=re.M)                  # thesis fences
+    parts = LABEL.split(md)
+    out, carry = [], parts[0]
+    for i in range(1, len(parts), 2):
+        body = parts[i + 1]
+        # headings that sit just before the next label belong to the next passage
+        lines = body.rstrip("\n").split("\n")
+        tail = []
+        while lines and BLOCKISH.match(lines[-1]):
+            tail.insert(0, lines.pop())
+        text = carry + "\n".join(lines)
+        out.append([parts[i], re.sub(r"^(\d+|[IVX]+)\. ", r"\1\\. ", text, flags=re.M)])
+        carry = "\n".join(tail) + "\n"
+    return out
+
+
+def plain_words(frag):
+    soup = BeautifulSoup(frag, "html.parser")
+    for el in soup.select(".side, .ref, .pb, h1, h2, h3, h4, h5, h6"):
+        el.decompose()
+    paras = []
+    for blk in soup.find_all(["p", "li"]):
+        t = re.sub(r"\s+", " ", blk.get_text("")).strip()
+        t = re.sub(r" ([;:,.!?)\]])", r"\1", t)
+        if t:
+            paras.append(t)
+    return " ¶ ".join(paras).split()
+
+
+def norm(w):
+    w = w.lower().replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    return w
+
+
+def diff_html(a, b):
+    sm = difflib.SequenceMatcher(None, [norm(w) for w in a], [norm(w) for w in b], autojunk=False)
+    left, right, same = [], [], 0
+    esc = lambda ws: html.escape(" ".join(ws))
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            left.append(esc(a[i1:i2])); right.append(esc(b[j1:j2])); same += i2 - i1
+        if op in ("delete", "replace"):
+            left.append(f"<del>{esc(a[i1:i2])}</del>")
+        if op in ("insert", "replace"):
+            right.append(f"<ins>{esc(b[j1:j2])}</ins>")
+    return " ".join(left), " ".join(right), same
+
+
+def build_compare(c):
+    old = dict(chunks((ROOT / c["old"]).read_text()))
+    new = chunks((ROOT / c["new"]).read_text(), c.get("stop"))
+    rows = []
+    for label, nmd in new:
+        omd = old.get(label, "")
+        ofrag = page_markers(pandoc(omd), EDITIONS[3]) if omd else ""
+        nfrag = page_markers(pandoc(nmd), EDITIONS[0])
+        ow, nw = plain_words(ofrag), plain_words(nfrag)
+        dl, dr, same = diff_html(ow, nw)
+        rows.append({"label": label, "note": c["notes"].get(label, ""),
+                     "old": ofrag, "new": nfrag, "dold": dl, "dnew": dr,
+                     "ow": len(ow), "nw": len(nw), "same": same})
+    out = [f'<h1>Compare the editions</h1><p class="lede">{html.escape(c["title"])}: first edition (1875, {c["old_pages"]}) '
+           f'beside the second edition ({c["new_pages"]}). Each row pairs passages that carry the same paragraph label.</p>',
+           '<div class="cmpbar"><label><input type="checkbox" id="showdiff" checked> Highlight changed wording</label>'
+           '<span class="key"><del>only in 1875</del> <ins>new in the second edition</ins></span></div>',
+           '<div class="cmp"><div class="cmphead"><span>1875</span><span>Second edition</span></div>']
+    for r in rows:
+        kept = round(100 * r["same"] / r["nw"]) if r["nw"] else 0
+        grow = f'{r["ow"]} → {r["nw"]} words' if r["ow"] else f'{r["nw"]} words, new'
+        out.append(
+            f'<section class="row" id="{c["id"]}-{r["label"]}">'
+            f'<div class="rowhead"><a href="#{c["id"]}-{r["label"]}" class="lab">{r["label"]}</a>'
+            f'<span class="grow">{grow}</span>'
+            f'<span class="bar" title="{kept}% of the second-edition wording is carried over from 1875"><i style="width:{kept}%"></i></span>'
+            f'<span class="note">{html.escape(r["note"])}</span></div>'
+            f'<div class="pair"><div class="col old"><div class="printed">{r["old"] or "<p class=none>No matching passage in 1875.</p>"}</div>'
+            f'<div class="diff"><p>{r["dold"] or "<span class=none>No matching passage in 1875.</span>"}</p></div></div>'
+            f'<div class="col new"><div class="printed">{r["new"]}</div><div class="diff"><p>{r["dnew"]}</p></div></div></div></section>')
+    out.append("</div>")
+    (OUT / "content" / f'{c["id"]}.html').write_text("\n".join(out))
+    return {"id": c["id"], "title": c["title"]}
+
+
+def build_about():
+    readme = (ROOT / "README.md").read_text()
+    ed = (ROOT / "EDITORIAL.md").read_text()
+    rules = ed[ed.index("## Rules"):]
+    md = readme.replace("See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.", "") \
+        + "\n\n" + rules.replace("## Work in progress", "## Work in progress (for editors)")
+    (OUT / "content" / "about.html").write_text(pandoc(md, "about-"))
+
+
+def main():
+    (OUT / "content").mkdir(parents=True, exist_ok=True)
+    manifest = build_editions()
+    comps = [build_compare(c) for c in COMPARE]
+    build_about()
+    data = json.dumps({"editions": manifest, "compare": comps}, ensure_ascii=False)
+    tpl = (ROOT / "site" / "template.html").read_text()
+    (OUT / "index.html").write_text(tpl.replace("/*MANIFEST*/null", data))
+    print("built", OUT, sum(len(e["chapters"]) for e in manifest), "chapters")
+
+
+if __name__ == "__main__":
+    main()

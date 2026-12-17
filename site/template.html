@@ -89,6 +89,9 @@ del{background:var(--del);text-decoration:line-through;text-decoration-color:var
 .pair p{text-align:left;hyphens:manual}
 .pair .side,.pair .ref{float:none;width:auto;margin:0;display:inline;text-align:left}
 .pair .side::before{content:"‹"}.pair .side::after{content:"› "}
+.pair .ref::before{content:"["}.pair .ref::after{content:"]"}
+.dh{display:block;text-align:center;font-weight:600;font-size:19px}
+.diff .side ins,.diff .side del,.diff .ref ins,.diff .ref del{font-style:inherit}
 .pair h1,.pair h2,.pair h3,.pair h4{font-size:19px;text-align:left;margin:.4em 0}
 .cmp .diff{display:none}.cmp.on .diff{display:block}.cmp.on .printed{display:none}
 .none{color:var(--soft);font-style:italic}

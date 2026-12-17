@@ -147,17 +147,43 @@ def chunks(md, stop=None):
     return out
 
 
-def plain_words(frag):
+KIND = {"side": "side", "ref": "ref"}
+
+
+def tokens(frag):
+    """Words of a passage in reading order, each tagged with what it is:
+    text, head (Pope's heading), side (margin note), ref (margin reference)
+    or a paragraph break."""
     soup = BeautifulSoup(frag, "html.parser")
-    for el in soup.select(".side, .ref, .pb, h1, h2, h3, h4, h5, h6"):
+    for el in soup.select(".pb"):
         el.decompose()
-    paras = []
-    for blk in soup.find_all(["p", "li"]):
-        t = re.sub(r"\s+", " ", blk.get_text("")).strip()
-        t = re.sub(r" ([;:,.!?)\]])", r"\1", t)
-        if t:
-            paras.append(t)
-    return " ¶ ".join(paras).split()
+    out = []
+    for blk in soup.find_all(["p", "li", "h1", "h2", "h3", "h4", "h5", "h6"]):
+        if blk.find_parent(["p", "li"]):
+            continue
+        start, prev_space = len(out), True
+        for st in blk.find_all(string=True):
+            kind = "head" if blk.name[0] == "h" else "text"
+            for par in st.parents:
+                if par is blk:
+                    break
+                cls = par.get("class") or []
+                kind = next((KIND[c] for c in cls if c in KIND), kind)
+            words = st.split()
+            joined = not st[:1].isspace() and not prev_space
+            prev_space = st[-1:].isspace()
+            if not words:
+                continue
+            texts = [i for i in range(start, len(out)) if out[i][1] == "text"]
+            if joined and kind == "text" and len(out) > start and out[-1][1] == "text":
+                out[-1] = (out[-1][0] + words.pop(0), kind)      # one word split by markup
+            elif kind == "text" and words[0][:1] in ";:,.!?)" and texts:
+                i = texts[-1]                                      # stop printed after a margin reference
+                out[i] = (out[i][0] + words.pop(0), kind)
+            out += [(w, kind) for w in words]
+        if len(out) > start:
+            out.append(("¶", "br"))
+    return out[:-1] if out and out[-1][1] == "br" else out
 
 
 def norm(w):
@@ -165,18 +191,43 @@ def norm(w):
     return w
 
 
+WRAP = {"side": ('<span class="side">', "</span>"), "ref": ('<span class="ref">', "</span>"),
+        "head": ('<b class="dh">', "</b>"), "text": ("", "")}
+
+
+def render(toks, mark):
+    """Tokens to HTML paragraphs; runs of the same kind and mark are grouped."""
+    paras, cur, run = [], [], []
+    def flush():
+        if run:
+            (kind, m), words = run[0], [w for (w, _) in run[1:]]
+            o, c = WRAP[kind]
+            t = html.escape(" ".join(words))
+            cur.append(f"{o}<{m}>{t}</{m}>{c}" if m else f"{o}{t}{c}")
+            run.clear()
+    for (w, kind), m in zip(toks, mark):
+        if kind == "br":
+            flush(); paras.append(" ".join(cur)); cur = []
+            continue
+        if not run or run[0] != (kind, m):
+            flush(); run.append((kind, m))
+        run.append((w, kind))
+    flush(); paras.append(" ".join(cur))
+    return "".join(f"<p>{p}</p>" for p in paras if p)
+
+
 def diff_html(a, b):
-    sm = difflib.SequenceMatcher(None, [norm(w) for w in a], [norm(w) for w in b], autojunk=False)
-    left, right, same = [], [], 0
-    esc = lambda ws: html.escape(" ".join(ws))
+    key = lambda t: (norm(t[0]), t[1])
+    sm = difflib.SequenceMatcher(None, [key(t) for t in a], [key(t) for t in b], autojunk=False)
+    ma, mb, same = [""] * len(a), [""] * len(b), 0
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
-            left.append(esc(a[i1:i2])); right.append(esc(b[j1:j2])); same += i2 - i1
+            same += sum(1 for t in b[j1:j2] if t[1] == "text")
         if op in ("delete", "replace"):
-            left.append(f"<del>{esc(a[i1:i2])}</del>")
+            for i in range(i1, i2): ma[i] = "del"
         if op in ("insert", "replace"):
-            right.append(f"<ins>{esc(b[j1:j2])}</ins>")
-    return " ".join(left), " ".join(right), same
+            for j in range(j1, j2): mb[j] = "ins"
+    return render(a, ma), render(b, mb), same
 
 
 def build_compare(c):
@@ -187,8 +238,10 @@ def build_compare(c):
         omd = old.get(label, "")
         ofrag = page_markers(pandoc(omd), EDITIONS[3]) if omd else ""
         nfrag = page_markers(pandoc(nmd), EDITIONS[0])
-        ow, nw = plain_words(ofrag), plain_words(nfrag)
-        dl, dr, same = diff_html(ow, nw)
+        ot, nt = tokens(ofrag), tokens(nfrag)
+        ow = [t for t in ot if t[1] == "text"]
+        nw = [t for t in nt if t[1] == "text"]
+        dl, dr, same = diff_html(ot, nt)
         rows.append({"label": label, "note": c["notes"].get(label, ""),
                      "old": ofrag, "new": nfrag, "dold": dl, "dnew": dr,
                      "ow": len(ow), "nw": len(nw), "same": same})
@@ -207,8 +260,8 @@ def build_compare(c):
             f'<span class="bar" title="{kept}% of the second-edition wording is carried over from 1875"><i style="width:{kept}%"></i></span>'
             f'<span class="note">{html.escape(r["note"])}</span></div>'
             f'<div class="pair"><div class="col old"><div class="printed">{r["old"] or "<p class=none>No matching passage in 1875.</p>"}</div>'
-            f'<div class="diff"><p>{r["dold"] or "<span class=none>No matching passage in 1875.</span>"}</p></div></div>'
-            f'<div class="col new"><div class="printed">{r["new"]}</div><div class="diff"><p>{r["dnew"]}</p></div></div></div></section>')
+            f'<div class="diff">{r["dold"] or "<p class=none>No matching passage in 1875.</p>"}</div></div>'
+            f'<div class="col new"><div class="printed">{r["new"]}</div><div class="diff">{r["dnew"]}</div></div></div></section>')
     out.append("</div>")
     (OUT / "content" / f'{c["id"]}.html').write_text("\n".join(out))
     return {"id": c["id"], "title": c["title"]}

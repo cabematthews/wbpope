@@ -12,7 +12,7 @@
 | Italic (scripture quotations, emphasis) | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
-| Paragraph label (for 1875 comparison) | `[]{#label}` at the start of the paragraph, or at the word where a passage matching 1875 begins; the same label in both editions |
+| Paragraph label (for 1875 comparison) | `[]{#label}` at the start of the paragraph, or at the word where a passage matching 1875 begins; the same label in both editions ; two labels together (`[]{#a}[]{#b}`) mark two 1875 paragraphs joined in the second edition; a second-edition paragraph with no 1875 match still gets its own label (from its margin note) |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |

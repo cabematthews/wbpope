@@ -31,13 +31,26 @@ EDITIONS = [
      "ref": "1st ed. (London: Wesleyan Conference Office, 1875), ", "scan": "compendiumofchri0000wbpo"},
 ]
 
-# Side-by-side comparisons: (1875 file, 2nd-ed file, where the 2nd-ed passage stops).
+# Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
+# An entry may also carry "stop": the heading where the 2nd-ed. passage stops.
 COMPARE = [
-    {"id": "compare-attributes", "title": "The Attributes of God, opening sections",
-     "old": "ed1875/06-attributes-sample.md", "old_pages": "pp. 139–143",
-     "new": "vol1/06-attributes.md", "new_pages": "Vol. I, pp. 287–300",
-     "stop": "#### The Selfsufficiency of God",
-     "notes": {
+    {"id": "compare-" + key, "title": title,
+     "old": f"ed1875/{n}-{key}.md", "old_pages": op,
+     "new": f"vol1/{n}-{key}.md", "new_pages": "Vol. I, " + np_}
+    for n, key, title, op, np_ in [
+        ("01", "preliminaries", "Preliminaries", "pp. 1–20", "pp. 1–32"),
+        ("02", "revelation", "The Rule of Faith: Revelation", "pp. 21–60", "pp. 33–155"),
+        ("03", "inspiration", "The Rule of Faith: Inspiration", "pp. 60–80", "pp. 156–192"),
+        ("04", "canon", "The Rule of Faith: The Canon", "pp. 80–106", "pp. 193–230"),
+        ("05", "god", "God: Existence, Notion and Triune Essence", "pp. 107–139", "pp. 231–286"),
+        ("06", "attributes", "The Attributes of God", "pp. 139–156", "pp. 287–358"),
+        ("07", "creation", "God and the Creature: Creation", "pp. 157–186", "pp. 359–436"),
+        ("08", "providence", "God and the Creature: Providence", "pp. 186–200", "pp. 437–456"),
+    ]
+]
+# Editor's remarks on particular rows, by comparison and paragraph label.
+NOTES = {
+    "compare-attributes": {
         "attr-intro": "Rewritten: adds a definition from Scripture and the distinction from Properties and Acts.",
         "attr-rel": "Lightly revised; adds “They are one in God, yet many to us.”",
         "attr-rel-1": "Expanded: Pantheistic mysticism, Glory as effulgence, the Incarnate Son.",
@@ -50,8 +63,10 @@ COMPARE = [
         "spirit-1": "Expanded and divided.",
         "spirit-2": "Nearly unchanged.",
         "inf": "One paragraph becomes three sections (Infinity, Immensity, Eternity); the view of immensity changes.",
-     }},
-]
+    },
+}
+for _c in COMPARE:
+    _c["notes"] = NOTES.get(_c["id"], {})
 
 
 def pandoc(md, prefix=""):
@@ -84,12 +99,12 @@ def page_markers(frag, ed):
 
 
 def compare_links():
-    """For each source file in a comparison, the labels that have a comparison row."""
+    """For each source file in a comparison, map each linked label to its comparison row."""
     links = {}
     for c in COMPARE:
-        labels = [l for l, _ in chunks((ROOT / c["new"]).read_text(), c.get("stop"))]
-        for f in (c["old"], c["new"]):
-            links[f] = (c["id"], set(labels))
+        rows = compare_rows(c)
+        links[c["new"]] = (c["id"], {r["new"][0]: r["key"] for r in rows if r["new"]})
+        links[c["old"]] = (c["id"], {l: r["key"] for r in rows for l in r["old"]})
     return links
 
 
@@ -174,10 +189,10 @@ def build_editions(records):
             rel = str(f.relative_to(ROOT))
             if rel in links:
                 comp, labels = links[rel]
-                for lab in labels:
+                for lab, key in labels.items():
                     sp = soup.find(id=f"{cid}-{lab}")
                     if sp:
-                        a = soup.new_tag("a", href=f"#{comp}-{lab}", attrs={"class": "cmp-link",
+                        a = soup.new_tag("a", href=f"#{comp}-{key}", attrs={"class": "cmp-link",
                               "title": "Compare this passage with the other edition"})
                         a.string = "compare"
                         sp.insert_after(a)
@@ -398,17 +413,55 @@ def diff_html(a, b):
     return render(a, ma), render(b, mb), same
 
 
+def groups(md, stop=None):
+    """Passages by label. Labels standing together at the head of one paragraph
+    (where two 1875 paragraphs are joined in the second edition) form one group."""
+    out, pend, carry = [], [], ""
+    for label, text in chunks(md, stop):
+        bare = "\n".join(l for l in text.split("\n") if not BLOCKISH.match(l))
+        if not bare.strip():
+            pend.append(label)
+            carry += text
+            continue
+        out.append([pend + [label], carry + text])
+        pend, carry = [], ""
+    return out
+
+
+def compare_rows(c):
+    """The rows of a comparison in second-edition order. A passage found only
+    in 1875 follows the row that holds the 1875 passage before it."""
+    new = groups((ROOT / c["new"]).read_text(), c.get("stop"))
+    oldorder = [l for l, _ in chunks((ROOT / c["old"]).read_text())]
+    rows = []
+    for labels, text in new:
+        olds = [l for l in oldorder if l in labels]
+        rows.append({"key": olds[0] if olds else labels[0], "new": labels, "old": olds, "nmd": text})
+    seen = {l for r in rows for l in r["old"]}
+    for i, l in enumerate(oldorder):
+        if l in seen:
+            continue
+        at = 0
+        for p in reversed(oldorder[:i]):
+            hit = [k for k, r in enumerate(rows) if p in r["old"]]
+            if hit:
+                at = hit[0] + 1
+                break
+        rows.insert(at, {"key": l, "new": [], "old": [l], "nmd": ""})
+        seen.add(l)
+    return rows
+
+
 def build_compare(c):
     old = dict(chunks((ROOT / c["old"]).read_text()))
-    new = chunks((ROOT / c["new"]).read_text(), c.get("stop"))
     cid = lambda path, ed: f"{ed}-{slug(Path(path))}"
     oc, nc = cid(c["old"], "e75"), cid(c["new"], "v1")
     src = (ROOT / c["new"]).read_text()
     defs = dict(re.findall(r"^\[\^([\w-]+)\]:\s*(.*)$", src, flags=re.M))
     notes_of = dict(chunks(src, c.get("stop"), marks=True))
-    def ny(label):
+    def ny(labels):
         out = []
-        for m in notes_of.get(label, []):
+        for m in [m for l in labels for m in notes_of.get(l, [])]:
             t = defs.get(m, "")
             if "New York" in t and not re.search(r"both London and New York|in both", t):
                 body = re.sub(r"^<p>|</p>\s*$", "", pandoc(re.sub(r"^(Ed\.:?|NY:)\s*", "", t)).strip())
@@ -416,17 +469,24 @@ def build_compare(c):
                 out.append(f'<li><b>p. {pg.group(1) if pg else "?"}</b> {body}</li>')
         return out
     rows = []
-    for label, nmd in new:
-        omd = old.get(label, "")
+    for r in compare_rows(c):
+        omd = "\n\n".join(old.get(l, "") for l in r["old"])
+        nmd = r["nmd"]
         ofrag = page_markers(pandoc(omd), EDITIONS[3]) if omd else ""
-        nfrag = page_markers(pandoc(nmd), EDITIONS[0])
+        nfrag = page_markers(pandoc(nmd), EDITIONS[0]) if nmd else ""
         ot, nt = tokens(ofrag), tokens(nfrag)
         ow = [t for t in ot if t[1] == "text"]
         nw = [t for t in nt if t[1] == "text"]
         dl, dr, same = diff_html(ot, nt)
-        rows.append({"label": label, "note": c["notes"].get(label, ""),
+        note = c["notes"].get(r["key"], "")
+        if not note and len(r["old"]) > 1:
+            note = f"{len(r['old'])} paragraphs of 1875 are joined here."
+        if not note and not r["new"]:
+            note = "Not carried into the second edition in this form."
+        rows.append({"label": r["key"], "nlabel": r["new"][0] if r["new"] else "",
+                     "olabel": r["old"][0] if r["old"] else "", "note": note,
                      "old": ofrag, "new": nfrag, "dold": dl, "dnew": dr,
-                     "ow": len(ow), "nw": len(nw), "same": same, "ny": ny(label)})
+                     "ow": len(ow), "nw": len(nw), "same": same, "ny": ny(r["new"])})
     out = [f'<h1>Compare the editions</h1><p class="lede">{html.escape(c["title"])}: first edition (1875, {c["old_pages"]}) '
            f'beside the second edition ({c["new_pages"]}). Each row pairs passages that carry the same paragraph label.</p>',
            '<div class="cmpbar"><label><input type="checkbox" id="showdiff" checked> Highlight changed wording</label>'
@@ -435,23 +495,26 @@ def build_compare(c):
            '<div class="cmp"><div class="cmphead"><span>1875</span><span>Second edition</span></div>']
     for r in rows:
         kept = round(100 * r["same"] / r["nw"]) if r["nw"] else 0
-        grow = f'{r["ow"]} → {r["nw"]} words' if r["ow"] else f'{r["nw"]} words, new'
+        grow = (f'{r["ow"]} → {r["nw"]} words' if r["ow"] and r["nw"] else
+                f'{r["nw"]} words, new' if r["nw"] else f'{r["ow"]} words, 1875 only')
         out.append(
             f'<section class="row" id="{c["id"]}-{r["label"]}">'
             f'<div class="rowhead"><a href="#{c["id"]}-{r["label"]}" class="lab">{r["label"]}</a>'
             f'<span class="grow">{grow}</span>'
             f'<span class="bar" title="{kept}% of the second-edition wording is carried over from 1875"><i style="width:{kept}%"></i></span>'
-            f'<span class="ctx">read in context: <a href="#{nc}-{r["label"]}">second edition</a>'
-            + (f' · <a href="#{oc}-{r["label"]}">1875</a>' if r["ow"] else '') + '</span>'
+            '<span class="ctx">read in context: '
+            + ' · '.join(([f'<a href="#{nc}-{r["nlabel"]}">second edition</a>'] if r["nlabel"] else [])
+                         + ([f'<a href="#{oc}-{r["olabel"]}">1875</a>'] if r["olabel"] else [])) + '</span>'
             f'<span class="note">{html.escape(r["note"])}</span></div>'
             f'<div class="pair"><div class="col old"><div class="printed">{r["old"] or "<p class=none>No matching passage in 1875.</p>"}</div>'
             f'<div class="diff">{r["dold"] or "<p class=none>No matching passage in 1875.</p>"}</div></div>'
-            f'<div class="col new"><div class="printed">{r["new"]}</div><div class="diff">{r["dnew"]}</div>'
+            f'<div class="col new"><div class="printed">{r["new"] or "<p class=none>No matching passage in the second edition.</p>"}</div>'
+            f'<div class="diff">{r["dnew"] or "<p class=none>No matching passage in the second edition.</p>"}</div>'
             + (f'<div class="ny"><div class="nyh">New York printing, 1881</div><ul>{"".join(r["ny"])}</ul></div>' if r["ny"] else '')
             + '</div></div></section>')
     out.append("</div>")
     (OUT / "content" / f'{c["id"]}.html').write_text("\n".join(out))
-    return {"id": c["id"], "title": c["title"]}
+    return {k: c[k] for k in ("id", "title", "old_pages", "new_pages")}
 
 
 def build_about():

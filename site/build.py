@@ -66,6 +66,20 @@ for old, new, title, op, np_ in (
 COMPARE.append({"id": "compare-righteousness", "title": "The State of Salvation: Christian Righteousness",
                 "old": "ed1875/17-salvation.md", "old_pages": "pp. 472–497", "old_to": "sonship",
                 "new": "vol2/09-salvation.md", "new_pages": "Vol. II, pp. 391–451"})
+for args in (
+    ("sonship", "The State of Salvation: Christian Sonship", "17-salvation", "497–510", "01-sonship", "1–27",
+     "sonship", "sanctification"),
+    ("sanctification", "The State of Salvation: Christian Sanctification", "17-salvation", "510–541",
+     "02-sanctification", "28–99", "sanctification", None),
+):
+    cid, title, old, op, new, np_, start, end = args
+    row = {"id": "compare-" + cid, "title": title, "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,
+           "new": f"vol3/{new}.md", "new_pages": "Vol. III, pp. " + np_}
+    if start:
+        row["old_from"] = start
+    if end:
+        row["old_to"] = end
+    COMPARE.append(row)
 # Editor's remarks on particular rows, by comparison and paragraph label.
 NOTES = {
     "compare-attributes": {

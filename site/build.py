@@ -7,7 +7,7 @@ Needs pandoc and Python 3 with beautifulsoup4. The output is a static
 folder: index.html (the reader, with its contents built in) and content/*.html
 (one fragment per chapter). It works on any static host or as a private page.
 """
-import difflib, html, json, re, subprocess, sys
+import difflib, html, json, re, shutil, subprocess, sys
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
 
@@ -735,6 +735,7 @@ def main():
     data = json.dumps({"editions": manifest, "compare": comps}, ensure_ascii=False)
     tpl = (ROOT / "site" / "template.html").read_text()
     (OUT / "index.html").write_text(tpl.replace("/*MANIFEST*/null", data))
+    shutil.copytree(ROOT / "site" / "img", OUT / "img", dirs_exist_ok=True)
     print("built", OUT, sum(len(e["chapters"]) for e in manifest), "chapters")
 
 

@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Everlasting Consolation
 
-> "Now our Lord Jesus Christ Himself, and God, even our Father, which hath loved us, and hath given us everlasting consolation and good hope through grace, comfort your hearts, and stablish you in every good word and work."—[2 Thess. ii. 16, 17.]{.src}
+> "Now our Lord Jesus Christ Himself, and God, even our Father, which hath loved us, and hath given us everlasting consolation and good hope through grace, comfort your hearts, and stablish you in every good word and work."—[2 Thess. ii. 16, 17.]{.epi}
 
 There are some preliminary points of interest that demand attention here.
 

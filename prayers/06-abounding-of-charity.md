@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # The Abounding of Charity
 
-> "And the Lord make you to increase and abound in love one toward another, and toward all men, even as we do toward you: to the end He may stablish your hearts unblamable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all His saints."—[1 Thess. iii. 12, 13.]{.src}
+> "And the Lord make you to increase and abound in love one toward another, and toward all men, even as we do toward you: to the end He may stablish your hearts unblamable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all His saints."—[1 Thess. iii. 12, 13.]{.epi}
 
 In the introduction of this, the first of St. Paul's formal Prayers, some things are worthy of note in relation to the Object to Whom it is presented.
 

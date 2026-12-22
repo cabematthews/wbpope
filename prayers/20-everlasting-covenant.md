@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # The Everlasting Covenant
 
-> "Now the God of peace, that brought again from the dead our Lord Jesus, that Great Shepherd of the sheep, through the blood of the everlasting covenant, make you perfect in every good work to do His will, working in you that which is well-pleasing in His sight, through Jesus Christ; to whom be glory for ever and ever. Amen."—[Hebrews xiii. 20, 21.]{.src}
+> "Now the God of peace, that brought again from the dead our Lord Jesus, that Great Shepherd of the sheep, through the blood of the everlasting covenant, make you perfect in every good work to do His will, working in you that which is well-pleasing in His sight, through Jesus Christ; to whom be glory for ever and ever. Amen."—[Hebrews xiii. 20, 21.]{.epi}
 
 Two things occur to the mind on reading this prayer, as it closes the Epistle to the Hebrews; first, the new style of phraseology which it introduces; and, secondly, the propriety with which it sums up the essence of the previous discourse.
 

@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Peace from the Lord of Peace
 
-> "Now the Lord of peace Himself give you peace always by all means. The Lord be with you all."—[2 Thess. iii. 16.]{.src}
+> "Now the Lord of peace Himself give you peace always by all means. The Lord be with you all."—[2 Thess. iii. 16.]{.epi}
 
 The term "Peace" is usually reserved by the Apostle for his invocations and greetings. On a first glance, this passage might seem to be no exception. The Epistle is about to end a troubled and yet reassuring strain; and, after an earnest exhortation to the spirit of quietness and contented industry, the final salutations of peace might appear to be an appropriate close. But we see as we read on that the Apostle has in store another farewell salutation, and ends with his own chosen token of "Grace." The present greeting is translated while taking form into an impressive petition, which stands alone amongst the prayers, not only as to its object, the Peace of the Gospel, but also in respect to every turn of its phraseology.
 

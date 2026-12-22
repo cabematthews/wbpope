@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Perseverance to the Day of Christ
 
-> "And this I pray, that your love may abound yet more and more in knowledge and in all judgment; that ye may approve things that are excellent; that ye may be sincere and without offence till the day of Christ; being filled with the fruits of righteousness, which are by Jesus Christ, unto the glory and praise of God."—[Phil. i. 9--11.]{.src}
+> "And this I pray, that your love may abound yet more and more in knowledge and in all judgment; that ye may approve things that are excellent; that ye may be sincere and without offence till the day of Christ; being filled with the fruits of righteousness, which are by Jesus Christ, unto the glory and praise of God."—[Phil. i. 9--11.]{.epi}
 
 This Prayer has a special character stamped upon it by its connection with the Thanksgiving that precedes. The Apostle's congratulation of the Philippians, and gratitude on their behalf, had gone so far as to express what might seem to be a confident assurance of their individual salvation in the day of Christ. It was, however, far from his intention to leave on record any such expression of unconditional assurance; on the contrary, here, as everywhere, he is careful to convey a directly opposite sentiment. Between the Thanksgiving and the Prayer there intervenes an intense declaration of his vehement love: a love which, on the one hand, stimulated his good hope concerning them, and made him utter the language of almost absolute anticipation of their eternal welfare; while, on the other, it gives its pathos to the solemn prayer that they might not disappoint his expectation by neglect and unfaithfulness to grace.
 

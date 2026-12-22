@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Hope
 
-> "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."—[Rom. xv. 13.]{.src}
+> "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."—[Rom. xv. 13.]{.epi}
 
 This Prayer is closely connected with the preceding. The more immediate and obvious link seems to be the final word of the quotation, "In Him shall the Gentiles hope;" but, if we look closely, we see that the note of hope had been struck before: "that we through the patience and consolation of Scripture might have the hope." We need not, however, pause on the connection. The Apostle has lost sight of it, and gives us his solitary petition for this grace of the Christian life in a manner perfectly independent, thus adding an element indispensable to the completeness of the series of his Apostolic Supplications. Hope is its one subject, whether we regard the God to whom it is addressed, or the fulness of the blessing which it asks.
 

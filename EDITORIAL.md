@@ -14,7 +14,7 @@
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
 | Paragraph label (for 1875 comparison) | `[]{#label}` at the start of the paragraph, or at the word where a passage matching 1875 begins; the same label in both editions ; two labels together (`[]{#a}[]{#b}`) mark two 1875 paragraphs joined in the second edition; a second-edition paragraph with no 1875 match still gets its own label (from its margin note) |
 | Question in the Higher Catechism | `[2. Then is the testimony to the Trinity a testimony also to the Unity?]{.q #p72-q2}`: page and number; a number that occurs twice on a page (because a new section begins there) takes `b`, then `c` |
-| Scripture passage set at the head of a prayer (*The Prayers of St. Paul*) | `> "..."—[1 Thess. iii. 12, 13.]{.src}` |
+| Scripture passage set at the head of a prayer (*The Prayers of St. Paul*) | `> "..."—[1 Thess. iii. 12, 13.]{.epi}` |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |

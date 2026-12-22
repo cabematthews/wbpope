@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # The Good Pleasure of Goodness
 
-> "Wherefore also we pray always for you, that our God would count you worthy of this calling, and fulfil all the good pleasure of His goodness, and the work of faith with power: that the name of our Lord Jesus Christ may be glorified in you, and ye in Him, according to the grace of our God and the Lord Jesus Christ."—[2 Thess. i. 11, 12.]{.src}
+> "Wherefore also we pray always for you, that our God would count you worthy of this calling, and fulfil all the good pleasure of His goodness, and the work of faith with power: that the name of our Lord Jesus Christ may be glorified in you, and ye in Him, according to the grace of our God and the Lord Jesus Christ."—[2 Thess. i. 11, 12.]{.epi}
 
 At the point where this intercessory prayer rises out of the text we see exemplified St. Paul's manner of giving a devotional turn to every subject, especially to every difficult or transcendent subject. He has been contemplating the day of the Lord: as if present he witnesses the glorification of God in the punishment of the wicked and in the salvation of the saints. With a graceful combination of courtesy and charity he assumes that the Thessalonians are among the latter: saved "because our testimony among you was believed." But whilst he is telling them this a change passes over his mind. The language of exultation and confidence becomes the language of hope; and hope takes refuge in supplication. Prophecy glides into prayer:—that God may graciously count them worthy of so high a dignity; that He may also make them worthy of it; and that He may crown their imputed and imparted worthiness with glory at the last.
 

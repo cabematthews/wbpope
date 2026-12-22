@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Unity
 
-> "Now the God of patience and consolation grant you to be likeminded one toward another according to Christ Jesus: that ye may with one mind and one mouth glorify God, even the Father of our Lord Jesus Christ."—[Rom. xv. 5, 6.]{.src}
+> "Now the God of patience and consolation grant you to be likeminded one toward another according to Christ Jesus: that ye may with one mind and one mouth glorify God, even the Father of our Lord Jesus Christ."—[Rom. xv. 5, 6.]{.epi}
 
 The two prayers which are so closely connected in this chapter might, on the first glance, appear to be the broken fragments of one concluding supplication. But, when closely examined, they are found to be perfectly distinct, having each its own most appropriate reference to the general strain of the preceding Epistle. The former reverts to the blending of Jews and Gentiles in the one Church of Christ, and prays for the grace of unity in its manifestation towards each other and towards God. The latter takes up the fundamental doctrine of Christian salvation by faith, and prays for the abounding experience of the blessings of that salvation, as they are reserved for hope, through the power of the Holy Ghost. These petitions have their specific bearing upon the state of the Church on whose behalf they are offered; but, like all the prayers of St. Paul, they are so framed as to belong to the universal Church, in all its communities and in all its individual members. Hence we may fairly give them general titles, and expound them in their general application.
 

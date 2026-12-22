@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Restoration to Corporate Perfectness
 
-> "Now I pray to God that ye do no evil; not that we should appear approved, but that ye should do that which is honest:.... and this also we wish, even your perfection."—[2 Cor. xiii. 7--9.]{.src}
+> "Now I pray to God that ye do no evil; not that we should appear approved, but that ye should do that which is honest:.... and this also we wish, even your perfection."—[2 Cor. xiii. 7--9.]{.epi}
 
 The Epistles to the Corinthians have given us some important illustrations of the Apostle's devotional gratitude, as exhibited in elaborate thanksgivings and in brief ejaculatory expressions. But they furnish no prayers, properly so called, until the passage now lying before us; in which the writer closes a long series of the most earnest exhortations and warnings that he ever had occasion to utter, by the vehement outpouring of his desire for the perfection of the church at Corinth. We shall better understand the purport of the petition if we consider for a moment the circumstances that gave rise to it, and mark the peculiarity of the language it employs.
 

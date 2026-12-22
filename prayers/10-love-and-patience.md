@@ -10,7 +10,7 @@ witnesses: "Princeton copy (prayersofstpaulb00pope); second copy of the same pri
 
 # Love and Patience
 
-> "And the Lord direct your hearts into the love of God, and into the patient waiting for Christ."—[2 Thess. iii. 5.]{.src}
+> "And the Lord direct your hearts into the love of God, and into the patient waiting for Christ."—[2 Thess. iii. 5.]{.epi}
 
 Our attention is at once arrested by the threefold order of this prayer. It bears that peculiar triune stamp which we often meet, and which cannot be satisfactorily accounted for save on the theory of a Trinity latent or expressed in all Christian supplication. The only other solution that could be tolerated for a moment would make "the love of God" and "the patience of Christ" technical forms for certain graces into the possession of which the Lord is asked to guide the Christian. This might be admitted were the present passage the only instance; but, as it is one of many, we fall back upon the important canon that the Holy Ghost is always to be regarded as referred to when a third Divine Person joins the Father and the Son, or God and His Christ. Of course it may be said that this is mere assumption; but such an argument we care not to answer. Suffice that for us the administrative Lord is now the Holy Spirit of Christ.
 

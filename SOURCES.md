@@ -9,5 +9,7 @@
 | New York 1881, Vol. II | compendiumofchri02pope_0 | |
 | New York 1881, Vol. III | compendiumofchri03pope_0 | |
 | London 1st ed. (1875) | compendiumofchri0000wbpo | Cincinnati Bible Seminary copy |
+| *Higher Catechism*, London (1883) | highercatechismo00pope_0 | Base text |
+| *Higher Catechism*, New York (1884) | highercatechismo00pope | Illinois copy; same page breaks as London, but reset |
 
 Every page is read against its page image. Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.

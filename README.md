@@ -6,11 +6,13 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Witness:** New York printing (Phillips & Hunt; Cincinnati: Cranston & Stowe, 1881). Every difference from London is footnoted.
 - **Comparison text:** first edition (London, 1875, one volume), in `ed1875/`, with paragraph labels shared with the second edition.
 
+- **Also here:** *A Higher Catechism of Theology* (London: T. Woolmer, 1883), complete in `catechism/`, collated with the New York printing (Phillips & Hunt, 1884).
+
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
 
 ## Website
 
-`python3 site/build.py` builds the reading website into `site/_site/` (needs pandoc and Python's beautifulsoup4). It has one page per chapter with Pope's page numbers, margin notes and footnotes, a go-to-page box for citations (links like `#v1-p306`), and a side-by-side comparison of the editions for passages that carry paragraph labels (`COMPARE` in `site/build.py`). The output is a plain static folder that any web host can serve.
+`python3 site/build.py` builds the reading website into `site/_site/` (needs pandoc and Python's beautifulsoup4). It has one page per chapter with Pope's page numbers, margin notes and footnotes, a go-to-page box for citations (links like `#v1-p306`), and a side-by-side comparison of the editions for passages that carry paragraph labels (`COMPARE` in `site/build.py`). In the Higher Catechism every question can be cited by page and number (links like `#hc-p72-q2`), and its sections link to the matching parts of the Compendium; those links are the editor's and are kept in `catechism/compendium-links.tsv`. The output is a plain static folder that any web host can serve.
 
 The public site is at <https://cabematthews.com/wbpope/>. `.github/workflows/pages.yml` rebuilds and publishes it with GitHub Pages each time a change is merged into `main`.
 

@@ -50,6 +50,14 @@ COMPARE = [
 ]
 COMPARE.append({"id": "compare-sin", "title": "Sin", "old": "ed1875/09-sin.md", "old_pages": "pp. 201–248",
                 "new": "vol2/01-sin.md", "new_pages": "Vol. II, pp. 1–86"})
+for old, new, title, op, np_ in (
+    ("10-purpose", "02-purpose", "The Divine Purpose", "249–264", "87–105"),
+    ("11-person", "03-person", "The Person of Christ", "264–295", "106–139"),
+    ("12-work", "04-work", "The Process of the Mediatorial Work", "296–382", "140–262"),
+):
+    COMPARE.append({"id": "compare-" + old[3:], "title": title,
+                    "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,
+                    "new": f"vol2/{new}.md", "new_pages": "Vol. II, pp. " + np_})
 # Editor's remarks on particular rows, by comparison and paragraph label.
 NOTES = {
     "compare-attributes": {

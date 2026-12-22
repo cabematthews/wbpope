@@ -111,7 +111,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 []{#one-person-1}[Subject of both classes of predicates.]{.side}(1.) In all those passages, already referred to, which unite in one sentence the Divine and the human, the subject is Jesus Christ, and the predicates are taken from both natures. *The church of God, which He hath purchased with His own blood:*[Acts xx. 28.]{.ref} He, the subject, has for predicates God and the Manhood the blood of which was shed. So also when it is said that *they would not have crucified the Lord of Glory.*[1 Cor. ii. 8.]{.ref} In fact, all the passages that have been quoted as illustrating the general proposition, and others that might be added, contain virtually attributives from both natures.
 
-[]{#one-person-2}(2.) In some, however, the one subject has specially a Divine predicate. *The Son of Man,* the subject, has for its predicate *which is in heaven.[John iii. 13.]{.ref} The glory which I had with Thee*[John xvii. 5.]{.ref} comes under the same law; and many others, such as *Before Abraham was, I am.*[John viii. 58.]{.ref}
+[]{#one-person-2}(2.) In some, however,[^p119-9] the one subject has specially a Divine predicate. *The Son of Man,* the subject, has for its predicate *which is in heaven.[John iii. 13.]{.ref} The glory which I had with Thee*[John xvii. 5.]{.ref} comes under the same law; and many others, such as *Before Abraham was, I am.*[John viii. 58.]{.ref}
 
 []{#one-person-3}(3.) In other passages---in the nature of the case the abundant majority---the predicate is simply and purely human. Jesus *was asleep, Jesus wept,*[John xi. 35.]{.ref} His soul was *exceeding sorrowful,* and He said after the resurrection *Touch Me not.*[John xx. 17.]{.ref} These enter of course into the very substance of the history of His humbled estate; and the last []{.pb n="120"}and most mysterious illustration is the double cry with which the Saviour finished expiation: *My God, My God, why hast Thou forsaken Me?*[Matt. xxvii. 46.]{.ref} and *Father, into Thy hands I commend My spirit!*[Luke xxiii. 46.]{.ref}
 
@@ -272,6 +272,8 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 [^p117-3]: Tr.: "the last Adam."
 
 [^p118-1]: Ed.: London has "Lu. i. 25."; the New York reading, "Lu. i. 35.," where the words stand, is adopted.
+
+[^p119-9]: NY adds a margin note here that London lacks: "Divine or Human."
 
 [^p120-1]: Tr.: "God-man."
 

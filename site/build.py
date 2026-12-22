@@ -48,6 +48,8 @@ COMPARE = [
         ("08", "providence", "God and the Creature: Providence", "pp. 186–200", "pp. 437–456"),
     ]
 ]
+COMPARE.append({"id": "compare-sin", "title": "Sin", "old": "ed1875/09-sin.md", "old_pages": "pp. 201–248",
+                "new": "vol2/01-sin.md", "new_pages": "Vol. II, pp. 1–86"})
 # Editor's remarks on particular rows, by comparison and paragraph label.
 NOTES = {
     "compare-attributes": {
@@ -455,7 +457,7 @@ def compare_rows(c):
 def build_compare(c):
     old = dict(chunks((ROOT / c["old"]).read_text()))
     cid = lambda path, ed: f"{ed}-{slug(Path(path))}"
-    oc, nc = cid(c["old"], "e75"), cid(c["new"], "v1")
+    oc, nc = cid(c["old"], "e75"), cid(c["new"], "v" + c["new"][3])
     src = (ROOT / c["new"]).read_text()
     defs = dict(re.findall(r"^\[\^([\w-]+)\]:\s*(.*)$", src, flags=re.M))
     notes_of = dict(chunks(src, c.get("stop"), marks=True))

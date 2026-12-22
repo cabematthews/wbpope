@@ -133,21 +133,21 @@ The Christian Church.
 
 [^p317-1]: Ed.: A list of the divisions, on a page of its own; the back of the leaf (p. 318) is blank. The last three divisions are in Volume III. London lacks the full stop after "Blessings."
 
-[^p319-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Redemption Applied.""
+[^p319-1]: New York adds a margin note here that London lacks: "Redemption Applied."
 
-[^p319-2]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Analysis.""
+[^p319-2]: New York adds a margin note here that London lacks: "Analysis."
 
-[^p320-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Subjective Distinguished from Objective.""
+[^p320-1]: New York adds a margin note here that London lacks: "Subjective Distinguished from Objective."
 
-[^p321-1]: NY adds a margin note here that London lacks: "The Holy Spirit."
+[^p321-1]: New York adds a margin note here that London lacks: "The Holy Spirit."
 
-[^p323-1]: NY adds a margin note here that London lacks: "His Earlier Promise."
+[^p323-1]: New York adds a margin note here that London lacks: "His Earlier Promise."
 
 [^p325-1]: Tr.: "economy," "dispensation."
 
 [^p326-1]: Tr.: "ministration," "service."
 
-[^p326-2]: Tr.: "Now the Lord is the Spirit." NY prints Πνεῦμά with a capital, as it does Πνεῦμα and Παράκλητος for the Holy Spirit throughout this section.
+[^p326-2]: Tr.: "Now the Lord is the Spirit." New York prints Πνεῦμά with a capital, as it does Πνεῦμα and Παράκλητος for the Holy Spirit throughout this section.
 
 [^p326-3]: Ed.: London misprints "glorye very"; corrected with New York.
 
@@ -157,16 +157,16 @@ The Christian Church.
 
 [^p330-2]: Tr.: "Where the Spirit is, there is the Church."
 
-[^p332-1]: NY adds a margin reference here that London lacks: "NY adds a margin reference here that London lacks: "John xiv. 16.""
+[^p332-1]: New York adds a margin reference here that London lacks: "John xiv. 16."
 
 [^p332-2]: Tr.: "mutual indwelling" of the Persons.
 
-[^p333-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Phraseology.""
+[^p333-1]: New York adds a margin note here that London lacks: "Phraseology."
 
 [^p333-2]: Tr.: "He," emphatic.
 
-[^p333-3]: NY lacks the comma after ἅγιον.
+[^p333-3]: New York lacks the comma after ἅγιον.
 
 [^p334-1]: Tr.: "in spirit," or "in the Spirit."
 
-[^p334-2]: NY on this page capitalises "TTvevfjLaTL Without," "Which."
+[^p334-2]: New York on this page capitalises "Without" and "Which."

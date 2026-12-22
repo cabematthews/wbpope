@@ -121,17 +121,17 @@ The Finished Atonement.
 
 [^p87-1]: Ed.: Page 87 is the half-title of "The Mediatorial Ministry," listing its five sections; p. 88 is blank.
 
-[^p89-1]: NY adds a margin note here that London lacks: "The Work of Christ."
+[^p89-1]: New York adds a margin note here that London lacks: "The Work of Christ."
 
 [^p91-1]: Tr.: Greek *houtō*, "so"; *hōste*, "that, so that"; *boulē*, "counsel"; *thelēma*, "will."
 
 [^p92-1]: Tr.: Greek *philanthrōpia*, "love toward man."
 
-[^p92-2]: NY adds a margin note here that London lacks: "Progressive."
+[^p92-2]: New York adds a margin note here that London lacks: "Progressive."
 
-[^p92-3]: NY on this page capitalises "Seed," "It," "His."
+[^p92-3]: New York on this page capitalises "Seed," "It," "His."
 
-[^p93-1]: NY on this page capitalises "Whom."
+[^p93-1]: New York on this page capitalises "Whom."
 
 [^p94-1]: Tr.: Hebrew *berith*, "covenant"; Greek *diathēkē*, "disposition, covenant, testament."
 
@@ -143,7 +143,7 @@ The Finished Atonement.
 
 [^p96-1]: Tr.: Greek, "dispensation of the mystery."
 
-[^p96-2]: NY has the reference "Acts xiii. 33, 32."
+[^p96-2]: New York has the reference "Acts xiii. 33, 32."
 
 [^p97-1]: Tr.: Greek, "whom He set forth."
 
@@ -155,32 +155,32 @@ The Finished Atonement.
 
 [^p98-1]: Tr.: Greek, "for us men."
 
-[^p98-2]: NY adds a margin note here that London lacks: "Ambrose."
+[^p98-2]: New York adds a margin note here that London lacks: "Ambrose."
 
 [^p98-3]: Tr.: Latin, "And therefore He suffered, that He might take away the sin of the world. But if any one does not believe in Christ, he deprives himself of the general benefit."
 
-[^p98-4]: NY has "his disciple" for "in this St."
+[^p98-4]: New York has "his disciple" for "in this St."
 [^p99-1]: Tr.: Latin *cum omni detestatione*, "with all abhorrence"; "man falls, God's providence so ordaining it, but he falls by his own fault."
 
-[^p99-2]: NY has "accepted method" for "favourite form."
+[^p99-2]: New York has "accepted method" for "favourite form."
 
-[^p99-3]: NY has "God's silent" for "the Divine."
+[^p99-3]: New York has "God's silent" for "the Divine."
 
-[^p99-4]: NY adds a margin note here that London lacks: "Modifications."
+[^p99-4]: New York adds a margin note here that London lacks: "Modifications."
 
 [^p99-5]: Tr.: Latin, "a hypothetical universal decree."
 
-[^p100-1]: NY adds a margin note here that London lacks: "Catholic Love and Partial Revelation."
+[^p100-1]: New York adds a margin note here that London lacks: "Catholic Love and Partial Revelation."
 
 [^p101-1]: Tr.: Greek *perichōrēsis*, "mutual indwelling."
 
 [^p102-1]: Tr.: Greek *pro katabolēs*, "before the foundation"; *apo katabolēs*, "from the foundation."
 
-[^p103-1]: NY adds a margin note here that London lacks: "On the ground of Absolute Trinity."
+[^p103-1]: New York adds a margin note here that London lacks: "On the ground of Absolute Trinity."
 
-[^p103-2]: NY adds a margin note here that London lacks: "Consistent Statements."
+[^p103-2]: New York adds a margin note here that London lacks: "Consistent Statements."
 
-[^p104-1]: NY on this page capitalises "Who," "Whom."
+[^p104-1]: New York on this page capitalises "Who," "Whom."
 
 [^p104-2]: Tr.: Greek *apostolos*, "one sent, apostle."
 

@@ -118,10 +118,8 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 ###### Repentance
 
 ::: thesis
-[]{#repentance}[Repentance.]{.side}Repentance is a Divinely-wrought conviction of sin, the result of the Holy Spirit's application of the condemning law to the conscience or heart. It approves itself in contrition, which distinguishes it from the mere knowledge of sin; in submission to the judicial sentence, which is the essence of true confession; and in sincere effort to
+[]{#repentance}[Repentance.]{.side}Repentance is a Divinely-wrought conviction of sin, the result of the Holy Spirit's application of the condemning law to the conscience or heart. It approves itself in contrition, which distinguishes it from the mere knowledge of sin; in submission to the judicial sentence, which is the essence of true confession; and in sincere effort to []{.pb n="372"}amend, which desires to make reparation to the dishonoured law. Hence it must needs come from God and go back to Him: the Holy Spirit, using the law, being the Agent in producing this preliminary Divine change.
 :::
-
-[]{#amend-which-desires} []{.pb n="372"}amend, which desires to make reparation to the dishonoured law. Hence it must needs come from God and go back to Him: the Holy Spirit, using the law, being the Agent in producing this preliminary Divine change.
 
 ::: thesis
 []{#thesis-repentance-or}Repentance, or conviction of sin[^p372-1] with its effects, is described throughout the Scriptures as simply the sanctified direction, under the influence of Divine grace, of the same feeling which is excited by personal affliction, or loss, or prospect of danger. But in the repentance of which we here speak as the preliminary condition of salvation, there is the spiritual revelation of the Divine law to the sinner, which leads to certain results.
@@ -221,9 +219,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 []{#pelagius}[Pelagianism.]{.side}1\. Pelagianism in the beginning of the fifth century understood by prevenient grace the innate and undestroyed capacity of the []{.pb n="387"}soul for good and secret bias towards it; the written law as stimulating both; and, added to this, the teaching and example and illumination of Christ. "Omne bonum et malum, quo vel laudabiles vel vituperabiles sumus, non nobiscum oritur, sed agitur a nobis. Capaces enim utriusque rei, non pleni nascimur, et ut sine virtute ita etiam sine vitio procreamur, atque ante actionem propriæ voluntatis id solum in homine est quod Deus condidit. Sed Deus gratiæ suæ auxilium subministrat, ut quod per liberum arbitrium jubentur homines facere, facilius possent implere per gratiam, quam nos non in lege tantummodo, sed et in Dei adjutorio, confitemur. Adjuvat enim nos Deus per doctrinam et revelationem suam."[^p387-1] These words of Pelagius himself must be studied as containing the pith of his whole doctrine, as it has been laid down above. It was his faith that "Est in animis nostris naturalis quædam sanctitas;"[^p387-2] and this natural sanctity is only aided by instruction. Hence whatever preliminary grace is in the system of Pelagius is simply external instruction appealing to a nature wrong only through accident and bad example.
 
-[]{#augustinian-grace}[Augustinianism.]{.side}2\. Augustine's doctrine of Preliminary Grace is the perfect opposite of this. In his doctrine freedom of will remains, but freedom only to evil. Grace acts directly and supremely on the Will. These are his careful expressions: "Gratia prævenit; voluntas comitans non ducens, pedissiqua non prævia. Operari et co-operari est a Deo. Gratia est gratis data, operans indeclinabiliter et insuperabiliter."[^p387-3] Pelagius was right in protesting that these last words present "Fatum nomine gratiæ:" Fate disguised as grace. The insurmountable objection to this dictum is that it reduces the whole of the operation of Divine influence, through the Word and in Providence, upon the general world to a mere [Common Grace.]{.side}superfluity, which was afterwards called [Common Grace]{.sc}. This is in Augustinian and Calvinistic systems opposed to what is called [Grace Efficacious]{.sc}: being universal and not particular; being necessarily, or at least actually, inoperative for salvation in the purpose of God. This wasted influence is opposed also to [Immediate grace]{.sc}: being given through the truth and not directly influencing the will: touching the soul only through its natural affinity with its former possession, a natural affinity, however, which the theory supposes to have been lost. Hence both terms are
-
-[]{#misused-grace-no} []{.pb n="388"}misused. Grace is no more grace, if it does not include the saving intention of the Giver; and by being called common this grace is dishonoured, suggesting at least the language used to St. Peter: *that call not thou common.*[Acts x. 15.]{.ref} In such systems the outer court of the world is filled with a [Massa Perditionis]{.sc},[^p388-1] in Augustine's phrase; the will of the Spirit kindles life here and there when He will; and the first spark of true grace has in it all the potentiality and effectual earnest of eternal glory. There is strictly speaking no doctrine of Preliminary Grace: Enlightenment, Conversion, Repentance, Faith, are all the fruits of regeneration; and regeneration is absolutely *the power of an endless life,*[Heb. vii. 16.]{.ref} though Augustine himself did not sanction the notion of his later followers concerning its indefectibility.
+[]{#augustinian-grace}[Augustinianism.]{.side}2\. Augustine's doctrine of Preliminary Grace is the perfect opposite of this. In his doctrine freedom of will remains, but freedom only to evil. Grace acts directly and supremely on the Will. These are his careful expressions: "Gratia prævenit; voluntas comitans non ducens, pedissiqua non prævia. Operari et co-operari est a Deo. Gratia est gratis data, operans indeclinabiliter et insuperabiliter."[^p387-3] Pelagius was right in protesting that these last words present "Fatum nomine gratiæ:" Fate disguised as grace. The insurmountable objection to this dictum is that it reduces the whole of the operation of Divine influence, through the Word and in Providence, upon the general world to a mere [Common Grace.]{.side}superfluity, which was afterwards called [Common Grace]{.sc}. This is in Augustinian and Calvinistic systems opposed to what is called [Grace Efficacious]{.sc}: being universal and not particular; being necessarily, or at least actually, inoperative for salvation in the purpose of God. This wasted influence is opposed also to [Immediate grace]{.sc}: being given through the truth and not directly influencing the will: touching the soul only through its natural affinity with its former possession, a natural affinity, however, which the theory supposes to have been lost. Hence both terms are []{.pb n="388"}misused. Grace is no more grace, if it does not include the saving intention of the Giver; and by being called common this grace is dishonoured, suggesting at least the language used to St. Peter: *that call not thou common.*[Acts x. 15.]{.ref} In such systems the outer court of the world is filled with a [Massa Perditionis]{.sc},[^p388-1] in Augustine's phrase; the will of the Spirit kindles life here and there when He will; and the first spark of true grace has in it all the potentiality and effectual earnest of eternal glory. There is strictly speaking no doctrine of Preliminary Grace: Enlightenment, Conversion, Repentance, Faith, are all the fruits of regeneration; and regeneration is absolutely *the power of an endless life,*[Heb. vii. 16.]{.ref} though Augustine himself did not sanction the notion of his later followers concerning its indefectibility.
 
 []{#mediating-theories}[Mediating Theories.]{.side}III. The mediation between Pelagianism and Augustinianism contained the principles of the truth on this subject. It may be divided into three main tendencies: Semi-Pelagianism, Lutheran Synergism, and Arminianism. These three advanced progressively towards a clearer view of the Scriptural doctrine.
 
@@ -237,9 +233,9 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 []{#preliminaries-close}Many points of discussion bearing on Repentance and Faith will be considered when Justification by Faith and the Roman Sacrament of Penance are before us.
 
-[^p358-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Conditions of Salvation.""
+[^p358-1]: New York adds a margin note here that London lacks: "Conditions of Salvation."
 
-[^p358-2]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "The Holy Ghost.""
+[^p358-2]: New York adds a margin note here that London lacks: "The Holy Ghost."
 
 [^p359-1]: Tr.: "grace."
 
@@ -251,7 +247,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p361-4]: Tr.: "thanks [literally *grace*] to God."
 
-[^p362-1]: NY on this page capitalises "Which."
+[^p362-1]: New York on this page capitalises "Which."
 
 [^p362-2]: Ed.: London's margin has "1 Cor. xi. 4."; the New York reading, "1 Cor. ii. 4.," is adopted, since the words quoted are from that verse.
 
@@ -261,45 +257,45 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p363-2]: Tr.: "I myself."
 
-[^p365-1]: NY adds a margin note here that London lacks: "Negatively Viewed."
+[^p365-1]: New York adds a margin note here that London lacks: "Negatively Viewed."
 
-[^p365-2]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Positively.""
+[^p365-2]: New York adds a margin note here that London lacks: "Positively."
 
 [^p366-1]: Tr.: δεξάμενοι, "having welcomed"; παραλαβόντες, "having received."
 
 [^p366-2]: Ed.: the margins of London and New York both have "Col. i. 6."; corrected to "Col. ii. 6.," the verse quoted.
 
-[^p366-3]: NY adds a margin note here that London lacks: "Freedom is of Grace."
+[^p366-3]: New York adds a margin note here that London lacks: "Freedom is of Grace."
 
-[^p366-4]: NY on this page capitalises "men Are."
+[^p366-4]: New York on this page capitalises "men Are."
 
-[^p370-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Varieties.""
+[^p370-1]: New York adds a margin note here that London lacks: "Varieties."
 
-[^p371-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Repentance and Faith.""
+[^p371-1]: New York adds a margin note here that London lacks: "Repentance and Faith."
 
-[^p372-1]: NY adds a margin note here that London lacks: "Law."
+[^p372-1]: New York adds a margin note here that London lacks: "Law."
 
-[^p373-1]: NY on this page capitalises "expressed In."
+[^p373-1]: New York on this page capitalises "expressed In."
 
-[^p373-2]: NY adds a margin reference here that London lacks: "NY adds a margin reference here that London lacks: "2 Cor. vii. 10.""
+[^p373-2]: New York adds a margin reference here that London lacks: "2 Cor. vii. 10."
 
 [^p373-3]: Tr.: "sorrow according to God."
 
-[^p373-4]: NY: "The conviction of its sinfulness."
+[^p373-4]: New York: "The conviction of its sinfulness."
 
 [^p374-1]: Tr.: *metameleia*, "regret," a change of concern; *metanoia*, "repentance," a change of mind.
 
-[^p375-1]: NY sets this clause off with a colon before it and a comma after "ministry."
+[^p375-1]: New York sets this clause off with a colon before it and a comma after "ministry."
 
-[^p375-2]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "The Teaching of the Gospels.""
+[^p375-2]: New York adds a margin note here that London lacks: "The Teaching of the Gospels."
 
 [^p377-1]: Tr.: "believe, that you may understand."
 
 [^p377-2]: Tr.: "understand, that you may believe."
 
-[^p378-1]: NY on this page capitalises "Whose."
+[^p378-1]: New York on this page capitalises "Whose."
 
-[^p378-2]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "The Original Words.""
+[^p378-2]: New York adds a margin note here that London lacks: "The Original Words."
 
 [^p378-3]: Tr.: "to believe."
 
@@ -307,13 +303,13 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p378-5]: Tr.: "he believed," "he trusted."
 
-[^p379-1]: NY on this page capitalises "Who," "Which."
+[^p379-1]: New York on this page capitalises "Who," "Which."
 
 [^p379-2]: Tr.: "and Abraham believed God."
 
-[^p379-3]: Tr.: "unto," "upon," "in." NY has ἐπί here and in the margin below.
+[^p379-3]: Tr.: "unto," "upon," "in." New York has ἐπί here and in the margin below.
 
-[^p379-4]: Tr.: "on [*literally* unto] the Son." NY prints Υἱόν and Υἱῷ with a capital.
+[^p379-4]: Tr.: "on [*literally* unto] the Son." New York prints Υἱόν and Υἱῷ with a capital.
 
 [^p379-5]: Tr.: "he who disobeys the Son."
 
@@ -325,17 +321,17 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p379-9]: Tr.: "Author," "Leader."
 
-[^p380-1]: NY: "That God is now [manifest]{.sc}," with no comma after "manifest."
+[^p380-1]: New York: "That God is now [manifest]{.sc}," with no comma after "manifest."
 
 [^p380-2]: Tr.: "in His blood."
 
-[^p380-3]: NY on this page capitalises "Who."
+[^p380-3]: New York on this page capitalises "Who."
 
 [^p381-1]: Tr.: "ye received."
 
 [^p381-2]: Tr.: "unto obedience of faith."
 
-[^p381-3]: NY: "through the faith in the operation of God."
+[^p381-3]: New York: "through the faith in the operation of God."
 
 [^p381-4]: Tr.: "through the faith of the working of God."
 
@@ -347,25 +343,25 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p382-3]: Ed.: London's margin has "John xiv. 9."; the New York reading, "John xvi. 9.," is adopted, since the words quoted are from that verse.
 
-[^p383-1]: NY has "obvious" for "certain."
+[^p383-1]: New York has "obvious" for "certain."
 
-[^p383-2]: NY has "trust" for "faith."
+[^p383-2]: New York has "trust" for "faith."
 
 [^p383-3]: Tr.: "full assurance of faith."
 
-[^p383-4]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Assurance of Knowledge.""
+[^p383-4]: New York adds a margin note here that London lacks: "Assurance of Knowledge."
 
-[^p383-5]: NY: "of God, even *Christ*."
+[^p383-5]: New York: "of God, even *Christ*."
 
-[^p383-6]: NY on this page capitalises "Who."
+[^p383-6]: New York on this page capitalises "Who."
 
-[^p384-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Relations.""
+[^p384-1]: New York adds a margin note here that London lacks: "Relations."
 
-[^p384-2]: NY on this page capitalises "Whose."
+[^p384-2]: New York on this page capitalises "Whose."
 
-[^p385-1]: NY on this page capitalises "Who."
+[^p385-1]: New York on this page capitalises "Who."
 
-[^p386-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "History.""
+[^p386-1]: New York adds a margin note here that London lacks: "History."
 
 [^p386-2]: Tr.: Pope translates the words in the next clause.
 
@@ -391,8 +387,8 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p389-7]: Tr.: "general desire of salvation."
 
-[^p390-1]: NY has "principle" for "theory."
+[^p390-1]: New York has "principle" for "theory."
 
 [^p390-2]: Tr.: "grace that brings salvation."
 
-[^p390-3]: NY adds a margin reference here that London lacks: "NY adds a margin reference here that London lacks: "Tit. ii. 11.""
+[^p390-3]: New York adds a margin reference here that London lacks: "Tit. ii. 11."

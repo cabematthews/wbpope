@@ -490,29 +490,29 @@ drawal of which released and set in operation the concupiscence of the flesh. Th
 
 [^p21-1]: Tr.: Greek *hylē*, "matter."
 
-[^p23-1]: NY: "was accepted in some sense by Augustine and others of the earlier Fathers." A revision, not a correction; London's reading is kept.
+[^p23-1]: New York: "was accepted in some sense by Augustine and others of the earlier Fathers." A revision, not a correction; London's reading is kept.
 
-[^p23-2]: NY: "Whatever form these schemes assume." London's reading is kept.
+[^p23-2]: New York: "Whatever form these schemes assume." London's reading is kept.
 
 [^p25-1]: Tr.: Greek *sarx*, "flesh"; *pneuma*, "spirit."
 
 [^p26-1]: Tr.: Greek *sarkikos*, "fleshly, carnal"; *pneumatikos*, "spiritual."
 
-[^p26-2]: NY: "The Lord Who received" (capital W) and "disproves the notion that in this." London's readings are kept.
+[^p26-2]: New York: "The Lord Who received" (capital W) and "disproves the notion that in this." London's readings are kept.
 
 [^p29-1]: Tr.: Hebrew *chattath*, "sin," and *avon*, "iniquity"; Greek *hamartia*, "sin," *hamartein*, "to miss the mark."
 
-[^p30-1]: NY: "*sin is lawlessness or breach of law*" (the wording of the Revised Version, 1881). London's reading is kept. Tr.: Greek *hē hamartia estin hē anomia*, "sin is lawlessness."
+[^p30-1]: New York: "*sin is lawlessness or breach of law*" (the wording of the Revised Version, 1881). London's reading is kept. Tr.: Greek *hē hamartia estin hē anomia*, "sin is lawlessness."
 
 [^p30-2]: Tr.: Latin: "To sin is, as it were, to overstep the lines" (Cicero, *Paradoxa Stoicorum* iii. 20).
 
-[^p30-3]: NY: "Whose nature and will are one" (capital W). London's reading is kept. Tr.: Greek *anomia*, "lawlessness"; *parabasis*, "transgression"; *adikia*, "unrighteousness"; *asebeia*, "ungodliness."
+[^p30-3]: New York: "Whose nature and will are one" (capital W). London's reading is kept. Tr.: Greek *anomia*, "lawlessness"; *parabasis*, "transgression"; *adikia*, "unrighteousness"; *asebeia*, "ungodliness."
 
 [^p30-4]: Tr.: Hebrew *pesha*, "rebellion, transgression"; *raah*, *ra*, "evil, wickedness"; *shagag*, "to go astray, err" (Gen. vi. 3, *beshaggam*, "in their wandering").
 
 [^p31-1]: Tr.: Greek *epithymia*, "desire, lust"; *echthra eis Theon*, "enmity against God"; *ta heautou zētein*, "to seek one's own"; *sarx*, "flesh"; *ponēria*, "evil," and *ponos*, "toil." Hebrew *amal*, "trouble, mischief"; *avel*, "injustice"; *resha*, "wickedness"; *aven*, "iniquity, vanity."
 
-[^p33-1]: NY: "the *One Sacrifice for sins*" (capitals). London's reading is kept. Tr.: Hebrew *asham*, "guilt, guilt-offering"; Latin *peccati reus*, "guilty of sin"; *juxta mensuram æstimationemque peccati*, "according to the measure and estimation of the sin" (Lev. v. 18, Vulgate).
+[^p33-1]: New York: "the *One Sacrifice for sins*" (capitals). London's reading is kept. Tr.: Hebrew *asham*, "guilt, guilt-offering"; Latin *peccati reus*, "guilty of sin"; *juxta mensuram æstimationemque peccati*, "according to the measure and estimation of the sin" (Lev. v. 18, Vulgate).
 
 [^p33-2]: Tr.: Greek *hypodikos genesthai tō Theō*, "to become liable to God's judgment"; *pantōn enochos*, "guilty of all" (Jas. ii. 10); *enochos thanatou*, "guilty of death." Latin *sons*, "guilty"; *nocens*, "harmful, guilty." Ed.: "in danger of eternal sin" (Mark iii. 29) follows the better-attested Greek *aiōniou hamartēmatos* rather than the Authorised Version's "eternal damnation." Left as printed.
 
@@ -520,11 +520,11 @@ drawal of which released and set in operation the concupiscence of the flesh. Th
 
 [^p35-1]: Tr.: Greek *aitia*, "cause, charge, guilt"; Latin *reatus culpæ*, "liability for the fault."
 
-[^p39-1]: NY: "This dread truth." London's reading is kept.
+[^p39-1]: New York: "This dread truth." London's reading is kept.
 
 [^p41-1]: Tr.: Greek *hamartōloi*, "sinners"; *asebeis*, "ungodly"; *astheneis*, "without strength"; *echthroi*, "enemies" (Rom. v. 6--10).
 
-[^p41-2]: NY: "will clear the path for the doctrine of Original Sin." London's reading is kept.
+[^p41-2]: New York: "will clear the path for the doctrine of Original Sin." London's reading is kept.
 
 [^p42-1]: Tr.: Hebrew *nasa chetvo*, "he shall bear his sin"; *vehu chet-rabbim nasa*, "and he bare the sin of many"; *nasata avon chattathi*, "thou forgavest (literally, didst bear away) the iniquity of my sin."
 
@@ -548,7 +548,7 @@ drawal of which released and set in operation the concupiscence of the flesh. Th
 
 [^p59-1]: Ed.: The margin gives "Rom. v. 19." The thought of grace abounding over "many offences" is in Rom. v. 16 and 20 rather than v. 19. Left as printed, since Pope may mean the whole passage.
 
-[^p63-1]: NY: "as some dogmas of original sin." London's reading is kept. Tr.: Latin *massa perditionis*, "mass of perdition"; *anima naturaliter Christiana*, "the soul by nature Christian" (Tertullian, *Apology* 17).
+[^p63-1]: New York: "as some dogmas of original sin." London's reading is kept. Tr.: Latin *massa perditionis*, "mass of perdition"; *anima naturaliter Christiana*, "the soul by nature Christian" (Tertullian, *Apology* 17).
 
 [^p64-1]: Tr.: Greek *hē physis hē anthrōpinē*, "human nature."
 
@@ -558,39 +558,39 @@ drawal of which released and set in operation the concupiscence of the flesh. Th
 
 [^p66-1]: Tr.: Greek *talaipōros egō anthrōpos*, "O wretched man that I am."
 
-[^p69-1]: NY: "sins [voluntary]{.sc} or wilful."
+[^p69-1]: New York: "sins [voluntary]{.sc} or wilful."
 
-[^p69-2]: Ed.: London prints the margin reference as "Mark 29." NY reads "Mark iii. 29.", which is the verse on blasphemy against the Holy Ghost; NY's reading is adopted.
+[^p69-2]: Ed.: London prints the margin reference as "Mark 29." New York reads "Mark iii. 29.", which is the verse on blasphemy against the Holy Ghost; New York's reading is adopted.
 
-[^p70-1]: NY: "utter antagonism to truth."
+[^p70-1]: New York: "utter antagonism to truth."
 
-[^p70-2]: NY: "the slightest true desire of return."
+[^p70-2]: New York: "the slightest true desire of return."
 
-[^p71-1]: NY: "the Lamb of God Which beareth."
+[^p71-1]: New York: "the Lamb of God Which beareth."
 
 [^p71-2]: Tr.: Greek, "which thing is true in Him and in you."
 
 [^p73-1]: Tr.: Sophocles, "For to all men alike it is common to go astray." Ed.: Pope's margin gives *Antig.* 1005; modern editions number the line 1023--24. Left as printed.
 
-[^p73-2]: Tr.: Thucydides, "All men, both in private and in public, are by nature disposed to do wrong"; Euripides, "Evil is inborn in all men"; Horace (*Satires* I. iii. 68), "For no one is born without faults"; Tacitus, "There will be vices as long as there are men." Ed.: London prints the margin reference "Hist. iv. 47." The words are at Tacitus, *Histories* iv. 74, as the 1875 edition has it; corrected here. NY repeats the slip.
+[^p73-2]: Tr.: Thucydides, "All men, both in private and in public, are by nature disposed to do wrong"; Euripides, "Evil is inborn in all men"; Horace (*Satires* I. iii. 68), "For no one is born without faults"; Tacitus, "There will be vices as long as there are men." Ed.: London prints the margin reference "Hist. iv. 47." The words are at Tacitus, *Histories* iv. 74, as the 1875 edition has it; corrected here. New York repeats the slip.
 
 [^p74-1]: Tr.: Hebrew *ra'*, "evil."
 
-[^p74-2]: NY: "And it is equally certain."
+[^p74-2]: New York: "And it is equally certain."
 
 [^p74-3]: Tr.: Latin, "As the first man was the first in sin, so the Messiah will be the last, to take away sin entirely"; "The last Adam is the Messiah."
 
 [^p74-4]: Tr.: Latin *vitium originis*, "the fault of origin"; Ambrose, "We all sinned in the first man" and "No kind of any virtue is met with that is possessed either without the gift of Divine grace or without the consent of our will"; Lactantius, "To sin is a matter not of necessity but of purpose and will"; *non tam extinguitur quam obumbratur*, "is not so much extinguished as overshadowed."
 
-[^p75-1]: NY: "But Augustine." NY also adds three margin notes on this page that London lacks: "Pelagius." beside the sentence on Pelagius, "Augustine" here, and "Semi-Pelagianism." beside the sentence on Semi-pelagianism.
+[^p75-1]: New York: "But Augustine." New York also adds three margin notes on this page that London lacks: "Pelagius." beside the sentence on Pelagius, "Augustine" here, and "Semi-Pelagianism." beside the sentence on Semi-pelagianism.
 
 [^p75-2]: Tr.: Latin, "in that all sinned by the example of Adam"; *longa consuetudo vitiorum*, "a long habit of vices"; "vices have in some sort the force of nature"; Augustine, "in Adam all sinned; all were that one man"; Greek *eph' hō pantes hēmarton*, "for that all have sinned" (Augustine's Latin read *in quo*, "in whom"); *peccatum originis*, "sin of origin"; *concupiscentia*, "desire, concupiscence."
 
-[^p76-1]: NY: "the new topics."
+[^p76-1]: New York: "the new topics."
 
-[^p76-2]: NY: "the utmost point Augustine."
+[^p76-2]: New York: "the utmost point Augustine."
 
-[^p76-3]: NY: "expressed in the term." Tr.: Latin *pœna damni*, "punishment of loss"; *pœna sensus*, "punishment of sense," that is, of pain felt; *Persona erat Adam* . . ., "Adam was a person, a man by nature; therefore the person made the nature sinful"; *Meritum condigni et congrui*, "merit of worthiness and of fitness."
+[^p76-3]: New York: "expressed in the term." Tr.: Latin *pœna damni*, "punishment of loss"; *pœna sensus*, "punishment of sense," that is, of pain felt; *Persona erat Adam* . . ., "Adam was a person, a man by nature; therefore the person made the nature sinful"; *Meritum condigni et congrui*, "merit of worthiness and of fitness."
 
 [^p77-1]: Tr.: Latin *Meritum de congruo*, "merit of fitness"; *Meritum de condigno*, "merit of worthiness"; Peter Lombard, "Freedom from sin and from misery is by grace; but freedom from necessity is by nature. Grace itself goes before the will, preparing it to will the good, and helps it, once prepared, to accomplish it."
 
@@ -600,46 +600,46 @@ drawal of which released and set in operation the concupiscence of the flesh. Th
 
 [^p78-2]: Tr.: Latin *vitiositas præcedit imputationem*, "corruption precedes imputation"; *fœdus operum, fœdus naturæ*, "covenant of works, covenant of nature."
 
-[^p79-1]: Tr.: Latin *reos*, "guilty, answerable"; *honestati naturali operam dent*, "give their effort to natural uprightness." NY adds two margin notes on this page that London lacks: "Arminius." beside the quotation from Arminius, and "Limborch." beside the quotation from Limborch.
+[^p79-1]: Tr.: Latin *reos*, "guilty, answerable"; *honestati naturali operam dent*, "give their effort to natural uprightness." New York adds two margin notes on this page that London lacks: "Arminius." beside the quotation from Arminius, and "Limborch." beside the quotation from Limborch.
 
-[^p79-2]: NY: "denied that this corruption of that nature."
+[^p79-2]: New York: "denied that this corruption of that nature."
 
 [^p80-1]: Tr.: Latin *quam longissimè distet*, "is as far as possible removed"; Greek *phronēma sarkos*, "the mind (way of thinking) of the flesh."
 
 [^p80-2]: Tr.: Greek *sarkikos*, "fleshly, carnal"; *psychikos*, "of the soul, natural, sensual." Ed.: London accents the second word ψύχικος; the usual form is given here.
 
-[^p80-3]: NY numbers this paragraph "(1.) Mr. Wesley."
+[^p80-3]: New York numbers this paragraph "(1.) Mr. Wesley."
 
-[^p81-1]: NY numbers this paragraph "(2.) 'But virtues," reads "Whose Holy Spirit," and reads "to surrender the argument to the semi-Pelagian."
+[^p81-1]: New York numbers this paragraph "(2.) 'But virtues," reads "Whose Holy Spirit," and reads "to surrender the argument to the semi-Pelagian."
 
 [^p83-1]: Tr.: Latin, "we are weighed down by the fault of nature"; "the reason and the will, which are the most solid parts of the soul."
 
-[^p83-2]: NY: "to every account of sin."
+[^p83-2]: New York: "to every account of sin."
 
-[^p84-1]: NY: "That system makes."
+[^p84-1]: New York: "That system makes."
 
-[^p84-2]: NY prints *common sense* without quotation marks.
+[^p84-2]: New York prints *common sense* without quotation marks.
 
-[^p84-3]: NY: "the deep truth of Bernard's aphorism."
+[^p84-3]: New York: "the deep truth of Bernard's aphorism."
 
 [^p85-1]: Tr.: Bernard, "Take away free will, and there will be nothing to be saved. Take away grace, and there will be nothing to save it."
 
 [^p85-2]: Tr.: Greek *hina lysē*, "that He might destroy (loose, undo)."
 
-[^p16-9]: NY: "should interpose."
+[^p16-9]: New York: "should interpose."
 
-[^p24-9]: NY: "all the systems."
+[^p24-9]: New York: "all the systems."
 
 [^p60-9]: Ed.: Both printings have "14 15." without the comma, which is supplied here.
 
-[^p19-8]: NY adds a margin note here that London lacks: "The Coming Redemption."
+[^p19-8]: New York adds a margin note here that London lacks: "The Coming Redemption."
 
-[^p36-8]: NY adds a margin note here that London lacks: "Conscience of Past Sin."
+[^p36-8]: New York adds a margin note here that London lacks: "Conscience of Past Sin."
 
-[^p49-8]: NY adds a margin note here that London lacks: "Corinthian Epistle."
+[^p49-8]: New York adds a margin note here that London lacks: "Corinthian Epistle."
 
-[^p64-8]: NY adds a margin note here that London lacks: "Two Senses."
+[^p64-8]: New York adds a margin note here that London lacks: "Two Senses."
 
-[^p35-8]: NY adds a margin note here that London lacks: "Guilt Double."
+[^p35-8]: New York adds a margin note here that London lacks: "Guilt Double."
 
-[^p48-8]: NY adds a margin note here that London lacks: "St. Paul's Teaching."
+[^p48-8]: New York adds a margin note here that London lacks: "St. Paul's Teaching."

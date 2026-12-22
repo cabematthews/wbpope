@@ -229,129 +229,129 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 []{#person-since}[Modern Tendencies.]{.side}3\. It may be said that no controversy concerning the Person of Christ has since the Sixth Œcumenical Council disturbed Christendom. The decisions of the Council of Chalcedon, the Fourth Œcumenical, were really decisive. Mediæval discussions revolved around philosophical and mystical theories of the incarnation, but issued in no new development of dogma and in no very definite new heresy. The discussions in which the Lutheran and the Reformed Churches were engaged, and those which divided the Lutheran divines, touched rather the relation of our Lord's two natures respectively to His two Estates of humiliation and exaltation; and therefore belong to another section. They were all agreed as combatants, and agreed with the Roman and Greek Churches, in holding the Unity of the Divine-human Person as in some inexplicable way resulting from the assumption of the human by the Divine. They differed only as to the measure in which the attributes of the Deity were hidden or suppressed. It is true that the more modern forms of this controversy involve questions which, seeming to touch only the Humiliation of our Lord, really touch the perfection of one or other or both of His natures. For instance, the theories of many German and French divines which regard the Son of God as literally limiting Himself for a season to the bounds of a human spirit are certainly reproductions of what has been described as Eutychianism. But to this subject we must return when treating of the Two Estates of the Redeemer.
 
-[^p106-1]: NY adds a margin note here that London lacks: "The Person of Christ."
+[^p106-1]: New York adds a margin note here that London lacks: "The Person of Christ."
 
-[^p107-1]: NY adds a margin note here that London lacks: "Personality."
+[^p107-1]: New York adds a margin note here that London lacks: "Personality."
 
-[^p110-1]: NY on this page capitalises "Who."
+[^p110-1]: New York on this page capitalises "Who."
 
-[^p111-1]: NY on this page capitalises "Who," "the Person."
+[^p111-1]: New York on this page capitalises "Who," "the Person."
 
 [^p112-1]: Ed.: London has "Heb. vii. 14."; the New York reading, "Heb. ix. 14.," where the words stand, is adopted.
 
-[^p112-2]: NY on this page capitalises "the Same," "Whom."
+[^p112-2]: New York on this page capitalises "the Same," "Whom."
 
-[^p112-3]: NY has the reference "Rev. i. 11; xxi. 6."
+[^p112-3]: New York has the reference "Rev. i. 11; xxi. 6."
 
-[^p112-4]: NY adds a margin note here that London lacks: "Given to Him."
+[^p112-4]: New York adds a margin note here that London lacks: "Given to Him."
 
-[^p112-5]: NY adds a margin note here that London lacks: "Claimed by Him."
+[^p112-5]: New York adds a margin note here that London lacks: "Claimed by Him."
 
-[^p113-1]: NY adds a margin note here that London lacks: "Unbounded."
+[^p113-1]: New York adds a margin note here that London lacks: "Unbounded."
 
-[^p113-2]: NY on this page capitalises "the Person."
+[^p113-2]: New York on this page capitalises "the Person."
 
-[^p114-1]: NY adds a margin note here that London lacks: "The Eternal Sonship."
+[^p114-1]: New York adds a margin note here that London lacks: "The Eternal Sonship."
 
-[^p114-2]: NY on this page capitalises "Who," "instance Our."
+[^p114-2]: New York on this page capitalises "Who," "instance Our."
 
-[^p114-3]: NY adds a margin note here that London lacks: "Always the Son."
+[^p114-3]: New York adds a margin note here that London lacks: "Always the Son."
 
-[^p115-1]: NY on this page capitalises "Who."
+[^p115-1]: New York on this page capitalises "Who."
 
 [^p116-1]: Tr.: Latin, a scholastic term for a rational subject or person.
 
-[^p116-2]: NY has "our" for "your."
+[^p116-2]: New York has "our" for "your."
 
 [^p116-3]: Ed.: London has "Tim. ii. 5"; the number, present in New York, is supplied.
 
 [^p117-1]: Tr.: "perfectly."
 
-[^p117-2]: NY on this page capitalises "Last."
+[^p117-2]: New York on this page capitalises "Last."
 
 [^p117-3]: Tr.: "the last Adam."
 
 [^p118-1]: Ed.: London has "Lu. i. 25."; the New York reading, "Lu. i. 35.," where the words stand, is adopted.
 
-[^p119-9]: NY adds a margin note here that London lacks: "Divine or Human."
+[^p119-9]: New York adds a margin note here that London lacks: "Divine or Human."
 
 [^p120-1]: Tr.: "God-man."
 
-[^p120-2]: NY adds a margin note here that London lacks: "No Distinction."
+[^p120-2]: New York adds a margin note here that London lacks: "No Distinction."
 
-[^p120-3]: NY adds a margin note here that London lacks: "One Agent of all Functions."
+[^p120-3]: New York adds a margin note here that London lacks: "One Agent of all Functions."
 
-[^p120-4]: NY adds a margin note here that London lacks: "The Eternal Person."
+[^p120-4]: New York adds a margin note here that London lacks: "The Eternal Person."
 
 [^p121-1]: Tr.: "Divine-human (theandric) operation."
 
-[^p121-2]: NY adds a margin note here that London lacks: "Natures kept apart."
+[^p121-2]: New York adds a margin note here that London lacks: "Natures kept apart."
 
-[^p121-3]: NY adds a margin note here that London lacks: "Neither Nature with the Attributes of the other."
+[^p121-3]: New York adds a margin note here that London lacks: "Neither Nature with the Attributes of the other."
 
-[^p121-4]: NY adds a margin note here that London lacks: "Necessary Truth."
+[^p121-4]: New York adds a margin note here that London lacks: "Necessary Truth."
 
-[^p122-1]: NY adds a margin reference here that London lacks: "Col. ii. 2."
+[^p122-1]: New York adds a margin reference here that London lacks: "Col. ii. 2."
 
-[^p123-1]: NY on this page capitalises "Who," "Whom," "Whose."
+[^p123-1]: New York on this page capitalises "Who," "Whom," "Whose."
 
-[^p124-1]: NY on this page capitalises "Whose," "Whom," "Who."
+[^p124-1]: New York on this page capitalises "Whose," "Whom," "Who."
 
 [^p124-2]: Ed.: both printings have "2 Cor. v. 12."; the words are 2 Cor. v. 21.
 
-[^p125-1]: NY on this page capitalises "Whom."
+[^p125-1]: New York on this page capitalises "Whom."
 
-[^p125-2]: NY adds a margin note here that London lacks: "Distinctions."
+[^p125-2]: New York adds a margin note here that London lacks: "Distinctions."
 
-[^p126-1]: NY adds a margin note here that London lacks: "Texts."
+[^p126-1]: New York adds a margin note here that London lacks: "Texts."
 
-[^p127-1]: NY on this page capitalises "Who."
+[^p127-1]: New York on this page capitalises "Who."
 
-[^p127-2]: NY has: "in His human form, as *One like a Son of man;* but says as God, *Fear not, I am the First and the Last.*"
+[^p127-2]: New York has: "in His human form, as *One like a Son of man;* but says as God, *Fear not, I am the First and the Last.*"
 
-[^p127-3]: NY has "Immanuel."
+[^p127-3]: New York has "Immanuel."
 
-[^p128-1]: NY on this page capitalises "Whom," "Who."
+[^p128-1]: New York on this page capitalises "Whom," "Who."
 
 [^p128-2]: Tr.: "servant," or "child."
 
 [^p129-1]: Tr.: "of His own Son" and "His own Father."
 
-[^p129-2]: NY on this page capitalises "HE Is."
+[^p129-2]: New York on this page capitalises "HE Is."
 
-[^p129-3]: NY has "Him" for "Whom."
+[^p129-3]: New York has "Him" for "Whom."
 
-[^p129-4]: NY has "creature-for in" for "creature---for by."
+[^p129-4]: New York has "creature-for in" for "creature---for by."
 
 [^p130-1]: Tr.: "being," "subsisting."
 
 [^p130-2]: Tr.: "form of God."
 
-[^p130-3]: NY on this page capitalises "Who."
+[^p130-3]: New York on this page capitalises "Who."
 
-[^p130-4]: NY has "Who" for "God."
+[^p130-4]: New York has "Who" for "God."
 
-[^p131-1]: NY on this page capitalises "Who," "the Same," "the Only-begotten."
+[^p131-1]: New York on this page capitalises "Who," "the Same," "the Only-begotten."
 
-[^p132-1]: NY on this page capitalises "Who."
+[^p132-1]: New York on this page capitalises "Who."
 
-[^p132-2]: NY adds a margin note here that London lacks: "General tone."
+[^p132-2]: New York adds a margin note here that London lacks: "General tone."
 
-[^p132-3]: NY has "similar" for "like this."
+[^p132-3]: New York has "similar" for "like this."
 
-[^p132-4]: NY has "This One Person who is God and man," omitting "And that all the writers so wonderfully agree in their testimony as to."
+[^p132-4]: New York has "This One Person who is God and man," omitting "And that all the writers so wonderfully agree in their testimony as to."
 
-[^p133-1]: NY adds a margin note here that London lacks: "First Forms."
+[^p133-1]: New York adds a margin note here that London lacks: "First Forms."
 
 [^p134-1]: Tr.: "a mere man."
 
-[^p134-2]: NY adds a margin note here that London lacks: "Classification."
+[^p134-2]: New York adds a margin note here that London lacks: "Classification."
 
 [^p134-3]: Tr.: "to seem."
 
-[^p134-4]: NY has "1 John iv. 2."
+[^p134-4]: New York has "1 John iv. 2."
 
-[^p134-5]: NY adds a margin note here that London lacks: "Each Nature Dishonoured."
+[^p134-5]: New York adds a margin note here that London lacks: "Each Nature Dishonoured."
 
 [^p135-1]: Tr.: "there was a time when He was not."
 
@@ -359,7 +359,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p135-3]: Tr.: "by will."
 
-[^p135-4]: NY on this page capitalises "Ore."
+[^p135-4]: New York on this page capitalises "Ore."
 
 [^p136-1]: Tr.: "God-bearer."
 
@@ -367,10 +367,10 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p136-3]: Tr.: "out of two natures."
 
-[^p137-1]: NY adds a margin note here that London lacks: "Later Errors."
+[^p137-1]: New York adds a margin note here that London lacks: "Later Errors."
 
-[^p138-1]: NY adds a margin note here that London lacks: "Eutychianism."
+[^p138-1]: New York adds a margin note here that London lacks: "Eutychianism."
 
-[^p138-2]: NY accents ἐνέργεια.
+[^p138-2]: New York accents ἐνέργεια.
 
-[^p138-3]: NY on this page capitalises "Whom."
+[^p138-3]: New York on this page capitalises "Whom."

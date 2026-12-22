@@ -153,73 +153,73 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 []{#vocation-arminianism}[Arminianism.]{.side}VII. The Remonstrants of Holland, or Arminians, endeavoured to introduce into the Reformed Church the Scriptural doctrine. But in vain: the Synod of Dort (1618, 1619) rejected their Remonstrance against a limiting of Divine grace, just as the Council of Trent in the previous century rejected the remonstrance of Protestantism against another and an opposite kind of dishonour done[^p356-3] to the grace of God. From that time the doctrine of a Universal Atonement, or of a Saviour provided for the race and for sin universally, with the concomitant doctrine of a free and unreserved offer of grace to all who hear the Word, has been connected with the name of Arminianism. But this is an injustice to these doctrines themselves, which have a higher parentage. The Calvinism of modern times was the Augustinianism of the fifth century: it has no higher origin. It was Augustine who first dared so to interpret Scripture as to attach a limited design to the death of Christ: the Fathers who preceded him were generally faithful to the catholic Gospel; or, if they erred, it was like Origen, in making the mission of Christ too comprehensive in its benefits. Conversely, Augustinianism may in modern times be called Calvinism; for it has never prevailed outside of the Churches of the Reformed or Calvinistic type: its sporadic existence in the [Jansenism]{.sc} of Rome[^p356-4] is hardly an exception. The term Calvinism is however disavowed by some earnest communities which hold its type of doctrine; because they find or []{.pb n="357"}think they find in Scripture the principles on which Predestinarianism rests. They boldly assume that the teaching of the Word of God is on this subject, as on some others, expressed in opposite and seemingly contradictory terms, which it is not within the range of man's faculties to reconcile. The antinomy, or paradox, of a determinate decree of election combined with the most universal appeals to human free will, they regard as the final word of the Bible; and, admitting that the earliest Christians were unconscious of it, they claim for Augustine the distinction of having given it the prominence in his teaching which the Scripture assigns to it. This is therefore matter of pure exegesis, and the question remains---though it is no question to us---whether or not God has imposed this heavy burden on the human[^p357-1] intellect and on Christian faith. Meanwhile what is unreasonably called Arminianism is the faith of the Eastern and Western Churches representing Ancient Christianity though in its corruption, of Lutheranism, representing the Reformation, of the Church of England throughout the British Empire, and of Methodism in all its branches throughout the world.
 
-[^p335-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Terms.""
+[^p335-1]: New York adds a margin note here that London lacks: "Terms."
 
-[^p336-1]: NY adds a margin note here that London lacks: "For all Men."
+[^p336-1]: New York adds a margin note here that London lacks: "For all Men."
 
 [^p336-2]: Tr.: "love of mankind."
 
-[^p336-3]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Gradual.""
+[^p336-3]: New York adds a margin note here that London lacks: "Gradual."
 
-[^p337-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Historical Calls.""
+[^p337-1]: New York adds a margin note here that London lacks: "Historical Calls."
 
 [^p337-2]: Tr.: "the universal calling."
 
-[^p337-3]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Universal Spirit.""
+[^p337-3]: New York adds a margin note here that London lacks: "Universal Spirit."
 
-[^p338-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Tradition.""
+[^p338-1]: New York adds a margin note here that London lacks: "Tradition."
 
-[^p338-2]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Providential Guidance.""
+[^p338-2]: New York adds a margin note here that London lacks: "Providential Guidance."
 
-[^p341-1]: NY on this page capitalises "Who."
+[^p341-1]: New York on this page capitalises "Who."
 
-[^p342-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Word Unwritten.""
+[^p342-1]: New York adds a margin note here that London lacks: "Word Unwritten."
 
 [^p342-2]: Ed.: London's margin has "Acts i. 12."; the New York reading, "Acts i. 2.," is adopted, since the words quoted are from that verse.
 
-[^p343-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Fidel[i]ty of Church.""
+[^p343-1]: New York adds a margin note here that London lacks: "Fidel[i]ty of Church."
 
-[^p344-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Universal.""
+[^p344-1]: New York adds a margin note here that London lacks: "Universal."
 
 [^p344-2]: Tr.: the margin's *Vocatio Seria* is "the earnest call."
 
-[^p344-3]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "A priori.""
+[^p344-3]: New York adds a margin note here that London lacks: "A priori."
 
-[^p344-4]: NY has "that" for "which."
+[^p344-4]: New York has "that" for "which."
 
-[^p344-5]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Scripture.""
+[^p344-5]: New York adds a margin note here that London lacks: "Scripture."
 
-[^p344-6]: NY on this page capitalises "Compel."
+[^p344-6]: New York on this page capitalises "Compel."
 
-[^p344-7]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "All Command with Promise.""
+[^p344-7]: New York adds a margin note here that London lacks: "All Command with Promise."
 
 [^p345-1]: Tr.: "internal calling," and "external calling."
 
-[^p347-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Election not Inviolate.""
+[^p347-1]: New York adds a margin note here that London lacks: "Election not Inviolate."
 
 [^p347-2]: Tr.: "reprobate," "rejected after trial." The accent is as printed; the usual form is ἀδόκιμοι.
 
-[^p347-3]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "The only ἀδοκιμοί.""
+[^p347-3]: New York adds a margin note here that London lacks: "The only ἀδοκιμοί."
 
-[^p348-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "History.""
+[^p348-1]: New York adds a margin note here that London lacks: "History."
 
-[^p348-2]: NY has "there is" for "we have."
+[^p348-2]: New York has "there is" for "we have."
 
-[^p348-3]: NY has "notion:" for "theory:."
+[^p348-3]: New York has "notion:" for "theory:."
 
-[^p349-1]: NY has "thing," for "theory,."
+[^p349-1]: New York has "thing," for "theory,."
 
-[^p349-2]: NY has "any" for "the."
+[^p349-2]: New York has "any" for "the."
 
-[^p349-3]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Original Sin.""
+[^p349-3]: New York adds a margin note here that London lacks: "Original Sin."
 
 [^p350-1]: Tr.: "gift of perseverance."
 
-[^p351-1]: NY adds a margin note here that London lacks: "Gottschalk."
+[^p351-1]: New York adds a margin note here that London lacks: "Gottschalk."
 
 [^p351-2]: Tr.: "We confess the predestination of the elect to life, and the predestination of the ungodly to death."
 
-[^p351-3]: NY has "Zwingli" for "Zwingle."
+[^p351-3]: New York has "Zwingli" for "Zwingle."
 
 [^p351-4]: Tr.: "We call predestination the eternal decree of God, by which He has determined with Himself what He would have to become of every man." "I say that God not only foresaw the fall of the first man, and in him the ruin of his posterity, but also ordained it by His own will."
 
@@ -231,21 +231,21 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p352-4]: Tr.: "will of good pleasure," the will by which God actually decrees.
 
-[^p352-5]: NY has "that" for "which."
+[^p352-5]: New York has "that" for "which."
 
-[^p352-6]: NY misprints "The Deformed Confessions."
+[^p352-6]: New York misprints "The Deformed Confessions."
 
-[^p352-7]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Synod of Dort.""
+[^p352-7]: New York adds a margin note here that London lacks: "Synod of Dort."
 
-[^p352-8]: NY has "scheme." for "theory."
+[^p352-8]: New York has "scheme." for "theory."
 
-[^p353-1]: NY has "creed" for "theory."
+[^p353-1]: New York has "creed" for "theory."
 
-[^p354-1]: NY has "scheme" for "theory."
+[^p354-1]: New York has "scheme" for "theory."
 
 [^p354-2]: Tr.: "Formula of Concord."
 
-[^p355-1]: NY adds a margin note here that London lacks: "Earlier Distinction."
+[^p355-1]: New York adds a margin note here that London lacks: "Earlier Distinction."
 
 [^p355-2]: Tr.: "antecedent will."
 
@@ -253,16 +253,16 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p355-4]: Tr.: "will consequent or special."
 
-[^p355-5]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Historical Calls.""
+[^p355-5]: New York adds a margin note here that London lacks: "Historical Calls."
 
 [^p355-6]: Tr.: "Where the Apostle's mission did not come, there his letter came."
 
-[^p356-1]: NY has "notion" for "theory."
+[^p356-1]: New York has "notion" for "theory."
 
-[^p356-2]: NY has "notion" for "theory."
+[^p356-2]: New York has "notion" for "theory."
 
-[^p356-3]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "Really Primitive and Catholic.""
+[^p356-3]: New York adds a margin note here that London lacks: "Really Primitive and Catholic."
 
-[^p356-4]: NY adds a margin note here that London lacks: "Jansenism."
+[^p356-4]: New York adds a margin note here that London lacks: "Jansenism."
 
-[^p357-1]: NY adds a margin note here that London lacks: "NY adds a margin note here that London lacks: "The truly Catholic Doctrine.""
+[^p357-1]: New York adds a margin note here that London lacks: "The truly Catholic Doctrine."

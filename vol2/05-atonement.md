@@ -299,27 +299,27 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 []{#atonement-terms-nt}[]{#atonement-terms-additional}[Scriptural and Theological Phraseology.]{.side}5\. It is important to remember in all discussions on the Atonement that the language of theology must be controlled and explained by the language of Scripture. Through forgetting this many prejudices arise which would otherwise perhaps be obviated. The leading New-Testament terms are so simple that they may be comprised in one sentence. Christ as [Mediator]{.sc} exhibits in His own Person the [reconciliation]{.sc} between God and mankind, which however required to be wrought out by a [sacrifice]{.sc} of [obedience]{.sc} in life and death, which[^p316-1] has [propitiated]{.sc} God in respect to sin, and accomplished a [redemption]{.sc} for all men, to be appropriated by the faith of individuals. Theology has varied these terms and added a few. They indicate that the oblation of Christ was an [atonement]{.sc} or atoning [satisfaction]{.sc} of the Divine justice and the claims of law, as well as of the Divine love or saving will, [expiating]{.sc} the sin or cancelling its punishment, and [propitiating]{.sc} the Divine displeasure, in one and the same act. If the Scriptures are a revelation of God to man, this doctrine is an eternal truth, and vital to everyone who reads.[^p316-2]
 
-[^p263-1]: NY adds a margin note here that London lacks: "The Finished Atonement."
+[^p263-1]: New York adds a margin note here that London lacks: "The Finished Atonement."
 
-[^p263-2]: NY has "this," for "such,."
+[^p263-2]: New York has "this," for "such,."
 
-[^p264-1]: NY has "now" for "here."
+[^p264-1]: New York has "now" for "here."
 
-[^p264-2]: NY adds a margin note here that London lacks: "The Vicarious Sacrifice."
+[^p264-2]: New York adds a margin note here that London lacks: "The Vicarious Sacrifice."
 
-[^p265-1]: NY has "guilt:" for "office."
+[^p265-1]: New York has "guilt:" for "office."
 
-[^p266-1]: NY has "as" for "of."
+[^p266-1]: New York has "as" for "of."
 
-[^p267-1]: NY has "our redemption." for "the Atonement."
+[^p267-1]: New York has "our redemption." for "the Atonement."
 
-[^p267-2]: NY has "unto death" for "of salvation."
+[^p267-2]: New York has "unto death" for "of salvation."
 
-[^p269-1]: NY on this page capitalises "Who."
+[^p269-1]: New York on this page capitalises "Who."
 
-[^p269-2]: NY has "incarnate;" for "made man;."
+[^p269-2]: New York has "incarnate;" for "made man;."
 
-[^p269-3]: NY adds a margin note here that London lacks: "The Atonement Proper."
+[^p269-3]: New York adds a margin note here that London lacks: "The Atonement Proper."
 
 [^p270-1]: Tr.: "instead of."
 
@@ -327,11 +327,11 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p270-3]: Tr.: "a ransom for all."
 
-[^p270-4]: NY on this page capitalises "Who."
+[^p270-4]: New York on this page capitalises "Who."
 
-[^p270-5]: NY adds a margin note here that London lacks: "As to Individual."
+[^p270-5]: New York adds a margin note here that London lacks: "As to Individual."
 
-[^p271-1]: NY adds a margin note here that London lacks: "Scripture Phraseology of Atonement."
+[^p271-1]: New York adds a margin note here that London lacks: "Scripture Phraseology of Atonement."
 
 [^p271-2]: Tr.: "propitiation."
 
@@ -347,11 +347,11 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p272-5]: Tr.: "to make propitiation for the sins." Ed.: both London and New York accent the verb ἱλασκέσθαι.
 
-[^p272-6]: NY has "a correct" for "though the."
+[^p272-6]: New York has "a correct" for "though the."
 
-[^p272-7]: NY has "gives" for "hides."
+[^p272-7]: New York has "gives" for "hides."
 
-[^p272-8]: NY has "propitiation" for "reconciliation."
+[^p272-8]: New York has "propitiation" for "reconciliation."
 
 [^p272-9]: Tr.: "to reconcile."
 
@@ -369,7 +369,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p273-4]: Tr.: "God," as the object of the verb.
 
-[^p273-5]: NY adds a margin note here that London lacks: "Theological Phraseology."
+[^p273-5]: New York adds a margin note here that London lacks: "Theological Phraseology."
 
 [^p274-1]: Tr.: "ransom," "satisfaction."
 
@@ -393,31 +393,31 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p279-6]: Ed.: both London and New York print "this the other or attribute."
 
-[^p280-1]: NY adds a margin note here that London lacks: "Rectoral."
+[^p280-1]: New York adds a margin note here that London lacks: "Rectoral."
 
 [^p280-2]: Tr.: "because of the passing over."
 
-[^p281-1]: NY adds a margin note here that London lacks: "Moral."
+[^p281-1]: New York adds a margin note here that London lacks: "Moral."
 
-[^p281-2]: NY adds a margin note here that London lacks: "Vicarious Propitiation."
+[^p281-2]: New York adds a margin note here that London lacks: "Vicarious Propitiation."
 
-[^p284-1]: NY adds the marginal reference "2 Cor. v. 21."
+[^p284-1]: New York adds the marginal reference "2 Cor. v. 21."
 
 [^p284-2]: Tr.: "be reconciled."
 
-[^p284-3]: NY has "too" for "also."
+[^p284-3]: New York has "too" for "also."
 
 [^p284-4]: Tr.: "to reconcile."
 
-[^p284-5]: NY has "texts in the Apocrypha" for "apocryphal passages."
+[^p284-5]: New York has "texts in the Apocrypha" for "apocryphal passages."
 
 [^p284-6]: Tr.: "was reconciling."
 
-[^p284-7]: NY: "combined with μὴ λολιζόμενος," a misprint for λογιζόμενος ("not imputing," 2 Cor. v. 19).
+[^p284-7]: New York: "combined with μὴ λολιζόμενος," a misprint for λογιζόμενος ("not imputing," 2 Cor. v. 19).
 
-[^p284-8]: NY: "which ἦν suggests, as compared with ἐποίησεν ["He made"] afterwards, *He made sin for us*."
+[^p284-8]: New York: "which ἦν suggests, as compared with ἐποίησεν ["He made"] afterwards, *He made sin for us*."
 
-[^p285-1]: NY has "may well" for "ought to."
+[^p285-1]: New York has "may well" for "ought to."
 
 [^p287-1]: Tr.: "being enemies."
 
@@ -431,59 +431,59 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p288-4]: Tr.: "to rescue," "to deliver." Ed.: both London and New York print ῥυέσθαι.
 
-[^p288-5]: NY adds a margin note here that London lacks: "By Price and by Power."
+[^p288-5]: New York adds a margin note here that London lacks: "By Price and by Power."
 
-[^p288-6]: NY adds a margin note here that London lacks: "Five Questions."
+[^p288-6]: New York adds a margin note here that London lacks: "Five Questions."
 
-[^p288-7]: NY on this page capitalises "Whom."
+[^p288-7]: New York on this page capitalises "Whom."
 
-[^p289-1]: NY has "propitiation" for "reconciliation."
+[^p289-1]: New York has "propitiation" for "reconciliation."
 
 [^p290-1]: Tr.: "ransom."
 
-[^p290-2]: NY adds a margin note here that London lacks: "The λύτρον."
+[^p290-2]: New York adds a margin note here that London lacks: "The λύτρον."
 
 [^p290-3]: Tr.: "His life a ransom for many."
 
 [^p290-4]: Tr.: "ransom for a life."
 
-[^p290-5]: NY adds a margin note here that London lacks: "Figures but True."
+[^p290-5]: New York adds a margin note here that London lacks: "Figures but True."
 
 [^p291-1]: Tr.: "ransom."
 
 [^p291-2]: Tr.: "propitiation," "ransom" (Ps. xlix. 8, Sept.agint xlviii. 8).
 
-[^p291-3]: NY has "Note" for "Mark."
+[^p291-3]: New York has "Note" for "Mark."
 
-[^p291-4]: NY: "*having obtained eternal redemption;* in which words yet."
+[^p291-4]: New York: "*having obtained eternal redemption;* in which words yet."
 
 [^p292-1]: Ed.: London has only "John xvii. 2."; New York adds ver. 1, with which the quotation begins.
 
-[^p292-2]: NY: "*and lived* in order."
+[^p292-2]: New York: "*and lived* in order."
 
 [^p292-3]: Tr.: "ransom."
 
-[^p292-4]: NY: "*Blotted out the bond written in ordinances*."
+[^p292-4]: New York: "*Blotted out the bond written in ordinances*."
 
-[^p293-1]: NY on this page capitalises "Whom," "Who."
+[^p293-1]: New York on this page capitalises "Whom," "Who."
 
-[^p293-2]: NY adds a margin note here that London lacks: "In its Origin."
+[^p293-2]: New York adds a margin note here that London lacks: "In its Origin."
 
-[^p293-3]: NY adds a margin note here that London lacks: "In its Method."
+[^p293-3]: New York adds a margin note here that London lacks: "In its Method."
 
-[^p293-4]: NY adds a margin note here that London lacks: "In its Results."
+[^p293-4]: New York adds a margin note here that London lacks: "In its Results."
 
-[^p293-5]: NY adds a margin note here that London lacks: "No Conflict in Deity."
+[^p293-5]: New York adds a margin note here that London lacks: "No Conflict in Deity."
 
-[^p294-1]: NY adds a margin note here that London lacks: "Satan Subordinate."
+[^p294-1]: New York adds a margin note here that London lacks: "Satan Subordinate."
 
-[^p294-2]: NY has "onward" for "down."
+[^p294-2]: New York has "onward" for "down."
 
-[^p294-3]: NY omits "St."
+[^p294-3]: New York omits "St."
 
-[^p294-4]: NY adds a margin note here that London lacks: "No Experiment."
+[^p294-4]: New York adds a margin note here that London lacks: "No Experiment."
 
-[^p294-5]: NY adds a margin note here that London lacks: "Grace honoured."
+[^p294-5]: New York adds a margin note here that London lacks: "Grace honoured."
 
 [^p294-6]: Ed.: London has "nothing here"; the New York reading, "a," is adopted.
 
@@ -491,51 +491,51 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p294-8]: Tr.: "from what goes before," that is, before the evidence is examined.
 
-[^p294-9]: NY adds a margin note here that London lacks: "Race One."
+[^p294-9]: New York adds a margin note here that London lacks: "Race One."
 
 [^p294-10]: Ed.: the semicolon is from New York; London has no stop.
 
-[^p294-11]: NY adds a margin note here that London lacks: "Divine Philanthropy."
+[^p294-11]: New York adds a margin note here that London lacks: "Divine Philanthropy."
 
-[^p295-1]: NY adds a margin note here that London lacks: "Scripture."
+[^p295-1]: New York adds a margin note here that London lacks: "Scripture."
 
-[^p295-2]: NY: "*willeth*."
+[^p295-2]: New York: "*willeth*."
 
 [^p295-3]: Tr.: "for every man."
 
 [^p295-4]: Tr.: "taketh away."
 
-[^p296-1]: NY adds a margin note here that London lacks: "General."
+[^p296-1]: New York adds a margin note here that London lacks: "General."
 
-[^p296-2]: NY adds a margin note here that London lacks: "Special."
+[^p296-2]: New York adds a margin note here that London lacks: "Special."
 
-[^p297-1]: NY adds a margin note here that London lacks: "Universal Term."
+[^p297-1]: New York adds a margin note here that London lacks: "Universal Term."
 
-[^p298-1]: NY has "writers" for "Fathers."
+[^p298-1]: New York has "writers" for "Fathers."
 
-[^p298-2]: NY on this page capitalises "the Father."
+[^p298-2]: New York on this page capitalises "the Father."
 
 [^p298-3]: Tr.: "precious to God."
 
-[^p299-1]: NY has "and" for "with."
+[^p299-1]: New York has "and" for "with."
 
 [^p299-2]: Tr.: "When He became incarnate and was made man, He summed up in Himself the long roll of mankind, giving us salvation in brief compass, so that what we had lost in Adam, that is, to be after the image and likeness of God, this we might recover in Christ."
 
-[^p299-3]: NY on this page capitalises "Whose," "the Atonement."
+[^p299-3]: New York on this page capitalises "Whose," "the Atonement."
 
-[^p300-1]: NY has "scheme" for "theory."
+[^p300-1]: New York has "scheme" for "theory."
 
 [^p300-2]: Ed.: London has "is"; the New York reading, "in," is adopted.
 
 [^p300-3]: Tr.: "was caught by the hook of His incarnation."
 
-[^p300-4]: NY on this page capitalises "Which."
+[^p300-4]: New York on this page capitalises "Which."
 
 [^p301-1]: Tr.: "apart from God." The received reading is χάριτι θεοῦ, "by the grace of God."
 
-[^p302-1]: NY on this page capitalises "Who."
+[^p302-1]: New York on this page capitalises "Who."
 
-[^p302-2]: NY omits the comma and capitalises "Who."
+[^p302-2]: New York omits the comma and capitalises "Who."
 
 [^p302-3]: Tr.: "out of place," "unseemly."
 
@@ -545,9 +545,9 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p302-6]: Tr.: "because of the economy," the Divine government.
 
-[^p303-1]: NY: "that one, Augustine, would have."
+[^p303-1]: New York: "that one, Augustine, would have."
 
-[^p303-2]: NY: "and preceding controversies," with no comma before "and."
+[^p303-2]: New York: "and preceding controversies," with no comma before "and."
 
 [^p303-3]: Ed.: London begins the sentence "Disturbed the doctrine"; the New York reading is adopted.
 
@@ -559,7 +559,7 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p304-4]: Tr.: "Supreme justice is nothing else than God Himself."
 
-[^p304-5]: NY has "imported" for "employed."
+[^p304-5]: New York has "imported" for "employed."
 
 [^p305-1]: Tr.: "to give His life, or to deliver Himself up to death to the honour of God: this God does not require of Him as a debt."
 
@@ -571,13 +571,13 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p307-2]: Tr.: "Himself God, Himself priest, Himself victim, He made satisfaction for Himself, of Himself, to Himself."
 
-[^p307-3]: NY on this page capitalises "Who."
+[^p307-3]: New York on this page capitalises "Who."
 
-[^p307-4]: NY: the margin note is "Tridentine Doctrine."
+[^p307-4]: New York: the margin note is "Tridentine Doctrine."
 
-[^p307-5]: NY has "carefully" for "profoundly."
+[^p307-5]: New York has "carefully" for "profoundly."
 
-[^p307-6]: NY adds a margin note here that London lacks: "Satisfaction."
+[^p307-6]: New York adds a margin note here that London lacks: "Satisfaction."
 
 [^p307-7]: Tr.: "Christ, who, when we were enemies, for the exceeding love wherewith He loved us, merited justification for us by His most holy passion on the wood of the cross, and made satisfaction for us to God the Father."
 
@@ -585,44 +585,44 @@ witnesses: "London (Toronto scan compendiumofchri02pope); New York, Phillips & H
 
 [^p308-1]: Tr.: "the superabundant merit of Christ."
 
-[^p308-2]: NY: "we may be satisfied to refer."
+[^p308-2]: New York: "we may be satisfied to refer."
 
 [^p309-1]: Tr.: *satispassio*, "satisfaction by suffering"; *satisfactio*, "satisfaction by doing."
 
-[^p310-1]: NY: "being the Second Adam; whilst He is the Other Self also of every believer."
+[^p310-1]: New York: "being the Second Adam; whilst He is the Other Self also of every believer."
 
 [^p311-1]: Tr.: "for I could wish that I myself were accursed."
 
-[^p311-2]: NY has "dogma" for "theory."
+[^p311-2]: New York has "dogma" for "theory."
 
-[^p311-3]: NY has "save through a real sacrifice:" for "on repentance simply as such:."
+[^p311-3]: New York has "save through a real sacrifice:" for "on repentance simply as such:."
 
-[^p311-4]: NY: the margin note is "Repentance Sufficient."
+[^p311-4]: New York: the margin note is "Repentance Sufficient."
 
-[^p311-5]: NY has "is said to forgive" for "of mercy forgives."
+[^p311-5]: New York has "is said to forgive" for "of mercy forgives."
 
-[^p311-6]: NY has "thus honoured" for "vindicated."
+[^p311-6]: New York has "thus honoured" for "vindicated."
 
-[^p312-1]: NY has "satisfaction to" for "vindication of."
+[^p312-1]: New York has "satisfaction to" for "vindication of."
 
-[^p312-2]: NY: the margin note is "Modern Latitudinarianism."
+[^p312-2]: New York: the margin note is "Modern Latitudinarianism."
 
-[^p312-3]: NY has "guilt." for "sin."
+[^p312-3]: New York has "guilt." for "sin."
 
-[^p312-4]: NY has "that" for "which."
+[^p312-4]: New York has "that" for "which."
 
-[^p312-5]: NY has "illustrations" for "representative."
+[^p312-5]: New York has "illustrations" for "representative."
 
 [^p313-1]: Tr.: "a bringing of what is received," the entering of a debt as paid.
 
-[^p313-2]: NY on this page capitalises "was In."
+[^p313-2]: New York on this page capitalises "was In."
 
-[^p313-3]: NY has "honour" for "honours."
+[^p313-3]: New York has "honour" for "honours."
 
 [^p313-4]: Tr.: "whether Christ by His death effected anything with respect to God?"
 
-[^p314-1]: NY adds a margin note here that London lacks: "Summary."
+[^p314-1]: New York adds a margin note here that London lacks: "Summary."
 
-[^p316-1]: NY: "such as has propitiated."
+[^p316-1]: New York: "such as has propitiated."
 
-[^p316-2]: NY revises this sentence and adds another: "As the Scriptures are a revelation of God to man, so this doctrine, which lies at the base of that revelation, pervading it from beginning to end, must be guarded with the most watchful diligence. Only at the Cross, where the Father accepts for us the sacrifice of his Son, our Representative, is the true God revealed to mankind."
+[^p316-2]: New York revises this sentence and adds another: "As the Scriptures are a revelation of God to man, so this doctrine, which lies at the base of that revelation, pervading it from beginning to end, must be guarded with the most watchful diligence. Only at the Cross, where the Father accepts for us the sacrifice of his Son, our Representative, is the true God revealed to mankind."

@@ -62,6 +62,10 @@ for old, new, title, op, np_ in (
     COMPARE.append({"id": "compare-" + old[3:], "title": title,
                     "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,
                     "new": f"vol2/{new}.md", "new_pages": "Vol. II, pp. " + np_})
+# The 1875 chapter on the State of Salvation runs over the end of Volume II.
+COMPARE.append({"id": "compare-righteousness", "title": "The State of Salvation: Christian Righteousness",
+                "old": "ed1875/17-salvation.md", "old_pages": "pp. 472–497", "old_to": "sonship",
+                "new": "vol2/09-salvation.md", "new_pages": "Vol. II, pp. 391–451"})
 # Editor's remarks on particular rows, by comparison and paragraph label.
 NOTES = {
     "compare-attributes": {
@@ -117,8 +121,8 @@ def compare_links():
     links = {}
     for c in COMPARE:
         rows = compare_rows(c)
-        links[c["new"]] = (c["id"], {r["new"][0]: r["key"] for r in rows if r["new"]})
-        links[c["old"]] = (c["id"], {l: r["key"] for r in rows for l in r["old"]})
+        links[c["new"]] = {r["new"][0]: (c["id"], r["key"]) for r in rows if r["new"]}
+        links[c["old"]] = links.get(c["old"], {}) | {l: (c["id"], r["key"]) for r in rows for l in r["old"]}
     return links
 
 
@@ -202,8 +206,7 @@ def build_editions(records):
                     ht.decompose()
             rel = str(f.relative_to(ROOT))
             if rel in links:
-                comp, labels = links[rel]
-                for lab, key in labels.items():
+                for lab, (comp, key) in links[rel].items():
                     sp = soup.find(id=f"{cid}-{lab}")
                     if sp:
                         a = soup.new_tag("a", href=f"#{comp}-{key}", attrs={"class": "cmp-link",
@@ -442,11 +445,21 @@ def groups(md, stop=None):
     return out
 
 
+def old_chunks(c):
+    """The 1875 passages of a comparison. "old_from" and "old_to" name the
+    labels where a chapter split over two volumes begins and ends."""
+    parts = chunks((ROOT / c["old"]).read_text())
+    names = [l for l, _ in parts]
+    a = names.index(c["old_from"]) if c.get("old_from") else 0
+    b = names.index(c["old_to"]) if c.get("old_to") else len(parts)
+    return parts[a:b]
+
+
 def compare_rows(c):
     """The rows of a comparison in second-edition order. A passage found only
     in 1875 follows the row that holds the 1875 passage before it."""
     new = groups((ROOT / c["new"]).read_text(), c.get("stop"))
-    oldorder = [l for l, _ in chunks((ROOT / c["old"]).read_text())]
+    oldorder = [l for l, _ in old_chunks(c)]
     rows = []
     for labels, text in new:
         olds = [l for l in oldorder if l in labels]
@@ -467,7 +480,7 @@ def compare_rows(c):
 
 
 def build_compare(c):
-    old = dict(chunks((ROOT / c["old"]).read_text()))
+    old = dict(old_chunks(c))
     cid = lambda path, ed: f"{ed}-{slug(Path(path))}"
     oc, nc = cid(c["old"], "e75"), cid(c["new"], "v" + c["new"][3])
     src = (ROOT / c["new"]).read_text()
@@ -478,7 +491,7 @@ def build_compare(c):
         for m in [m for l in labels for m in notes_of.get(l, [])]:
             t = defs.get(m, "")
             if "New York" in t and not re.search(r"both London and New York|in both", t):
-                body = re.sub(r"^<p>|</p>\s*$", "", pandoc(re.sub(r"^(Ed\.:?|NY:)\s*", "", t)).strip())
+                body = re.sub(r"^<p>|</p>\s*$", "", pandoc(re.sub(r"^(Ed\.:?|New York:)\s*", "", t)).strip())
                 pg = re.match(r"p(\w+)-", m)
                 out.append(f'<li><b>p. {pg.group(1) if pg else "?"}</b> {body}</li>')
         return out

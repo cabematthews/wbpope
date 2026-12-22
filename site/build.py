@@ -71,6 +71,7 @@ for args in (
      "sonship", "sanctification"),
     ("sanctification", "The State of Salvation: Christian Sanctification", "17-salvation", "510–541",
      "02-sanctification", "28–99", "sanctification", None),
+    ("tenure", "The Tenure of Covenant Blessings", "18-tenure", "542–570", "03-tenure", "100–147", None, None),
 ):
     cid, title, old, op, new, np_, start, end = args
     row = {"id": "compare-" + cid, "title": title, "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,

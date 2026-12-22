@@ -55,6 +55,9 @@ for old, new, title, op, np_ in (
     ("11-person", "03-person", "The Person of Christ", "264–295", "106–139"),
     ("12-work", "04-work", "The Process of the Mediatorial Work", "296–382", "140–262"),
     ("13-atonement", "05-atonement", "The Finished Work: Atonement", "382–414", "263–316"),
+    ("14-holy-spirit", "06-holy-spirit", "The Holy Spirit", "415–430", "317–334"),
+    ("15-vocation", "07-vocation", "The Gospel Vocation", "430–447", "335–357"),
+    ("16-preliminaries", "08-preliminaries", "The Preliminaries of Salvation", "447–471", "358–390"),
 ):
     COMPARE.append({"id": "compare-" + old[3:], "title": title,
                     "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,

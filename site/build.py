@@ -9,7 +9,7 @@ folder: index.html (the reader, with its contents built in) and content/*.html
 """
 import difflib, html, json, re, subprocess, sys
 from pathlib import Path
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "_site"
@@ -29,6 +29,10 @@ EDITIONS = [
     {"id": "e75", "work": "Compendium, 1st ed.", "label": "1875", "cite": "1875",
      "title": "First edition (London, 1875, one volume)", "glob": "ed1875/*.md",
      "ref": "1st ed. (London: Wesleyan Conference Office, 1875), ", "scan": "compendiumofchri0000wbpo"},
+    {"id": "hc", "work": "A Higher Catechism of Theology", "label": "London, 1883", "cite": "Higher Catechism",
+     "title": "London, 1883", "glob": "catechism/*.md",
+     "book": "A Higher Catechism of Theology", "ref": "(London: T. Woolmer, 1883), ",
+     "scan": "highercatechismo00pope_0"},
 ]
 
 # Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
@@ -237,8 +241,98 @@ def link_index(soup):
     print("General Index:", count, "page references linked")
 
 
+# ---- the Higher Catechism -------------------------------------------------------
+
+COMPENDIUM_LINKS = ROOT / "catechism" / "compendium-links.tsv"
+
+
+def mark_questions(soup, ed):
+    """Make each question number a link that readers can cite (page and number)."""
+    ids = []
+    for q in soup.find_all("span", class_="q"):
+        qid = f'{ed["id"]}-{re.search(r"p[0-9]+-q[0-9]+[a-z]?$", q["id"]).group()}'
+        q["id"] = qid
+        ids.append(qid)
+        num, _, rest = str(q.contents[0]).partition(" ")
+        a = soup.new_tag("a", href="#" + qid, attrs={"class": "qn"})
+        a.string = num + " "
+        q.contents[0].replace_with(a, rest)
+        q.find_parent("p")["class"] = "question"
+    return ids
+
+
+def compendium_links():
+    """The editor's table of links from Catechism sections to the Compendium:
+    {(page, heading): [target, ...]}."""
+    table = {}
+    if COMPENDIUM_LINKS.exists():
+        for line in COMPENDIUM_LINKS.read_text().splitlines():
+            if line.strip() and not line.startswith("#"):
+                page, heading, *targets = line.split("\t")
+                table[page, heading] = targets
+    return table
+
+
+def heading_text(h):
+    return re.sub(r"\s+", " ", "".join(x for x in h.find_all(string=True) if not x.find_parent("a"))).strip()
+
+
+def heading_pages(soup, ed, spans):
+    """Note for every heading its text and the first and last page of what it covers,
+    in `spans`: {heading id: [text, first page, last page]}."""
+    page, last, still_open = None, None, []
+
+    def close(level):
+        while still_open and still_open[-1][0] >= level:
+            spans[still_open.pop()[1]][2] = last
+
+    for node in soup.descendants:
+        if isinstance(node, NavigableString):
+            if node.strip() and not node.find_parent(["a", "section", "script"]):
+                last = page
+        elif node.name == "a" and "pb" in node.get("class", []):
+            page = node["id"].split("-p", 1)[1]
+        elif re.fullmatch("h[1-6]", node.name):
+            level = int(node.name[1])
+            close(level)
+            still_open.append((level, node["id"]))
+            spans[node["id"]] = [heading_text(node), page, None]
+    close(0)
+
+
+def compendium_link(target, spans):
+    """One target of the table, as (heading id, text of the link)."""
+    m = re.fullmatch(r"([^@=]+)(?:@([\d-]+))?(?:=(.+))?", target)
+    if m[1] not in spans:
+        print("Compendium links: no such target:", m[1])
+        return None
+    text, first, last = spans[m[1]]
+    pages = (m[2] or (first if first == last else f"{first}-{last}")).replace("-", "–")
+    volume = {"1": "I", "2": "II", "3": "III"}[m[1][1]]
+    return m[1], f'{m[3] or text}, Vol. {volume}, {"pp." if "–" in pages else "p."} {pages}'
+
+
+def add_compendium_links(soup, table, spans):
+    page = None
+    for node in soup.find_all(["a", "h1", "h2", "h3", "h4", "h5"]):
+        if node.name == "a":
+            if "pb" in node.get("class", []):
+                page = node["id"].split("-p", 1)[1]
+            continue
+        links = [compendium_link(t, spans) for t in table.pop((page, heading_text(node)), [])]
+        if any(links):
+            p = soup.new_tag("p", attrs={"class": "complink", "title": "Link added by the editor; not in Pope's text"})
+            p.append("Compare the Compendium: ")
+            for i, (target, label) in enumerate(filter(None, links)):
+                a = soup.new_tag("a", href="#" + target)
+                a.string = label
+                p.extend(["; ", a] if i else [a])
+            node.insert_after(p)
+
+
 def build_editions(records):
     links = compare_links()
+    comp_links, spans = compendium_links(), {}
     manifest = []
     for ed in EDITIONS:
         files = sorted(ROOT.glob(ed["glob"]))
@@ -251,6 +345,7 @@ def build_editions(records):
             pages = re.findall(r'data-n="(\w+)"|id="' + ed["id"] + r'-p(\w+)"', frag)
             pages = [a or b for a, b in pages]
             soup = BeautifulSoup(frag, "html.parser")
+            questions = mark_questions(soup, ed)
             heads = [h for h in soup.find_all(["h2", "h3", "h4"]) if h.get("id")]
             secs = [{"id": h.get("id"), "t": h.get_text(), "l": int(h.name[1])} for h in heads]
             # Where Pope's half-title lists the chapter's sections, the contents
@@ -260,7 +355,7 @@ def build_editions(records):
                 names = [t.strip() for t in ht.get_text("\n").split("\n") if t.strip()]
                 top = min((x["l"] for x in secs), default=0)
                 main = [x for x in secs if x["l"] == top + 1]
-                if len(names) > 1 and len(names) == len(main):
+                if len(names) > 1 and len(names) == len(main) and not names[0].startswith("BOOK"):
                     for x, n in zip(main, names):
                         x["full"], x["t"] = x["t"], n.rstrip(".")
                     nxt, head = ht.find_next_sibling(), ht.find_previous_sibling(["h1", "h2"])
@@ -278,6 +373,10 @@ def build_editions(records):
                         a.string = "compare"
                         sp.insert_after(a)
             index_chapter(soup, cid, ed, records)
+            if ed["id"] == "hc":
+                add_compendium_links(soup, comp_links, spans)
+            elif ed["id"] != "e75":
+                heading_pages(soup, ed, spans)
             if cid == "v3-index":
                 link_index(soup)
                 soup = BeautifulSoup(f'<div class="gindex">{soup}</div>', "html.parser")
@@ -285,8 +384,13 @@ def build_editions(records):
             title = meta.get("title", slug(f))
             (OUT / "content" / f"{cid}.html").write_text(frag)
             chapters.append({"id": cid, "title": title, "pages": [pages[0], pages[-1]] if pages else [],
-                             "allpages": pages, "secs": secs})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan")} | {"chapters": chapters})
+                             "allpages": pages, "secs": secs}
+                            # a page shared by two chapters: which questions on it belong to this one
+                            | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
+                            | {k: meta[k] for k in ("book", "chapter") if k in meta})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "book") if k in ed} | {"chapters": chapters})
+    for page, heading in comp_links:
+        print("Compendium links: no such heading in the Catechism:", page, heading)
     return manifest
 
 

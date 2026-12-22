@@ -191,6 +191,52 @@ def index_chapter(soup, cid, ed, records):
             records.append([cid, fnpage.get(li["id"], ""), li["id"], t, "n"])
 
 
+# ---- the General Index at the end of Volume III ---------------------------------
+
+INDEX_REF = re.compile(r"\b(?P<vol>i{1,3})\.\s?(?=\d)|\b(?P<a>\d+)(?!\w)(?:–(?P<b>\d+))?")
+# Numbers that are not pages of the Compendium: dates and Scripture references.
+NOT_PAGES = re.compile(r"A\.D\.\s?\d+(?:–\d+)?|\b(?:[12] )?(?:Rom|John|Acts|Eph|Tim)\. [ivxl]+\. ?\d+(?:–\d+)?|\bJohn [ivxl]+\. \d+|"
+                       r"(?<=\(Rom\. viii\. 3), 32")
+
+
+def link_index(soup):
+    """Turn the page numbers of the General Index into links. A volume number
+    holds for the pages after it, within an entry, until another is given."""
+    count = 0
+    for p in soup.find_all("p"):
+        if p.find_parent(class_="footnotes"):
+            continue
+        nodes = [t for t in p.find_all(string=True) if not t.find_parent("a")]
+        text = "".join(nodes)
+        text = NOT_PAGES.sub(lambda m: "·" * len(m.group()), text)
+        links, vol = [], None
+        for m in INDEX_REF.finditer(text):
+            if m.group("vol"):
+                vol = len(m.group("vol"))
+            elif vol:
+                links.append((m.start(), m.end(), f"#v{vol}-p{m.group('a')}"))
+            else:
+                print("General Index: no volume for", m.group(), "in", text[:60])
+        start = 0
+        for t in nodes:
+            end, at, parts = start + len(t), start, []
+            for a, b, href in links:
+                x, y = max(a, start), min(b, end)
+                if x >= y:
+                    continue
+                parts.append(str(t)[at - start:x - start])
+                link = soup.new_tag("a", href=href, attrs={"class": "ixp"})
+                link.string = str(t)[x - start:y - start]
+                parts.append(link)
+                at = y
+            if parts:
+                parts.append(str(t)[at - start:])
+                t.replace_with(*[q for q in parts if q])
+            start = end
+        count += len(links)
+    print("General Index:", count, "page references linked")
+
+
 def build_editions(records):
     links = compare_links()
     manifest = []
@@ -232,6 +278,9 @@ def build_editions(records):
                         a.string = "compare"
                         sp.insert_after(a)
             index_chapter(soup, cid, ed, records)
+            if cid == "v3-index":
+                link_index(soup)
+                soup = BeautifulSoup(f'<div class="gindex">{soup}</div>', "html.parser")
             frag = str(soup)
             title = meta.get("title", slug(f))
             (OUT / "content" / f"{cid}.html").write_text(frag)

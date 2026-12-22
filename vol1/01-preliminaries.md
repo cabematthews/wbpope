@@ -180,7 +180,7 @@ Theological Science.
 [^p13-1]: Tr.: "The heart makes the theologian." Ed.: Pope ascribes the saying to Augustine; it is more commonly cited from August Neander, who adopted it as his motto. Pope's attribution is left as printed.
 [^p13-2]: Tr.: *logon*, "word" (the content of what is said); *lalian*, "speech" (the manner of speaking), both from John viii. 43.
 [^p14-1]: Tr.: "Unto them who are of the household of faith" (Gal. vi. 10).
-[^p18-1]: NY: "earth." London has no stop after "earth" (end of a line); New York supplies the full stop, adopted here.
+[^p18-1]: New York: "earth." London has no stop after "earth" (end of a line); New York supplies the full stop, adopted here.
 [^p19-1]: Ed.: "decline" in both London and New York. The sense seems to call for "doctrine" ("the general system of doctrine which derived its name from the protest against Rome"), and "decline" may be a compositor's misreading. Left as printed; uncertain.
 [^p28-1]: Tr.: *hypotypōsin*, "pattern, outline": "the form of sound words" (2 Tim. i. 13).
 [^p30-1]: Tr.: "Goes out into mystery."

@@ -275,9 +275,9 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 
 [^p200-1]: Tr. *Homologoumena*, "the books agreed upon"; *Antilegomena*, "the books spoken against."
 
-[^p200-2]: NY: New York reads "the APOCRYPHAL Christian Books" in place of "the APOCRYPHAL NEW TESTAMENT"; its side-note still reads "The Apocryphal New Testament." London's reading is kept.
+[^p200-2]: New York: New York reads "the APOCRYPHAL Christian Books" in place of "the APOCRYPHAL NEW TESTAMENT"; its side-note still reads "The Apocryphal New Testament." London's reading is kept.
 
-[^p200-3]: NY: New York reads "more and more closely to the catalogue." London's "close" is kept.
+[^p200-3]: New York: New York reads "more and more closely to the catalogue." London's "close" is kept.
 
 [^p201-1]: Tr. *Evangelicum Instrumentum*, "the Gospel document [or record]"; *Totum Instrumentum utriusque Testamenti*, "the whole record of both Testaments."
 
@@ -285,7 +285,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 
 [^p204-1]: Tr. *Testimonium Spiritus Sancti*, "the testimony of the Holy Spirit." A small mark before "The authenticity" in the London printing is a blemish and is ignored.
 
-[^p206-1]: NY: New York reads "that *Every Scripture inspired of God is also profitable for* TEACHING," following the Revised Version of 1881. London's reading is kept.
+[^p206-1]: New York: New York reads "that *Every Scripture inspired of God is also profitable for* TEACHING," following the Revised Version of 1881. London's reading is kept.
 
 [^p207-1]: Tr. *kanōn*, "rule" (Gal. vi. 16).
 

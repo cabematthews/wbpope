@@ -514,15 +514,15 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 [^p55-1]: Ed.: "the most beautiful, though not always the most beautiful," so in both London and New York. The repetition reads oddly and a different second word may have been intended; left as printed.
 [^p58-1]: Ed.: Pope alludes to Matthew Tindal, *Christianity as Old as the Creation* (1730), a classic of English Deism.
 [^p63-1]: Tr.: *erga*, "works"; *dynameis*, "powers, mighty works"; *sēmeia*, "signs"; *terata*, "wonders." Ed.: London and New York print the accent of *dynameis* on the last syllable (δυναμεῖς); the usual accentuation δυνάμεις is given here.
-[^p64-1]: NY: New York adds margin references "Ex. viii. 19. Luke xi. 20." beside "Finger of God"; London has none. Kept as London, since this is an addition, not a correction.
+[^p64-1]: New York: New York adds margin references "Ex. viii. 19. Luke xi. 20." beside "Finger of God"; London has none. Kept as London, since this is an addition, not a correction.
 [^p65-1]: Tr.: *sēmeion* (Greek) and *ʾôth* (Hebrew), "sign."
 [^p67-1]: Ed.: Both London and New York print no stop after "him" (end of the quotation); a full stop is supplied.
 [^p76-1]: Tr.: *nābîʾ*, "prophet"; *rōʾeh*, "seer" (1 Sam. ix. 9). Ed.: Hebrew transcribed from the London page image, with the vowel points as printed there.
 [^p81-1]: Tr.: *bəʾaḥărîth hayyāmîm*, "in the last days" (Gen. xlix. 1; Isa. ii. 2). Ed.: Hebrew transcribed from the London page image; the pointing there is faint and partly reconstructed.
-[^p81-2]: NY: "Gal. iv. 4." London prints "Gal. iv. 3." The phrase "the fulness of the time" is Gal. iv. 4, so the New York reading is adopted as a correction.
+[^p81-2]: New York: "Gal. iv. 4." London prints "Gal. iv. 3." The phrase "the fulness of the time" is Gal. iv. 4, so the New York reading is adopted as a correction.
 [^p82-1]: Tr.: *ʿôlām habbāʾ*, "the world to come." Printed without vowel points, as here.
-[^p83-1]: NY: "manner". London prints "munner", a printer's slip; the New York reading is adopted.
-[^p83-2]: NY: "Acts i. 5." London prints "Acts i. 8." The words *Not many days hence* are Acts i. 5, so the New York reading is adopted as a correction.
+[^p83-1]: New York: "manner". London prints "munner", a printer's slip; the New York reading is adopted.
+[^p83-2]: New York: "Acts i. 5." London prints "Acts i. 8." The words *Not many days hence* are Acts i. 5, so the New York reading is adopted as a correction.
 [^p92-1]: Tr.: *pasa graphē theopneustos*, "all scripture [is] God-breathed" (2 Tim. iii. 16).
 [^p95-1]: Ed.: Both printings show a faint raised mark after "evidence" at the line end, probably a displaced comma; nothing is printed here, as the sense runs on ("evidence as near demonstration as need be").
 [^p96-1]: Ed.: London's type is damaged here and reads like "nypotnesis"; New York prints "hypothesis" clearly. The word is not in doubt.
@@ -545,7 +545,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 [^p140-1]: Ed.: Both London and New York print "peeple"; corrected to "people."
 [^p141-1]: Ed.: Corrected from "ch. xvi.", the reading of both London and New York. Edward Gibbon, *Decline and Fall of the Roman Empire*, ch. xv, sets out the "five causes" of the growth of Christianity that Pope summarizes here; ch. xvi treats the persecutions.
 [^p144-1]: Ed.: The margin prints "Deut. iv 27." without a stop after "iv"; regularized.
-[^p144-2]: NY: "Dan. ix. 26." London prints "Dan. x. 26." The words "but not for Himself" are Dan. ix. 26, so the New York reading is adopted as a correction.
+[^p144-2]: New York: "Dan. ix. 26." London prints "Dan. x. 26." The words "but not for Himself" are Dan. ix. 26, so the New York reading is adopted as a correction.
 [^p144-3]: Ed.: Pope follows the older derivation of "pagan" from Latin *pagus*, "village": the old religion lingered among country people (*pagani*) after the towns became Christian.
 [^p144-4]: Tr.: "a pernicious superstition," Tacitus's phrase for Christianity (*Annals* xv. 44).
 [^p145-1]: Ed.: Augustine's *De Civitate Dei* (*The City of God*), written after the sack of Rome in 410 to answer the charge that Christianity had ruined the empire.

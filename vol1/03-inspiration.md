@@ -232,7 +232,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 
 [^p170-1]: Tr. *theopneustos*, "God-inspired."
 
-[^p170-2]: NY: New York revises this sentence to read: "St Peter, referring to the prophetic Word, says of the prophets: *men spake from God, being moved by the Holy Ghost.*" The italicized words follow the Revised Version of 1881, and the small capitals of London's HOLY MEN are lost. London's reading is kept in the text.
+[^p170-2]: New York: New York revises this sentence to read: "St Peter, referring to the prophetic Word, says of the prophets: *men spake from God, being moved by the Holy Ghost.*" The italicized words follow the Revised Version of 1881, and the small capitals of London's HOLY MEN are lost. London's reading is kept in the text.
 
 [^p172-1]: Ed. Both printings accent the first word as "πᾶντα"; corrected to the regular form πάντα, as in John xiv. 26. Tr. *panta ha*, "all things which."
 
@@ -246,7 +246,7 @@ witnesses: "London (Toronto scan compendiumofchri01pope); New York, Phillips & H
 
 [^p174-3]: Tr. *Logos*, "Word."
 
-[^p175-1]: NY: New York reads "*Every Scripture inspired of God is also profitable*," the wording of the Revised Version of 1881. London's reading is kept in the text.
+[^p175-1]: New York: New York reads "*Every Scripture inspired of God is also profitable*," the wording of the Revised Version of 1881. London's reading is kept in the text.
 
 [^p175-2]: Tr. *Graphas*, "Scriptures, writings" (2 Pet. iii. 16).
 

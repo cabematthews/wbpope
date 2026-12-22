@@ -74,6 +74,7 @@ for args in (
     ("tenure", "The Tenure of Covenant Blessings", "18-tenure", "542–570", "03-tenure", "100–147", None, None),
     ("ethics", "Christian Ethics", "19-ethics", "571–617", "04-ethics", "148–258", None, None),
     ("church", "The Christian Church", "20-church", "618–708", "05-church", "259–364", None, None),
+    ("eschatology", "Eschatology, or the Last Things", "21-eschatology", "709–752", "06-eschatology", "365–454", None, None),
 ):
     cid, title, old, op, new, np_, start, end = args
     row = {"id": "compare-" + cid, "title": title, "old": f"ed1875/{old}.md", "old_pages": "pp. " + op,

@@ -107,7 +107,7 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 []{#objective-assurance}[Objective.]{.side}The external and everlasting ground of certainty to the Christian Church that the covenant of grace is sure is the resurrection of its Surety, which is declared historically and confirmed by the Holy Ghost. This confirmation, however, is connected with certain appointed means of grace, which are standing pledges of the Divine fidelity.
 :::
 
-[]{#assurance-resurrection}[The Resurrection.]{.side}I. The resurrection of our Lord is set forth throughout the New Testament as the abiding ground of Christian confidence: especially by St. Paul, who knew the Redeemer only as risen. In his First Epistle to the Corinthians, he writes: *if Christ be not risen, then is our preaching vain, and your faith is also vain.*[1 Cor. xv. 14.]{.ref} Preaching []{.pb n="114"}in Antioch his first recorded sermon, he marks very emphatically the pledge given in Christ's resurrection. The Father receives the Son: *Thou art My Son, this day have I begotten Thee!*[Acts xiii. 32, 33, 34.]{.ref} begotten perfectly in human nature as the finished Mediator, Priest, and Prophet, and King. Turning to us He says: *I will give you the sure mercies of David,* as the pledge of the accomplishment of all the *promise which was made unto the fathers.* To those who doubt the resurrection of Christ there is not only no assurance as to the truth of Christianity, but there is no assurance of any revelation from God; and from this there is but a step to universal scepticism. This has been exhibited under the Mediatorial Work. It is[^p114-1] needful only to sum up:
+[]{#assurance-resurrection}[The Resurrection.]{.side}I. The resurrection of our Lord is set forth throughout the New Testament as the abiding ground of Christian confidence: especially by St. Paul, who knew the Redeemer only as risen. In his First Epistle to the Corinthians, he writes: *if Christ be not risen, then is our preaching vain, and your faith is also vain.*[1 Cor. xv. 14.]{.ref} Preaching []{.pb n="114"}in Antioch his first recorded sermon, he marks very emphatically the pledge given in Christ's resurrection. The Father receives the Son: *Thou art My Son, this day have I begotten Thee!*[Acts xiii. 32, 33, 34.]{.ref} begotten perfectly in human nature as the finished Mediator, Priest, and Prophet, and King. Turning to us He says: *I will give you the sure mercies of David,* as the pledge of the accomplishment of all the *promise which was made unto the fathers.* To those who doubt the resurrection of Christ there is not only no assurance as to the truth of Christianity, but there is no assurance of any revelation from God; and from this there is but a step to universal scepticism. This has been exhibited under the Mediatorial Work. It is needful only to sum up:
 
 []{#resurrection-assurance-1}1\. In the resurrection of Christ, the[^p114-2] body of believers are certified that sin is abolished as a condemnation and a power. *By one offering He hath perfected for ever them that are sanctified:*[Heb. x. 14, 19.]{.ref} perfected their ground of assurance, whence their *boldness to enter into the holiest.* St. Paul says, on behalf of the whole company of saints: *I am crucified with Christ!*[Gal. ii. 20.]{.ref} His certitude is the certitude of all who are united with the Redeemer, that His life, following on His death of expiation, declares the eternal abolition of the penalty and strength of the law.
 
@@ -128,7 +128,7 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 ###### The Witness of the Spirit
 
 ::: thesis
-[]{#witness-of-spirit}[The Witness of the Spirit.]{.side}The Holy Spirit discharges, as has been seen, two classes of office on behalf of the Redeemer. He testifies [to]{.sc} the soul the virtue of the things of Christ, and He effects [within]{.sc} the soul the formation of Christ Himself. There is a sense in[^p116-1] which both are equally within the human spirit; but we now consider His witness as, so to speak, external.
+[]{#witness-of-spirit}[The Witness of the Spirit.]{.side}The Holy Spirit discharges, as has been seen, two classes of office on behalf of the Redeemer. He testifies [to]{.sc} the soul the virtue of the things of Christ, and He effects [within]{.sc} the soul the formation of Christ Himself. There is a sense in which both are equally within the human spirit; but we now consider His witness as, so to speak, external.
 :::
 
 []{#witness-pardon}[To Pardon.]{.side}1\. He is not expressly said to assure of pardon. That is rather implied and involved than stated. The Saviour declared personal forgiveness in His own name, that men might know that *the Son of Man hath power on earth to forgive sins.*[Matt. ix. 6.]{.ref} So often did He utter this word that we cannot doubt as to its being the universal prerogative of penitence to hear it. It may be taken for granted that this most blessed formula was among others to be for ever brought to remembrance by the Holy Ghost: though our Lord has, so to speak, reserved it for Himself. If His servants were to pronounce it in His name, it was only as the organs of the Spirit. Jesus was exalted by God to give repentance and *forgiveness of sins,* of which there are two witnesses: first, the preachers of the Gospel, *we are witnesses of these things;* secondly, *the Holy Ghost Whom God hath given to them that obey Him.*[Acts v. 31, 32.]{.ref} It is through *the Spirit of life in Christ Jesus* that we know that *there is no condemnation to them which are in Christ Jesus.*[Rom. viii. 1, 2.]{.ref} Our Lord's forgiveness, for it is His, His Agent evermore pronounces.
@@ -397,8 +397,6 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 [^p113-1]: New York adds a margin note here that London lacks: "Assurance."
 
-[^p114-1]: New York on this page capitalises "IT Is."
-
 [^p114-2]: New York adds a margin note here that London lacks: "Seal of the Atonement."
 
 [^p114-3]: New York adds a margin note here that London lacks: "Pledge of Life."
@@ -406,8 +404,6 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 [^p115-1]: New York adds a margin note here that London lacks: "Sacraments."
 
 [^p115-2]: Tr.: "visible words."
-
-[^p116-1]: New York on this page capitalises "sense In."
 
 [^p117-1]: Tr.: "beareth witness with our spirit."
 

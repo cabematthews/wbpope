@@ -299,7 +299,7 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 []{#glory-god}[The Glory of God.]{.side}I. Perhaps the final expression of the end of the Christian life is that given by St. Paul: *do all to* [the glory of God]{.sc}[1 Cor. x. 31.]{.ref}.
 
-[]{#glory-of-god}1\. The highest example and illustration of the maxim is to be found in our Lord, Who, when leaving the world, said: *I have glorified Thee on the earth: I have finished the work which Thou gavest Me to do.*[John xvii. 4.]{.ref} His whole human career as the supreme pattern had this for its supreme object: to render a perfect tribute to the glory of the Divine Name, to reflect that glory from Himself, and to bring men to render God His glory. These three combined are the highest definition we can conceive of the meaning of a phrase which has been adopted always to express the ultimate and noblest aim of creaturely life. []{.pb n="195"}[Christian Meaning.]{.side}2\. But the[^p195-1] last branch of the definition indicates that living to the glory of God has a specifically Christian meaning. It is very specially St. Paul's expression, who places it on the ground of redemption: *for ye are bought with a price; therefore glorify God in your body, and in your spirit, which are God's;*[^p195-2][1 Cor. vi. 20.]{.ref} the honour of the Triune God of the Gospel salvation is now the final end of the Christian life. The Corinthian Epistle, which uses the term more than any other, begins by showing that God in Christ has taken all human glorying away, and made Himself the one Object of all glorying: *that no flesh should glory in His presence*[1 Cor. i. 29--31.]{.ref} is on one side of the Redeemer's finished work, and *he that glorieth let him glory in the Lord* on the other. When all shall be accomplished it is said that the Lord *shall come to be glorified in His saints.*[2 Thess. i. 10.]{.ref} In these passages we have the two ideas of rendering God His tribute and reflecting His honour from ourselves. The third idea, that of bringing others to glorify Him, that is, of so acting as to secure His honour, occurs again and again: *Whether therefore ye eat or drink, or do anything, do all to the glory of God:*[1 Cor. x. 31.]{.ref} where the uppermost thought is, that every action may be so ordered as not to bring dishonour upon the Author of the Gospel. The reference here is to comparatively insignificant things; but elsewhere the highest range of duty is referred to the same end: *If any man speak let him speak as the oracles of God;[^p195-3] if any man minister let him do it as of the ability that God giveth; that God in all things may be glorified through Jesus Christ.*[1 Pet. iv. 11.]{.ref} Thus every thought and every word and every action must in Christian Ethics aim to honour God, to reflect His grace, and to shield His name from reproach; and in these three senses Christians live [to the Glory of God]{.sc}.
+[]{#glory-of-god}1\. The highest example and illustration of the maxim is to be found in our Lord, Who, when leaving the world, said: *I have glorified Thee on the earth: I have finished the work which Thou gavest Me to do.*[John xvii. 4.]{.ref} His whole human career as the supreme pattern had this for its supreme object: to render a perfect tribute to the glory of the Divine Name, to reflect that glory from Himself, and to bring men to render God His glory. These three combined are the highest definition we can conceive of the meaning of a phrase which has been adopted always to express the ultimate and noblest aim of creaturely life. []{.pb n="195"}[Christian Meaning.]{.side}2\. But the last branch of the definition indicates that living to the glory of God has a specifically Christian meaning. It is very specially St. Paul's expression, who places it on the ground of redemption: *for ye are bought with a price; therefore glorify God in your body, and in your spirit, which are God's;*[^p195-2][1 Cor. vi. 20.]{.ref} the honour of the Triune God of the Gospel salvation is now the final end of the Christian life. The Corinthian Epistle, which uses the term more than any other, begins by showing that God in Christ has taken all human glorying away, and made Himself the one Object of all glorying: *that no flesh should glory in His presence*[1 Cor. i. 29--31.]{.ref} is on one side of the Redeemer's finished work, and *he that glorieth let him glory in the Lord* on the other. When all shall be accomplished it is said that the Lord *shall come to be glorified in His saints.*[2 Thess. i. 10.]{.ref} In these passages we have the two ideas of rendering God His tribute and reflecting His honour from ourselves. The third idea, that of bringing others to glorify Him, that is, of so acting as to secure His honour, occurs again and again: *Whether therefore ye eat or drink, or do anything, do all to the glory of God:*[1 Cor. x. 31.]{.ref} where the uppermost thought is, that every action may be so ordered as not to bring dishonour upon the Author of the Gospel. The reference here is to comparatively insignificant things; but elsewhere the highest range of duty is referred to the same end: *If any man speak let him speak as the oracles of God;[^p195-3] if any man minister let him do it as of the ability that God giveth; that God in all things may be glorified through Jesus Christ.*[1 Pet. iv. 11.]{.ref} Thus every thought and every word and every action must in Christian Ethics aim to honour God, to reflect His grace, and to shield His name from reproach; and in these three senses Christians live [to the Glory of God]{.sc}.
 
 []{#ethical-principle-widest}3\. As an ethical principle[^p195-4] this widest and most comprehensive law may assume some other forms and names.
 
@@ -829,8 +829,6 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 [^p194-1]: Ed.: Both printings have "These may classed"; the word "be" is supplied.
 
-[^p195-1]: New York on this page capitalises "Gods The."
-
 [^p195-2]: New York reads "*for ye were bought with a price; therefore glorify God in your body,* redeemed equally with the spirit. The honour".
 
 [^p195-3]: New York reads "*If any man speaketh, speaking as it were oracles of God; if any man minister, ministering as of the ability that God giveth;*".
@@ -873,7 +871,7 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 [^p203-1]: Tr.: Pope gives the translation in the words that follow.
 
-[^p203-2]: New York on this page capitalises "I Spirit," "Last."
+[^p203-2]: New York on this page capitalises "Last Adam."
 
 [^p203-3]: New York prints "*Last Adam.*"
 
@@ -997,7 +995,7 @@ witnesses: "London (Toronto scan compendiumofchri03pope); New York, Phillips & H
 
 [^p227-1]: Tr.: "grace," "thanks."
 
-[^p227-2]: New York on this page capitalises "Which," "Whose."
+[^p227-2]: New York on this page capitalises "Whose."
 
 [^p227-3]: Tr.: Pope gives the translation in the words that follow. Ed.: London accents the word θεοδιδάκτοι; New York has it correctly.
 

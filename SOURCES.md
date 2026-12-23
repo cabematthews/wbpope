@@ -14,5 +14,6 @@
 | *The Prayers of St. Paul*, London (1876) | prayersofstpaulb00pope | Base text. Princeton copy, the sharper scan; leaf = page + 12 |
 | *The Prayers of St. Paul*, London (1876) | prayersofstpaul0000wbpo | A second copy of the same printing, used as a check |
 | *The Inward Witness*, London (1885) | inwardwitnessan00popegoog | Bodleian copy, scanned by Google; the only scan found |
+| *Discourses on the Kingdom and Reign of Christ* (1869) | Google Books 791oAAAAcAAJ (not on archive.org) | British Museum copy; PDF page = book page + 9 |
 
 Every page is read against its page image. Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.

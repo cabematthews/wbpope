@@ -15,6 +15,7 @@
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
 | Paragraph label (for 1875 comparison) | `[]{#label}` at the start of the paragraph, or at the word where a passage matching 1875 begins; the same label in both editions ; two labels together (`[]{#a}[]{#b}`) mark two 1875 paragraphs joined in the second edition; a second-edition paragraph with no 1875 match still gets its own label (from its margin note) |
 | Question in the Higher Catechism | `[2. Then is the testimony to the Trinity a testimony also to the Unity?]{.q #p72-q2}`: page and number; a number that occurs twice on a page (because a new section begins there) takes `b`, then `c` |
+| Scripture passage set at the head of a prayer (*The Prayers of St. Paul*) | `> "..."—[1 Thess. iii. 12, 13.]{.epi}` |
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |
@@ -42,6 +43,22 @@ The London printing of 1883 is the text, and the rules above apply to it. A few 
 - New York was set afresh from London. It moves the scripture references from the margin into the block of text and sometimes divides the paragraphs differently. London is followed in both, and these differences of layout are not footnoted. Differences of wording are.
 - The half-titles and the chapter headings often word the same title differently. Both stand as printed.
 - The links from its sections to the Compendium are the editor's, not Pope's. They go to the second edition, and are chosen by subject.
+
+## The Prayers of St. Paul
+The only printing known is London, 1876, so there is no second printing to collate. Two copies of it were read against each other by machine, and every page was read against the page images of the sharper copy (Princeton). The rules above apply. A few things are particular to this book:
+
+- The passage of Scripture that Pope prints in small type at the head of each prayer is set as a block quotation.
+- The printer sets the first word of most chapters and some sections in small capitals. That is his house style, not Pope's emphasis, and it is not reproduced. Small capitals elsewhere are kept.
+- The half-titles (pp. 1, 39, 69, 103) only list the chapters that follow. They are not reproduced, and their names stand as the group headings in the contents.
+- Pope's margin holds Scripture references only. Each one was checked against the words it stands beside.
+
+## The Inward Witness and Other Discourses
+The London printing of 1885 is the only one known to the editor, and only one scan of it was found, so there is no second printing to collate. The text was read twice by machine and every page was then checked against its page image. The rules above apply. A few things are particular to this book:
+
+- The book has no margin notes. The text of each discourse stands at its head, and its reference is marked `[...]{.epi}` so that it enters the index of Scripture references.
+- Pope's own notes on where a discourse was preached, printed at the foot of its first page, are given as footnotes to the title, without `Ed.:`.
+- Pope quotes Scripture freely, sometimes in the Revised Version's wording and sometimes in his own. This is not footnoted, except where the wording looks like a slip.
+- The titles follow the contents page in their capitals.
 
 ## Discourses on the Kingdom and Reign of Christ
 Only one printing (Manchester, 1869) and one scan of it are known to the editor, so there is no second printing to collate. The text was read twice by machine, every page was then checked against its page image, and the finished text was compared again with both machine readings. The rules above apply. A few things are particular to this book:

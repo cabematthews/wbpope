@@ -33,6 +33,14 @@ EDITIONS = [
      "title": "London, 1883", "glob": "catechism/*.md",
      "book": "A Higher Catechism of Theology", "ref": "(London: T. Woolmer, 1883), ",
      "scan": "highercatechismo00pope_0"},
+    {"id": "pr", "work": "The Prayers of St. Paul", "label": "London, 1876", "cite": "Prayers of St. Paul",
+     "title": "London, 1876", "glob": "prayers/*.md",
+     "book": "The Prayers of St. Paul", "ref": "(London: Wesleyan Conference Office, 1876), ",
+     "scan": "prayersofstpaulb00pope"},
+    {"id": "iw", "work": "The Inward Witness and Other Discourses", "label": "London, 1885", "cite": "Inward Witness",
+     "title": "London, 1885", "glob": "inward-witness/*.md",
+     "book": "The Inward Witness and Other Discourses", "ref": "(London: T. Woolmer, 1885), ",
+     "scan": "inwardwitnessan00popegoog", "scan_leaf": 11},   # this scan has no page numbers: p. 1 is image n12
     {"id": "dk", "work": "Discourses on the Kingdom and Reign of Christ", "label": "Manchester, 1869", "cite": "Kingdom and Reign",
      "title": "Manchester, 1869", "glob": "discourses/*.md",
      "book": "Discourses on the Kingdom and Reign of Christ", "ref": "(Manchester: Palmer & Howe, 1869), ",
@@ -379,7 +387,7 @@ def build_editions(records):
             index_chapter(soup, cid, ed, records)
             if ed["id"] == "hc":
                 add_compendium_links(soup, comp_links, spans)
-            elif ed["id"] != "e75":
+            elif ed["id"].startswith("v"):
                 heading_pages(soup, ed, spans)
             if cid == "v3-index":
                 link_index(soup)
@@ -392,7 +400,7 @@ def build_editions(records):
                             # a page shared by two chapters: which questions on it belong to this one
                             | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
                             | {k: meta[k] for k in ("book", "chapter") if k in meta})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_site", "book") if k in ed} | {"chapters": chapters})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "scan_site", "book") if k in ed} | {"chapters": chapters})
     for page, heading in comp_links:
         print("Compendium links: no such heading in the Catechism:", page, heading)
     return manifest
@@ -407,15 +415,15 @@ BOOKS = [  # (name, abbreviations Pope uses)
     ("1 Chronicles", "1 Chron"), ("2 Chronicles", "2 Chron"), ("Ezra", "Ezra"), ("Nehemiah", "Neh Nehem Nehemiah"),
     ("Esther", "Esth"), ("Job", "Job"), ("Psalms", "Ps Psalm Psalms Psa"), ("Proverbs", "Prov"),
     ("Ecclesiastes", "Eccles Eccl"), ("Song of Solomon", "Cant Song"), ("Isaiah", "Isa Is Isaiah"),
-    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Ezekiel"), ("Daniel", "Dan"),
+    ("Jeremiah", "Jer"), ("Lamentations", "Lam"), ("Ezekiel", "Ezek Eze Ezekiel"), ("Daniel", "Dan"),
     ("Hosea", "Hos"), ("Joel", "Joel"), ("Amos", "Amos"), ("Obadiah", "Obad"), ("Jonah", "Jonah"),
     ("Micah", "Mic Micah"), ("Nahum", "Nah"), ("Habakkuk", "Hab"), ("Zephaniah", "Zeph"), ("Haggai", "Hagg Hag"),
     ("Zechariah", "Zech"), ("Malachi", "Mal"),
     ("Matthew", "Matt Mat"), ("Mark", "Mark"), ("Luke", "Luke Lu"), ("John", "John Jn Jno"), ("Acts", "Acts"),
-    ("Romans", "Rom"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
-    ("Ephesians", "Eph Ephes"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
+    ("Romans", "Rom Ro"), ("1 Corinthians", "1 Cor"), ("2 Corinthians", "2 Cor"), ("Galatians", "Gal"),
+    ("Ephesians", "Eph Ephes Ephesians"), ("Philippians", "Phil"), ("Colossians", "Col"), ("1 Thessalonians", "1 Thess"),
     ("2 Thessalonians", "2 Thess"), ("1 Timothy", "1 Tim"), ("2 Timothy", "2 Tim"), ("Titus", "Tit Titus"),
-    ("Philemon", "Philem"), ("Hebrews", "Heb"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
+    ("Philemon", "Philem"), ("Hebrews", "Heb Hebrews"), ("James", "Jas James"), ("1 Peter", "1 Pet 1 Peter"),
     ("2 Peter", "2 Pet 2 Peter"), ("1 John", "1 John 1 Jno"), ("2 John", "2 John"), ("3 John", "3 John"),
     ("Jude", "Jude"), ("Revelation", "Rev"),
     ("Tobit", "Tob"), ("Wisdom of Solomon", "Wisd Wis"), ("Ecclesiasticus (Sirach)", "Ecclus"),
@@ -467,7 +475,7 @@ def build_scripture(refs, manifest):
         by[b][(ch, v, printed)].append((cite, page, anchor))
     books = sorted(by)
     out = ['<div class="text sidx"><h1>Index of Scripture references</h1>'
-           f'<p class="lede">Every Scripture reference in Pope\'s margins, and the texts of his discourses, in the order of the books of the Bible, '
+           f'<p class="lede">Every Scripture reference in Pope\'s margins, with the texts of his discourses and of the prayers he expounds, in the order of the books of the Bible, '
            f'with the pages where he cites it. Chapters and verses are given here in Arabic numerals; the text keeps Pope\'s own form. {len(refs)} references so far; the index grows as each volume is added.</p>',
            '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
     for i in books:

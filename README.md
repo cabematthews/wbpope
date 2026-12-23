@@ -7,7 +7,9 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Comparison text:** first edition (London, 1875, one volume), in `ed1875/`, with paragraph labels shared with the second edition.
 
 - **Also here:** *A Higher Catechism of Theology* (London: T. Woolmer, 1883), complete in `catechism/`, collated with the New York printing (Phillips & Hunt, 1884).
-- **And:** *Discourses on the Kingdom and Reign of Christ* (Manchester: Palmer & Howe, 1869), complete in `discourses/`.
+- **Also here:** *The Prayers of St. Paul* (London: Wesleyan Conference Office, 1876), complete in `prayers/`.
+- **Also here:** *The Inward Witness and Other Discourses* (London: T. Woolmer, 1885), complete in `inward-witness/`: seventeen sermons and charges.
+- **Also here:** *Discourses on the Kingdom and Reign of Christ* (Manchester: Palmer & Howe, 1869), complete in `discourses/`.
 
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
 

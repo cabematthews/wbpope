@@ -51,7 +51,7 @@ The second edition (London, 1875) is the text, because it is the one Pope enlarg
 
 - 1885 was set afresh, with page numbers of its own. The page numbers here are those of 1875.
 - The two editions were compared word for word by machine, and every real difference of wording was checked on the page images. Pope's revisions are footnoted and the 1875 wording stays in the text; where 1885 only corrects a slip, its reading goes in the text and the 1875 reading in the note. Differences of punctuation and capitals, "&c." printed as "etc.", italics printed as small capitals, and the page numbers in the headings of the Notes are not footnoted.
-- The text of pp. 1–229 was established by comparing several machine readings, of 1875 and of 1885, and the page images were consulted at the doubtful places. It has not been read through page by page against the images. The Notes (pp. 231–302) were also read through in full.
+- The text was established by comparing several machine readings, of 1875 and of 1885, and every page was then read against its page image.
 - The corrections in the list of errata printed in 1875 are made in the text, with a note at each place.
 - Pope heads the main sections with numerals only. Their titles, in square brackets, are supplied from his Analysis. His smaller divisions can be found from the Analysis, where every page number is a link.
 - Long quotations that Pope prints in small type in the Notes are set as block quotations.

@@ -17,4 +17,4 @@
 | *The Person of Christ*, London, 3rd ed. (1885) | personofchristdo0000revw | Collated; reset, with its own page numbers |
 | *The Inward Witness*, London (1885) | inwardwitnessan00popegoog | Bodleian copy, scanned by Google; the only scan found |
 
-Every page is read against its page image, except in *The Person of Christ*, pp. 1–229 (see `EDITORIAL.md`). Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.
+Every page is read against its page image. Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.

@@ -37,6 +37,10 @@ EDITIONS = [
      "title": "London, 1876", "glob": "prayers/*.md",
      "book": "The Prayers of St. Paul", "ref": "(London: Wesleyan Conference Office, 1876), ",
      "scan": "prayersofstpaulb00pope"},
+    {"id": "poc", "work": "The Person of Christ", "label": "London, 1875", "cite": "Person of Christ",
+     "title": "Second edition (London, 1875)", "glob": "person-of-christ/*.md",
+     "book": "The Person of Christ", "ref": "2nd ed. (London: Wesleyan Conference Office, 1875), ",
+     "scan": "personofchristdo00pope"},
     {"id": "iw", "work": "The Inward Witness and Other Discourses", "label": "London, 1885", "cite": "Inward Witness",
      "title": "London, 1885", "glob": "inward-witness/*.md",
      "book": "The Inward Witness and Other Discourses", "ref": "(London: T. Woolmer, 1885), ",
@@ -255,7 +259,8 @@ def link_index(soup):
 
 # ---- the Higher Catechism -------------------------------------------------------
 
-COMPENDIUM_LINKS = ROOT / "catechism" / "compendium-links.tsv"
+COMPENDIUM_LINKS = {"hc": ROOT / "catechism" / "compendium-links.tsv",
+                    "poc": ROOT / "person-of-christ" / "compendium-links.tsv"}
 
 
 def mark_questions(soup, ed):
@@ -273,12 +278,12 @@ def mark_questions(soup, ed):
     return ids
 
 
-def compendium_links():
-    """The editor's table of links from Catechism sections to the Compendium:
+def compendium_links(path):
+    """The editor's table of links from the sections of another work to the Compendium:
     {(page, heading): [target, ...]}."""
     table = {}
-    if COMPENDIUM_LINKS.exists():
-        for line in COMPENDIUM_LINKS.read_text().splitlines():
+    if path.exists():
+        for line in path.read_text().splitlines():
             if line.strip() and not line.startswith("#"):
                 page, heading, *targets = line.split("\t")
                 table[page, heading] = targets
@@ -342,9 +347,48 @@ def add_compendium_links(soup, table, spans):
             node.insert_after(p)
 
 
+# ---- The Person of Christ -------------------------------------------------------
+
+POC_NOTES = {}   # number of an illustrative note: the page it begins on
+
+
+def link_person_of_christ(soup, cid):
+    """Link the page numbers of Pope's Analysis, his references to the Notes
+    ("[15.]" in the text), and the pages named in the headings of the Notes."""
+    def link(node, pattern, target):
+        parts, at = [], 0
+        for m in re.finditer(pattern, node):
+            page = target(m)
+            if page:
+                a = soup.new_tag("a", href=f"#poc-p{page}", attrs={"class": "ixp"})
+                a.string = m.group("t")
+                parts += [node[at:m.start("t")], a]
+                at = m.end("t")
+        if parts:
+            node.replace_with(*[x for x in parts + [node[at:]] if x])
+
+    texts = [t for t in soup.find_all(string=True) if not t.find_parent(["a", "section"])]
+    for t in texts:
+        if cid == "poc-front":
+            m = re.search(r" \. \. \. (?P<t>\d+)$", t)
+            if m:
+                note = re.match(r"([IVX]+)\.(?: and XIX\.)? ", t.strip())
+                if note and int(m["t"]) > 230:
+                    POC_NOTES[roman(note[1].lower())] = m["t"]
+                link(t, r" \. \. \. (?P<t>\d+)$", lambda m: m["t"])
+        elif cid == "poc-notes":
+            if t.find_parent("h3") and re.match(r"Note [IVX]+", t):
+                link(t, r"(?<=[\s.])(?P<t>\d+)(?=[.,])", lambda m: m["t"])
+        else:
+            # two references are numbered 19: the one on p. 79 is to the note on p. 261
+            page = t.find_previous("a", class_="pb")
+            link(t, r"\[(?P<t>\d+)\.\]", lambda m: POC_NOTES.get(
+                15 if (m["t"], page.text) == ("19", "79") else int(m["t"])))
+
+
 def build_editions(records):
     links = compare_links()
-    comp_links, spans = compendium_links(), {}
+    comp_links, spans = {k: compendium_links(p) for k, p in COMPENDIUM_LINKS.items()}, {}
     manifest = []
     for ed in EDITIONS:
         files = sorted(ROOT.glob(ed["glob"]))
@@ -385,8 +429,10 @@ def build_editions(records):
                         a.string = "compare"
                         sp.insert_after(a)
             index_chapter(soup, cid, ed, records)
-            if ed["id"] == "hc":
-                add_compendium_links(soup, comp_links, spans)
+            if ed["id"] == "poc":
+                link_person_of_christ(soup, cid)
+            if ed["id"] in comp_links:
+                add_compendium_links(soup, comp_links[ed["id"]], spans)
             elif ed["id"].startswith("v"):
                 heading_pages(soup, ed, spans)
             if cid == "v3-index":
@@ -401,8 +447,9 @@ def build_editions(records):
                             | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
                             | {k: meta[k] for k in ("book", "chapter") if k in meta})
         manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "scan_site", "book") if k in ed} | {"chapters": chapters})
-    for page, heading in comp_links:
-        print("Compendium links: no such heading in the Catechism:", page, heading)
+    for work, table in comp_links.items():
+        for page, heading in table:
+            print("Compendium links: no such heading in", work, page, heading)
     return manifest
 
 

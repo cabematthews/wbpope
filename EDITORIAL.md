@@ -19,6 +19,8 @@
 | Editorial note | footnote beginning `Ed.:` |
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |
+| Third-edition difference (*The Person of Christ*) | footnote beginning `1885:` |
+| Section title supplied from Pope's own Analysis (*The Person of Christ*) | `[The Old Testament]{.supplied}`, shown in square brackets |
 
 ## Rules (decided with Rev. Matthews, Dec. 2026)
 1. Keep Pope's spelling, capitals, punctuation and his form of scripture references ("2 Chron. vi. 18.").
@@ -43,6 +45,18 @@ The London printing of 1883 is the text, and the rules above apply to it. A few 
 - New York was set afresh from London. It moves the scripture references from the margin into the block of text and sometimes divides the paragraphs differently. London is followed in both, and these differences of layout are not footnoted. Differences of wording are.
 - The half-titles and the chapter headings often word the same title differently. Both stand as printed.
 - The links from its sections to the Compendium are the editor's, not Pope's. They go to the second edition, and are chosen by subject.
+
+## The Person of Christ
+The second edition (London, 1875) is the text, because it is the one Pope enlarged. The third edition (London, 1885) is the witness: it makes about forty changes of wording, most of them in the lecture. The rules above apply. A few things are particular to this book:
+
+- 1885 was set afresh, with page numbers of its own. The page numbers here are those of 1875.
+- The two editions were compared word for word by machine, and every real difference of wording was checked on the page images. Pope's revisions are footnoted and the 1875 wording stays in the text; where 1885 only corrects a slip, its reading goes in the text and the 1875 reading in the note. Differences of punctuation and capitals, "&c." printed as "etc.", italics printed as small capitals, and the page numbers in the headings of the Notes are not footnoted.
+- The text was established by comparing several machine readings, of 1875 and of 1885, and every page was then read against its page image.
+- The corrections in the list of errata printed in 1875 are made in the text, with a note at each place.
+- Pope heads the main sections with numerals only. Their titles, in square brackets, are supplied from his Analysis. His smaller divisions can be found from the Analysis, where every page number is a link.
+- Long quotations that Pope prints in small type in the Notes are set as block quotations.
+- Every Scripture reference with a chapter and verse was checked by machine against the verse, and the doubtful ones by hand.
+- The links to the Compendium are the editor's, not Pope's, and are kept in `person-of-christ/compendium-links.tsv`.
 
 ## The Prayers of St. Paul
 The only printing known is London, 1876, so there is no second printing to collate. Two copies of it were read against each other by machine, and every page was read against the page images of the sharper copy (Princeton). The rules above apply. A few things are particular to this book:

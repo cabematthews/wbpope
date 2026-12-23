@@ -4,7 +4,7 @@ source: "An Old Testament Commentary for English Readers, edited by Charles John
 witnesses: "Bodleian Library copy (scan published by Fred Sanders); Internet Archive oldtestamentcomm03elli"
 ---
 
-# Ezra
+# Ezra[^p460-0]
 
 ## Introduction to Ezra
 
@@ -545,3 +545,5 @@ This sudden ejaculatory thanksgiving, in the midst of his narrative, reminds us 
 [^p474-2]: Ed.: The print has "Levitcal," a printer's slip.
 
 [^p480-1]: Ed.: The full point is missing from the print.
+
+[^p460-0]: Ed.: The print sets the notes beneath the text of the Authorised Version, with its marginal readings and references. Only what Pope wrote is given here: the introduction and the notes.

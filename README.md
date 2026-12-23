@@ -11,6 +11,9 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Also here:** *The Prayers of St. Paul* (London: Wesleyan Conference Office, 1876), complete in `prayers/`.
 - **Also here:** *The Inward Witness and Other Discourses* (London: T. Woolmer, 1885), complete in `inward-witness/`: seventeen sermons and charges.
 - **Also here:** *Discourses on the Kingdom and Reign of Christ* (Manchester: Palmer & Howe, 1869), complete in `discourses/`.
+- **Also here:** Pope's memoirs of John Fernley (1874), John Hannah (1875) and James Heald (1876), complete in `memoirs/`.
+- **Also here:** Pope's commentary on Ezra and Nehemiah, from Ellicott's *Old Testament Commentary for English Readers*, Vol. III (London: Cassell, 1883), in `ezra-nehemiah/`: introductions and notes, without the Bible text.
+- **Also here:** the commentary on the Epistles of John credited to Pope and William F. Moulton, from Schaff's *International Illustrated Commentary on the New Testament*, Vol. IV (New York: Scribner, 1890), in `epistles-of-john/`: introductions and notes, without the Bible text.
 
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
 

@@ -20,6 +20,7 @@
 | Translation | footnote beginning `Tr.:` |
 | New York 1881 difference | footnote beginning `NY:` |
 | Third-edition difference (*The Person of Christ*) | footnote beginning `1885:` |
+| Words commented on (the commentaries) | `**...**` |
 | Section title supplied from Pope's own Analysis (*The Person of Christ*) | `[The Old Testament]{.supplied}`, shown in square brackets |
 
 ## Rules (decided with Rev. Matthews, Dec. 2026)
@@ -81,6 +82,18 @@ Only one printing (Manchester, 1869) and one scan of it are known to the editor,
 - The printer is not consistent with hyphens ("selfsacrifice", "Godman" beside "God-man") or capitals. The words stand as printed, without a note.
 - Pope quotes Scripture freely, in italics and without references. This is not footnoted, except where the wording looks like a slip.
 - Letters that are worn or broken in this copy but not in doubt are restored without a note.
+
+## The Memoirs
+Each memoir is known to the editor in one printing, so there is nothing to collate. Every page was read against its page image. The rules above apply. The memoir of Hannah stands before the second edition of his *Introductory Lectures*; only the title page and the memoir are given, not Hannah's lectures.
+
+## The Commentaries
+Both are Pope's share of a commentary by several writers. Every page that holds his work was read against its page image. The rules above apply. A few things are particular to them:
+
+- The Bible text printed above the notes, with its marginal readings and references, is not reproduced. Pages that hold nothing else are passed over, so their numbers are missing. Running heads are not reproduced.
+- The words commented on are printed in bold, as in the originals.
+- In the Epistles of John, the headings that stand over the Bible text are kept, as `##`. The subsections of the notes are `###`.
+- Ezra and Nehemiah are credited to Pope alone on the title page and in the contents of Ellicott's volume.
+- **The Epistles of John are credited to Pope and William F. Moulton together**, and the volume does not say who wrote what. Pope's biographer, R. W. Moss, speaks of "his own treatment of the Epistles, incorporated in Schaff's Commentary on the New Testament"; the *Dictionary of National Biography* (1912 supplement) also names the work as Pope's; and the introduction leans on Haupt's book on the First Epistle, which Pope translated. Nothing was found that gives any part to Moulton. The whole is therefore included, and the joint credit is kept in a note and in the citations.
 
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

@@ -4,7 +4,7 @@ source: "An Old Testament Commentary for English Readers, edited by Charles John
 witnesses: "Bodleian Library copy (scan published by Fred Sanders); Internet Archive oldtestamentcomm03elli"
 ---
 
-# The Book of Nehemiah
+# The Book of Nehemiah[^p483-0]
 
 ## Introduction to Nehemiah
 
@@ -733,3 +733,5 @@ Chap. vii. 73—chap. viii. 12.—Ezra instructs the people in the law.
 [^p507-1]: Ed.: The print has "mecriful," a printer's slip.
 
 [^p508-1]: Ed.: The print has "commiting," at the end of a line.
+
+[^p483-0]: Ed.: The print sets the notes beneath the text of the Authorised Version, with its marginal readings and references. Only what Pope wrote is given here: the introduction and the notes.

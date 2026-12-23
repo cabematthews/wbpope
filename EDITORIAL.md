@@ -9,6 +9,7 @@
 | Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
 | Small capitals | `[God is Spirit]{.sc}` |
+| Reference of a discourse's text | `[1 [John]{.sc} v. 10.]{.epi}` after the text |
 | Italic (scripture quotations, emphasis) | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
@@ -41,6 +42,14 @@ The London printing of 1883 is the text, and the rules above apply to it. A few 
 - New York was set afresh from London. It moves the scripture references from the margin into the block of text and sometimes divides the paragraphs differently. London is followed in both, and these differences of layout are not footnoted. Differences of wording are.
 - The half-titles and the chapter headings often word the same title differently. Both stand as printed.
 - The links from its sections to the Compendium are the editor's, not Pope's. They go to the second edition, and are chosen by subject.
+
+## Discourses on the Kingdom and Reign of Christ
+Only one printing (Manchester, 1869) and one scan of it are known to the editor, so there is no second printing to collate. The text was read twice by machine, every page was then checked against its page image, and the finished text was compared again with both machine readings. The rules above apply. A few things are particular to this book:
+
+- The book has no margin notes. The text of each discourse stands at its head, with its reference marked `[...]{.epi}` so that it enters the index of Scripture references.
+- The printer is not consistent with hyphens ("selfsacrifice", "Godman" beside "God-man") or capitals. The words stand as printed, without a note.
+- Pope quotes Scripture freely, in italics and without references. This is not footnoted, except where the wording looks like a slip.
+- Letters that are worn or broken in this copy but not in doubt are restored without a note.
 
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

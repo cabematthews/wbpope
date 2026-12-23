@@ -13,6 +13,8 @@
 | *Higher Catechism*, New York (1884) | highercatechismo00pope | Illinois copy; same page breaks as London, but reset |
 | *The Prayers of St. Paul*, London (1876) | prayersofstpaulb00pope | Base text. Princeton copy, the sharper scan; leaf = page + 12 |
 | *The Prayers of St. Paul*, London (1876) | prayersofstpaul0000wbpo | A second copy of the same printing, used as a check |
+| *The Person of Christ*, London, 2nd ed. (1875) | personofchristdo00pope | Base text. Toronto copy; leaf = page + 26 to p. 97, page + 28 from p. 98 |
+| *The Person of Christ*, London, 3rd ed. (1885) | personofchristdo0000revw | Collated; reset, with its own page numbers |
 | *The Inward Witness*, London (1885) | inwardwitnessan00popegoog | Bodleian copy, scanned by Google; the only scan found |
 
-Every page is read against its page image. Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.
+Every page is read against its page image, except in *The Person of Christ*, pp. 1–229 (see `EDITORIAL.md`). Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.

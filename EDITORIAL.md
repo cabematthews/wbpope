@@ -9,6 +9,7 @@
 | Margin topic note | `[Spirituality.]{.side}` at the point where it stands |
 | Margin scripture reference | `[John iv. 24.]{.ref}` after the words it stands beside |
 | Small capitals | `[God is Spirit]{.sc}` |
+| Reference of a discourse's text | `[1 [John]{.sc} v. 10.]{.epi}` after the text |
 | Italic (scripture quotations, emphasis) | `*...*` as printed |
 | Greek / Hebrew | `[...]{lang=grc}` / `[...]{lang=he}` |
 | Original page break | `[]{.pb n="288"}` at the first word of the page |
@@ -41,6 +42,14 @@ The London printing of 1883 is the text, and the rules above apply to it. A few 
 - New York was set afresh from London. It moves the scripture references from the margin into the block of text and sometimes divides the paragraphs differently. London is followed in both, and these differences of layout are not footnoted. Differences of wording are.
 - The half-titles and the chapter headings often word the same title differently. Both stand as printed.
 - The links from its sections to the Compendium are the editor's, not Pope's. They go to the second edition, and are chosen by subject.
+
+## The Inward Witness and Other Discourses
+The London printing of 1885 is the only one known to the editor, and only one scan of it was found, so there is no second printing to collate. The text was read twice by machine and every page was then checked against its page image. The rules above apply. A few things are particular to this book:
+
+- The book has no margin notes. The text of each discourse stands at its head, and its reference is marked `[...]{.epi}` so that it enters the index of Scripture references.
+- Pope's own notes on where a discourse was preached, printed at the foot of its first page, are given as footnotes to the title, without `Ed.:`.
+- Pope quotes Scripture freely, sometimes in the Revised Version's wording and sometimes in his own. This is not footnoted, except where the wording looks like a slip.
+- The titles follow the contents page in their capitals.
 
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

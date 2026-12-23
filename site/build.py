@@ -33,6 +33,10 @@ EDITIONS = [
      "title": "London, 1883", "glob": "catechism/*.md",
      "book": "A Higher Catechism of Theology", "ref": "(London: T. Woolmer, 1883), ",
      "scan": "highercatechismo00pope_0"},
+    {"id": "iw", "work": "The Inward Witness and Other Discourses", "label": "London, 1885", "cite": "Inward Witness",
+     "title": "London, 1885", "glob": "inward-witness/*.md",
+     "book": "The Inward Witness and Other Discourses", "ref": "(London: T. Woolmer, 1885), ",
+     "scan": "inwardwitnessan00popegoog", "scan_leaf": 11},   # this scan has no page numbers: p. 1 is image n12
 ]
 
 # Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
@@ -181,7 +185,7 @@ def index_chapter(soup, cid, ed, records):
                 state["page"] = page
             elif name == "a" and "footnote-ref" in cls:
                 fnpage[el["href"][1:]] = page
-            elif name == "span" and "ref" in cls and page:
+            elif name == "span" and ("ref" in cls or "epi" in cls) and page:
                 for r in parse_refs(el.get_text()):
                     SCRIPTURE.append((*r, ed["cite"], page, b["id"]))
             elif name is None and not el.find_parent(class_=skip):
@@ -388,7 +392,7 @@ def build_editions(records):
                             # a page shared by two chapters: which questions on it belong to this one
                             | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
                             | {k: meta[k] for k in ("book", "chapter") if k in meta})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "book") if k in ed} | {"chapters": chapters})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "book") if k in ed} | {"chapters": chapters})
     for page, heading in comp_links:
         print("Compendium links: no such heading in the Catechism:", page, heading)
     return manifest
@@ -463,7 +467,7 @@ def build_scripture(refs, manifest):
         by[b][(ch, v, printed)].append((cite, page, anchor))
     books = sorted(by)
     out = ['<div class="text sidx"><h1>Index of Scripture references</h1>'
-           f'<p class="lede">Every Scripture reference in Pope\'s margins, in the order of the books of the Bible, '
+           f'<p class="lede">Every Scripture reference in Pope\'s margins, and the texts of his discourses, in the order of the books of the Bible, '
            f'with the pages where he cites it. Chapters and verses are given here in Arabic numerals; the text keeps Pope\'s own form. {len(refs)} references so far; the index grows as each volume is added.</p>',
            '<p class="jump">' + " · ".join(f'<a href="#scripture-{i}">{html.escape(BOOKS[i][0])}</a>' for i in books) + '</p>']
     for i in books:

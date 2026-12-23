@@ -17,6 +17,7 @@
 | *The Person of Christ*, London, 3rd ed. (1885) | personofchristdo0000revw | Collated; reset, with its own page numbers |
 | *The Inward Witness*, London (1885) | inwardwitnessan00popegoog | Bodleian copy, scanned by Google; the only scan found |
 | *Discourses on the Kingdom and Reign of Christ* (1869) | Google Books 791oAAAAcAAJ (not on archive.org) | British Museum copy; PDF page = book page + 9 |
+| *Sermons, Addresses, and Charges*, London (1878) | [PDF on Fred Sanders's site](https://fredfredfred.com/resource/sermons-addresses-and-charges/) (not found on archive.org) | The only scan found; PDF page = book page + 7 |
 | *The Lordship of the Incarnate Redeemer*, chs. XX and XXI (1880) | none; PDFs of the two chapters on [Fred Sanders's site](https://fredfredfred.com/resource-topic/william-burt-pope/) | In the PDF of "The Last Days", page 9 repeats p. 367 |
 | Essays, addresses, short sermons and magazine pieces | PDFs on [Fred Sanders's site](https://fredfredfred.com/resource-topic/william-burt-pope/) | The PDF of each piece is named in its front matter |
 | *The Abiding Word* | cihm_46302 | From microfilm; the same images as the PDF |

@@ -11,6 +11,9 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Also here:** *The Prayers of St. Paul* (London: Wesleyan Conference Office, 1876), complete in `prayers/`.
 - **Also here:** *The Inward Witness and Other Discourses* (London: T. Woolmer, 1885), complete in `inward-witness/`: seventeen sermons and charges.
 - **Also here:** *Discourses on the Kingdom and Reign of Christ* (Manchester: Palmer & Howe, 1869), complete in `discourses/`.
+- **Also here:** the two chapters added to the *Discourses* in the third edition, *The Lordship of the Incarnate Redeemer* (London, 1880), in `discourses-1880/`.
+- **Also here:** *Essays and Addresses*, five pieces printed apart from 1867 to 1882, in `essays/`.
+- **Also here:** *Short Sermons and Magazine Pieces*, seven pieces printed apart from 1852 to 1869, in `short-sermons/`.
 
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
 

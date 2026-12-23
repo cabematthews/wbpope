@@ -17,6 +17,7 @@
 | *The Person of Christ*, London, 3rd ed. (1885) | personofchristdo0000revw | Collated; reset, with its own page numbers |
 | *The Inward Witness*, London (1885) | inwardwitnessan00popegoog | Bodleian copy, scanned by Google; the only scan found |
 | *Discourses on the Kingdom and Reign of Christ* (1869) | Google Books 791oAAAAcAAJ (not on archive.org) | British Museum copy; PDF page = book page + 9 |
+| *Sermons, Addresses, and Charges*, London (1878) | [PDF on Fred Sanders's site](https://fredfredfred.com/resource/sermons-addresses-and-charges/) (not found on archive.org) | The only scan found; PDF page = book page + 7 |
 | *A Memoir of John Fernley* (1874) | 29459554.1874.emory.edu | Emory University microform; leaf = page + 8 |
 | *Memoir of the Rev. John Hannah* (1875) | [PDF on Fred Sanders's site](https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1875-Hannah-Lectures-Memoir.pdf) | PDF page = book page + 7 |
 | *Memoir of the Late James Heald* (1876) | [PDF on Fred Sanders's site](https://fredfredfred.com/wp-content/uploads/2021/06/WBPope-1876-memoir-James-Heald.pdf) | Google scan; PDF page = book page + 3 |

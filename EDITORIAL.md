@@ -74,5 +74,13 @@ The London printing of 1885 is the only one known to the editor, and only one sc
 - Pope quotes Scripture freely, sometimes in the Revised Version's wording and sometimes in his own. This is not footnoted, except where the wording looks like a slip.
 - The titles follow the contents page in their capitals.
 
+## Discourses on the Kingdom and Reign of Christ
+Only one printing (Manchester, 1869) and one scan of it are known to the editor, so there is no second printing to collate. The text was read twice by machine, every page was then checked against its page image, and the finished text was compared again with both machine readings. The rules above apply. A few things are particular to this book:
+
+- The book has no margin notes. The text of each discourse stands at its head, with its reference marked `[...]{.epi}` so that it enters the index of Scripture references.
+- The printer is not consistent with hyphens ("selfsacrifice", "Godman" beside "God-man") or capitals. The words stand as printed, without a note.
+- Pope quotes Scripture freely, in italics and without references. This is not footnoted, except where the wording looks like a slip.
+- Letters that are worn or broken in this copy but not in doubt are restored without a note.
+
 ## Work in progress
 While a chapter is being transcribed, its footnotes are collected in a `.notes` file beside it and moved to the end of the chapter when the chapter is finished.

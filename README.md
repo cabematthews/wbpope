@@ -10,6 +10,7 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 - **Also here:** *The Person of Christ* (2nd ed., London: Wesleyan Conference Office, 1875), complete in `person-of-christ/`: the Fernley Lecture of 1871, two essays and notes, collated with the third edition (1885).
 - **Also here:** *The Prayers of St. Paul* (London: Wesleyan Conference Office, 1876), complete in `prayers/`.
 - **Also here:** *The Inward Witness and Other Discourses* (London: T. Woolmer, 1885), complete in `inward-witness/`: seventeen sermons and charges.
+- **Also here:** *Discourses on the Kingdom and Reign of Christ* (Manchester: Palmer & Howe, 1869), complete in `discourses/`.
 
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
 

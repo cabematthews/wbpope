@@ -45,6 +45,10 @@ EDITIONS = [
      "title": "London, 1885", "glob": "inward-witness/*.md",
      "book": "The Inward Witness and Other Discourses", "ref": "(London: T. Woolmer, 1885), ",
      "scan": "inwardwitnessan00popegoog", "scan_leaf": 11},   # this scan has no page numbers: p. 1 is image n12
+    {"id": "dk", "work": "Discourses on the Kingdom and Reign of Christ", "label": "Manchester, 1869", "cite": "Kingdom and Reign",
+     "title": "Manchester, 1869", "glob": "discourses/*.md",
+     "book": "Discourses on the Kingdom and Reign of Christ", "ref": "(Manchester: Palmer & Howe, 1869), ",
+     "scan": "791oAAAAcAAJ", "scan_site": "google"},   # a Google Books id; the book is not on archive.org
 ]
 
 # Side-by-side comparisons, chapter by chapter: 1875 file beside 2nd-ed. file.
@@ -442,7 +446,7 @@ def build_editions(records):
                             # a page shared by two chapters: which questions on it belong to this one
                             | ({"qfirst": [q for q in questions if q.split("-")[1] == f"p{pages[0]}"]} if questions else {})
                             | {k: meta[k] for k in ("book", "chapter") if k in meta})
-        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "book") if k in ed} | {"chapters": chapters})
+        manifest.append({k: ed[k] for k in ("id", "work", "label", "title", "cite", "ref", "scan", "scan_leaf", "scan_site", "book") if k in ed} | {"chapters": chapters})
     for work, table in comp_links.items():
         for page, heading in table:
             print("Compendium links: no such heading in", work, page, heading)

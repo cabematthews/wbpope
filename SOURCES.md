@@ -16,5 +16,6 @@
 | *The Person of Christ*, London, 2nd ed. (1875) | personofchristdo00pope | Base text. Toronto copy; leaf = page + 26 to p. 97, page + 28 from p. 98 |
 | *The Person of Christ*, London, 3rd ed. (1885) | personofchristdo0000revw | Collated; reset, with its own page numbers |
 | *The Inward Witness*, London (1885) | inwardwitnessan00popegoog | Bodleian copy, scanned by Google; the only scan found |
+| *Discourses on the Kingdom and Reign of Christ* (1869) | Google Books 791oAAAAcAAJ (not on archive.org) | British Museum copy; PDF page = book page + 9 |
 
 Every page is read against its page image. Where the scans disagree or are unclear, the sharpest scan decides, and any remaining doubt is footnoted.

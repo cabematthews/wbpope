@@ -8,6 +8,7 @@ A digital and print edition of Pope's *Compendium*, prepared for Rev. Matthews.
 
 - **Also here:** *A Higher Catechism of Theology* (London: T. Woolmer, 1883), complete in `catechism/`, collated with the New York printing (Phillips & Hunt, 1884).
 - **Also here:** *The Prayers of St. Paul* (London: Wesleyan Conference Office, 1876), complete in `prayers/`.
+- **Also here:** *The Inward Witness and Other Discourses* (London: T. Woolmer, 1885), complete in `inward-witness/`: seventeen sermons and charges.
 
 Files are Pandoc Markdown. See `EDITORIAL.md` for the conventions and rules, and `SOURCES.md` for the scans used.
 
